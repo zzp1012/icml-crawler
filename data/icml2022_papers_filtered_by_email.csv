@@ -1,0 +1,675 @@
+title,correspondence_author,correspondence_email
+(Non-)Convergence Results for Predictive Coding Networks,Simon Frieder,simon.frieder@cs.ac.ox.uk
+3D Infomax improves GNNs for Molecular Property Prediction,Hannes St ¨ark,hstark@mit.edu
+A Closer Look at Smoothness in Domain Adversarial Training,Harsh Rangwani,harshr@iisc.ac.in
+A Completely Tuning-Free and Robust Approach to Sparse Precision Matrix Estimation,Chau Tran,chautran@ucsb.edu
+A Consistent and Efficient Evaluation Strategy for Attribution Methods,Yao Rong,yao.rong@uni-tuebingen.de
+A Convergence Theory for SVGD in the Population Limit under Talagrand’s Inequality T1,Adil Salim,adilsalim@microsoft.com
+A Convergent and Dimension-Independent Min-Max Optimization Algorithm,Oren Mangoubi,omangoubi@gmail.com
+A Deep Learning Approach for the Segmentation of Electroencephalography Data in Eye Tracking Applications,Wolf,wolflu@ethz.ch
+A Differential Entropy Estimator for Training Neural Networks,Georg Pichler,georg.pichler@ieee.org
+A Dynamical System Perspective for Lipschitz Neural Networks,Laurent Meunier,laurent.meunier1995@gmail.com
+A Framework for Learning to Request Rich and Contextually Useful Information from Humans,Khanh Nguyen,kxnguyen@umd.edu
+A Functional Information Perspective on Model Interpretation,Itai Gat,itaigat@technion.ac.il
+A Joint Exponential Mechanism For Differentially Private Top-$k$,Jennifer Gillenwater,jengi@google.com
+"A Marriage between Adversarial Team Games and 2-player Games: Enabling Abstractions, No-regret Learning, and Subgame Solving",Luca Carminati,luca.carminati@polimi.it
+A Model-Agnostic Randomized Learning Framework based on Random Hypothesis Subspace Sampling,Chao Lan,clan@ou.edu
+A Multi-objective / Multi-task Learning Framework Induced by Pareto Stationarity,Michinari Momma,michi@amazon.com
+A Natural Actor-Critic Framework for Zero-Sum Markov Games,Ahmet Alacaoglu,alacaoglu@wisc.edu
+A Neural Tangent Kernel Perspective of GANs,Jean-Yves Franceschi,jycja.franceschi@criteo.com
+A Parametric Class of Approximate Gradient Updates for Policy Optimization,Ramki Gummadi,gsrk@google.com
+A Random Matrix Analysis of Data Stream Clustering: Coping With Limited Memory Resources,Hugo Lebeau,hugo.lebeau@univ-grenoble-alpes.fr
+A Regret Minimization Approach to Multi-Agent Control,Udaya Ghai,ughai@cs.princeton.edu
+A Resilient Distributed Boosting Algorithm,Idan Mehalel,idanmehalel@cs.technion.ac.il
+A Rigorous Study of Integrated Gradients Method and Extensions to Internal Neuron Attributions,Daniel Lundstrom,lundstro@usc.edu
+A Simple Guard for Learned Optimizers,Isabeau Pr ´emont-Schwarz,premontschwarz@goodai.com
+A Simple Reward-free Approach to Constrained Reinforcement Learning,Sobhan Miryoosefi,miryoosefi@cs.princeton.edu
+A State-Distribution Matching Approach to Non-Episodic Reinforcement Learning,Archit Sharma,architsh@stanford.edu
+A Statistical Manifold Framework for Point Cloud Data,Frank C Park,fcp@snu.ac.kr
+A Study on the Ramanujan Graph Property of Winning Lottery Tickets,Bithika Pal,bithika.pal2014@gmail.com
+A Temporal-Difference Approach to Policy Gradient Estimation,Samuele Tosatto,tosatto@ualberta.ca
+A Theoretical Comparison of Graph Neural Network Extensions,P ´al Andr ´as Papp,apapp@ethz.ch
+"A Tighter Analysis of Spectral Clustering, and Beyond",Peter Macgregor,peter.macgregor@ed.ac.uk
+A Unified View on PAC-Bayes Bounds for Meta-Learning,Arezou Rezazadeh,arezour@chalmers.se
+A data-driven approach for learning to control computers,Peter Humphreys,peterhumphreys@deepmind.com
+A deep convolutional neural network that is invariant to time rescaling,Sederberg,pbs5u@virginia.edu
+A new similarity measure for covariate shift with applications to nonparametric regression,Reese Pathak,pathakr@berkeley.edu
+A query-optimal algorithm for finding counterfactuals,Guy Blanc,gblanc@stanford.edu
+ASAP.SGD: Instance-based Adaptiveness to Staleness in Asynchronous SGD,Karl B ¨ackstr ¨om,bakarl@chalmers.se
+"Accelerated, Optimal and Parallel: Some results on model-based stochastic optimization",Karan Chadha,knchadha@stanford.edu
+Accelerating Bayesian Optimization for Biological Sequence Design with Denoising Autoencoders,Samuel Stanton,ss13641@nyu.edu
+Active Learning on a Budget: Opposite Strategies Suit High and Low Budgets,Guy Hacohen,guy.hacohen@mail.huji.ac.il
+Active Nearest Neighbor Regression Through Delaunay Refinement,Giovanni Luca Marchetti,glma@kth.se
+Active Sampling for Min-Max Fairness,J. Abernethy,prof@gatech.edu
+ActiveHedge: Hedge meets Active Learning,Bhuvesh Kumar,bhuvesh@gatech.edu
+Actor-Critic based Improper Reinforcement Learning,Mohammadi Zaki,mohammadi@iisc.ac.in
+Adapting k-means Algorithms for Outliers,Christoph Grunau,cgrunau@ethz.ch
+Adapting the Linearised Laplace Model Evidence for Modern Deep Learning,Javier Antor ´an,ja666@cam.ac.uk
+Adapting to Mixing Time in Stochastic Optimization with Markovian Data,Ron Dorfman,rdorfman@campus.technion.ac.il
+Adaptive Accelerated (Extra-)Gradient Methods with Variance Reduction,Ta Duy Nguyen,taduy@bu.edu
+Adaptive Conformal Predictions for Time Series,Margaux Zaffran,margaux.zaffran@inria.fr
+Adaptive Data Analysis with Correlated Observations,Menachem Sadigurschi,sadigurs@post.bgu.ac.il
+Adaptive Gaussian Process Change Point Detection,Edoardo Caldarelli,ecaldarelli@iri.upc.edu
+Adaptive Second Order Coresets for Data-efficient Machine Learning,Omead Pooladzandi,opooladz@ucla.edu
+Addressing Optimism Bias in Sequence Modeling for Reinforcement Learning,Adam Villaflor,avillaflor@cmu.edu
+Adversarial Robustness against Multiple and Single $l_p$-Threat Models via Quick Fine-Tuning of Robust Classifiers,Francesco Croce,francesco.croce@uni-tuebingen.de
+Adversarial Vulnerability of Randomized Ensembles,Hassan Dbouk,hdbouk2@illinois.edu
+Algorithms for the Communication of Samples,Lucas Theis,theis@google.com
+Align-RUDDER: Learning From Few Demonstrations by Reward Redistribution,Vihang Patil,patil@ml.jku.at
+An Asymptotic Test for Conditional Independence using Analytic Kernel Embeddings,Meyer Scetbon,meyer.scetbon@ensae.fr
+An Equivalence Between Data Poisoning and Byzantine Gradient Attacks,Sadegh Farhadkhani,sadegh.farhadkhani@epﬂ.ch
+An Exact Symbolic Reduction of Linear Smart Predict+Optimize to Mixed Integer Linear Programming,Jihwan Jeong,jhjeong@mie.utoronto.ca
+An Initial Alignment between Neural Network and Target is Needed for Gradient Descent to Learn,Elisabetta Cornacchia,elisabetta.cornacchia@epﬂ.ch
+An iterative clustering algorithm for the Contextual Stochastic Block Model with optimality guarantees,Guillaume Braun,guillaume.braun@inria.fr
+Analysis of Stochastic Processes through Replay Buffers,Shirli Di Castro Shashua,sdicastro@gmail.com
+Anticorrelated Noise Injection for Improved Generalization,Antonio Orvieto,antonio.orvieto@inf.ethz.ch
+AnyMorph: Learning Transferable Polices By Inferring Agent Morphology,Brandon Trabucco,btrabucco@cmu.edu
+Architecture Agnostic Federated Learning for Neural Networks,Disha Makhija,disham@utexas.edu
+Asymptotically-Optimal Gaussian Bandits with Side Observations,Alexia Atsidakou,atsidakou@utexas.edu
+Attentional Meta-learners for Few-shot Polythetic Classification,Ben Day,bjd39@cam.ac.uk.edu
+AutoIP: A United Framework to Integrate Physics into Gaussian Processes,Shandian Zhe,zhe@cs.utah.edu
+AutoSNN: Towards Energy-Efficient Spiking Neural Networks,Sungroh Yoon,sryoon@snu.ac.kr
+Balancing Discriminability and Transferability for Source-Free Domain Adaptation,J. N. Kundu,jogendrak@iisc.ac.in
+Balancing Sample Efficiency and Suboptimality in Inverse Reinforcement Learning,Giorgio Manganini,giorgio.manganini@gssi.it
+Batch Greenkhorn Algorithm for Entropic-Regularized Multimarginal Optimal Transport: Linear Rate of Convergence and Iteration Complexity,Vladimir R. Kosti ´c,vladimir.kostic@iit.it
+Batched Dueling Bandits,Rohan Ghuge,rghuge@umich.edu
+Bayesian Continuous-Time Tucker Decomposition,Shandian Zhe,zhe@cs.utah.edu
+Bayesian Learning with Information Gain Provably Bounds Risk for a Robust Adversarial Defense,Bao Gia Doan,giabao.doan@adelaide.edu.au
+"Bayesian Model Selection, the Marginal Likelihood, and Generalization",Sanae Lotfi,sl8160@nyu.edu
+Bayesian Nonparametrics for Offline Skill Discovery,Valentin Villecroze,valentin.v@layer6.ai
+Bayesian Optimization for Distributionally Robust Chance-constrained Problem,Yu Inatsu,inatsu.yu@nitech.ac.jp
+Bayesian Optimization under Stochastic Delayed Feedback,Arun Verma,arunverma100@gmail.com
+Be Like Water: Adaptive Floating Point for Machine Learning,Thomas Y . Yeh,tomyenhsiyeh@gmail.com
+Being Properly Improper,Tyler Sypherd,tsypherd@asu.edu
+Biological Sequence Design with GFlowNets,Moksh Jain,mokshjn00@gmail.com
+Bisimulation Makes Analogies in Goal-Conditioned Reinforcement Learning,Philippe HansenEstruch,hansenpmeche@berkeley.edu
+Bitwidth Heterogeneous Federated Learning with Progressive Weight Dequantization,Jaehong Yoon,jaehong.yoon@kaist.ac.kr
+Blocks Assemble! Learning to Assemble with Large-Scale Structured Reinforcement Learning,Seyed Kamyar Seyed Ghasemipour,kamyar@google.com
+"Blurs Behave Like Ensembles: Spatial Smoothings to Improve Accuracy, Uncertainty, and Robustness",Namuk Park,namuk.park@navercorp.com
+Born-Infeld (BI) for AI: Energy-Conserving Descent (ECD) for Optimization,G. Bruno De Luca,gbdeluca@stanford.edu
+Bounding the Width of Neural Networks via Coupled Initialization A Worst Case Analysis,Alexander Munteanu,alexander.munteanu@tu-dortmund.de
+Breaking Down Out-of-Distribution Detection: Many Methods Based on OOD Training Data Estimate a Combination of the Same Core Quantities,<julian.bitterwol,f@uni-tuebingen.de
+Breaking the $\sqrtT$ Barrier: Instance-Independent Logarithmic Regret in Stochastic Contextual Linear Bandits,Avishek Ghosh,a2ghosh@ucsd.edu
+Bregman Neural Networks,Jordan Frecon,jordan.frecon@insa-rouen.fr
+Burst-Dependent Plasticity and Dendritic Amplification Support Target-Based Learning and Hierarchical Imitation Learning,Cristiano Capone,cristiano0capone@gmail.com
+Byzantine Machine Learning Made Easy By Resilient Averaging of Momentums,Nirupam Gupta,nirupam.gupta@epfl.ch
+C*-algebra Net: A New Approach Generalizing Neural Network Parameters to C*-algebra,Yuka Hashimoto,yuka.hashimoto.rw@hco.ntt.co.jp
+CITRIS: Causal Identifiability from Temporal Intervened Sequences,Phillip Lippe,p.lippe@uva.nl
+COLA: Consistent Learning with Opponent-Learning Awareness,<timon.will,i@eng.ox.ac.uk
+Calibrated Learning to Defer with One-vs-All Classifiers,Rajeev Verma,rajeev.ee15@gmail.com
+Calibrated and Sharp Uncertainties in Deep Learning via Density Estimation,V olodymyr Kuleshov,kuleshov@cornell.edu
+Cascaded Gaps: Towards Logarithmic Regret for Risk-Sensitive Reinforcement Learning,Yingjie Fei,yf275@cornell.edu
+Causal Conceptions of Fairness and their Consequences,Nilforoshan,hamedn@cs.stanford.edu
+Causal Imitation Learning under Temporally Correlated Noise,Gokul Swamy,gswamy@cmu.edu
+Causal Inference Through the Structural Causal Marginal Problem,Luigi Gresele,luigi.gresele@tue.mpg.de
+Causal Transformer for Estimating Counterfactual Outcomes,Valentyn Melnychuk,melnychuk@lmu.de
+Causal structure-based root cause analysis of outliers,Kailash Budhathoki,kaibud@amazon.com
+Certified Neural Network Watermarks with Randomized Smoothing,Arpit Bansal,bansal01@umd.edu
+Certified Robustness Against Natural Language Attacks by Causal Intervention,Anh Tuan Luu,anhtuan.luu@ntu.edu.sg
+Certifying Out-of-Domain Generalization for Blackbox Functions,Maurice Weber,maurice.weber@inf.ethz.ch
+Choosing Answers in Epsilon-Best-Answer Identification for Linear Bandits,Marc Jourdan,marc.jourdan@inria.fr
+Closed-Form Diffeomorphic Transformations for Time Series Alignment,I ˜nigo Martinez,imartinez@vicomtech.org
+Co-training Improves Prompt-based Learning for Large Language Models,<hj,l@mit.edu
+Coin Flipping Neural Networks,Yuval Sieradzki,syuvsier@campus.technion.ac.il
+Combining Diverse Feature Priors,Saachi Jain,saachij@mit.edu
+Communicating via Markov Decision Processes,Samuel Sokota,ssokota@andrew.cmu.edu
+Composing Partial Differential Equations with Physics-Aware Neural Networks,Matthias Karlbauer,matthias.karlbauer@uni-tuebingen.de
+Comprehensive Analysis of Negative Sampling in Knowledge Graph Representation Learning,Hidetaka Kamigaito,kamigaito.h@is.naist.jp
+Compressed-VFL: Communication-Efficient Learning with Vertically Partitioned Data,Timothy Castiglia,castit@rpi.edu
+Conformal Prediction Sets with Limited False Positives,Adam Fisch,ﬁsch@csail.mit.edu
+Congested Bandits: Optimal Routing via Short-term Resets,Kush Bhatia,kushbhatia@berkeley.edu
+Consensus Multiplicative Weights Update: Learning to Learn using Projector-based Game Signatures,Nelson Vadori,nelson.n.vadori@jpmorgan.com
+Consistent Polyhedral Surrogates for Top-k Classification and Variants,Jessie Finocchiaro,Jessica.Finocchiaro@colorado.edu
+Constants Matter: The Performance Gains of Active Learning,Stephen Mussmann,mussmann@cs.washington.edu
+Constrained Discrete Black-Box Optimization using Mixed-Integer Programming,Theodore P. Papalexopoulos,tedpapalex@gmail.com
+Constrained Offline Policy Optimization,Nicholas Polosky,npolosky@androcs.com
+Constraint-based graph network simulator,Yulia Rubanova,rubanova@deepmind.com
+Content Addressable Memory Without Catastrophic Forgetting by Heteroassociation with a Fixed Scaffold,Sugandha Sharma,susharma@mit.edu
+ContentVec: An Improved Self-Supervised Speech Representation by Disentangling Speakers,Kaizhi Qian,kqian@ibm.com
+Context-Aware Drift Detection,Oliver Cobb,oc@seldon.io
+Continual Learning via Sequential Function-Space Variational Inference,Rudner,tim.rudner@cs.ox.ac.uk
+Continual Learning with Guarantees via Weight Interval Constraints,Maciej Wołczyk,maciej.wolczyk@doctoral.uj.edu.pl
+Continual Repeated Annealed Flow Transport Monte Carlo,Alexander G. D. G. Matthews,alexmatthews@google.com
+Continuous Control with Action Quantization from Demonstrations,Robert Dadashi,dadashi@google.com
+Continuous-Time Analysis of Accelerated Gradient Methods via Conservation Laws in Dilated Coordinate Systems,Ernest K. Ryu,ernestryu@snu.ac.kr
+Continuous-Time Modeling of Counterfactual Outcomes Using Neural Controlled Differential Equations,Nabeel Seedat,ns741@cam.ac.uk
+"Contrastive Mixture of Posteriors for Counterfactual Inference, Data Integration and Fairness",Adam Foster,adam.e.foster@microsoft.com
+Controlling Conditional Language Models without Catastrophic Forgetting,Tomasz Korbak,tomasz.korbak@gmail.com
+Convergence Rates of Non-Convex Stochastic Gradient Descent Under a Generic Lojasiewicz Condition and Local Smoothness,Kevin Scaman,kevin.scaman@inria.fr
+Convergence of Policy Gradient for Entropy Regularized MDPs with Neural Network Approximation in the Mean-Field Regime,James-Michael Leahy,j.leahy@imperial.ac.uk
+Convergence of Uncertainty Sampling for Active Learning,Anant Raj,anant.raj@inria.fr
+Convolutional and Residual Networks Provably Contain Lottery Tickets,Rebekka Burkholz,burkholz@cispa.de
+Cooperative Online Learning in Stochastic and Adversarial MDPs,Tal Lancewicki,lancewicki@mail.tau.ac.il
+Coordinated Attacks against Contextual Bandits: Fundamental Limits and Defense Mechanisms,Jeongyeol Kwon,kwonchungli@utexas.edu
+Coordinated Double Machine Learning,Nitai Fingerhut,nitai@campus.technion.ac.il
+Correlated Quantization for Distributed Mean Estimation and Optimization,Ananda Theertha Suresh,theertha@google.com
+Correlation Clustering via Strong Triadic Closure Labeling: Fast Approximation Algorithms and Practical Lower Bounds,Nate Veldt,nveldt@tamu.edu
+Counterfactual Transportability: A Formal Approach,Juan D. Correa,jcorrea@autonoma.edu.co
+Curriculum Reinforcement Learning via Constrained Optimal Transport,Pascal Klink,pascal.klink@tu-darmstadt.de
+DAVINZ: Data Valuation using Deep Neural Networks at Initialization,Bryan Kian Hsiang Low,lowkh@comp.nus.edu.sg
+DAdaQuant: Doubly-adaptive quantization for communication-efficient Federated Learning,Robert H ¨onig,rhoenig@ethz.ch
+DNNR: Differential Nearest Neighbors Regression,Youssef Nader,youssef.nader@fu-berlin.de
+DNS: Determinantal Point Process Based Neural Network Sampler for Ensemble Reinforcement Learning,Hassam Sheikh,"hassam.sheikh@intel.com, hassamsheikh1@gmail.com"
+DRAGONN: Distributed Randomized Approximate Gradients of Neural Networks,Anshumali Shrivastava,anshumali@rice.edu
+Data Scaling Laws in NMT: The Effect of Noise and Architecture,Yamini Bansal,ybansal@g.harvard.edu
+Data-SUITE: Data-centric identification of in-distribution incongruous examples,Nabeel Seedat,ns741@cam.ac.uk
+Datamodels: Understanding Predictions with Data and Data with Predictions,Andrew Ilyas,ailyas@mit.edu
+De novo mass spectrometry peptide sequencing with a transformer model,Sewoong Oh,sewoong@cs.washington.edu
+Debiaser Beware: Pitfalls of Centering Regularized Transport Maps,Aram-Alexandre Pooladian,aramalexandre.pooladian@nyu.edu
+Deciphering Lasso-based Classification Through a Large Dimensional Analysis of the Iterative Soft-Thresholding Algorithm,Malik Tiomoko,malik.tiomoko@huawei.com
+Decision-Focused Learning: Through the Lens of Learning to Rank,Jayanta Mandi,jayanta.mandi@vub.be
+Deduplicating Training Data Mitigates Privacy Risks in Language Models,Nikhil Kandpal,nkandpa2@cs.unc.edu
+Deep Networks on Toroids: Removing Symmetries Reveals the Structure of Flat Regions in the Landscape Geometry,Fabrizio Pittorino,fabrizio.pittorino@unibocconi.it
+Deep equilibrium networks are sensitive to initialization statistics,Atish Agarwala,thetish@google.com
+Deep symbolic regression for recurrence prediction,Ascoli,stephane.dascoli@ens.fr
+DeepSpeed-MoE: Advancing Mixture-of-Experts Inference and Training to Power Next-Generation AI Scale,Samyam Rajbhandari,samyamr@microsoft.com
+Delayed Reinforcement Learning by Imitation,Pierre Liotet,pierre.liotet@polimi.it
+Deletion Robust Submodular Maximization over Matroids,Federico Fusco,fuscof@diag.uniroma1.it
+Demystifying the Adversarial Robustness of Random Transformation Defenses,Chawin Sitawarin,chawins@berkeley.edu
+Deploying Convolutional Networks on Untrusted Platforms Using 2D Holographic Reduced Representations,Edward Raff,Raff Edward@bah.com
+Detecting Adversarial Examples Is (Nearly) As Hard As Classifying Them,Florian Tram `er,tramer@cs.stanford.edu
+Dialog Inpainting: Turning Documents into Dialogs,Dialog Inpainting Core,dialoginpaintingcore@google.com
+Differentiable Top-k Classification Learning,Felix Petersen,felix.petersen@uni.kn
+Differentially Private Approximate Quantiles,Shachar Schnapp,schnapp@post.bgu.ac.il
+Differentially Private Community Detection for Stochastic Block Models,Mohamed Seif,mseif@email.arizona.edu
+Differentially Private Coordinate Descent for Composite Empirical Risk Minimization,Paul Mangold,paul.mangold@inria.fr
+Differentially Private Maximal Information Coefficients,John Lazarsfeld,john.lazarsfeld@yale.edu
+Diffusion Models for Adversarial Purification,Weili Nie,wnie@nvidia.com
+Diffusion bridges vector quantized variational autoencoders,Max Cohen,max.cohen@telecomsudparis.eu
+Direct Behavior Specification via Constrained Reinforcement Learning,Julien Roy,julien.roy@mila.quebec
+Discovering Generalizable Spatial Goal Representations via Graph-based Active Reward Learning,Aviv Netanyahu,avivn@mit.edu
+Discrete Probabilistic Inverse Optimal Transport,Patrick Shafto,patrick.shafto@gmail.com
+Discrete Tree Flows via Tree-Structured Permutations,Mai Elkady,melkady1@purdue.edu
+Disentangling Sources of Risk for Distributional Multi-Agent Reinforcement Learning,Kyunghwan Son,kevinson9473@kaist.ac.kr
+Distinguishing rule and exemplar-based generalization in learning systems,Ishita Dasgupta,idg@deepmind.com
+Distribution Regression with Sliced Wasserstein Kernels,Dimitri Meunier,dimitri.meunier.21@ucl.ac.uk
+Distributional Hamilton-Jacobi-Bellman Equations for Continuous-Time Reinforcement Learning,Harley Wiltzer,harley.wiltzer@mail.mcgill.ca
+Distributionally-Aware Kernelized Bandit Problems for Risk Aversion,Sho Takemori,takemori.sho@fujitsu.com
+Diversified Adversarial Attacks based on Conjugate Gradient Method,Keiichiro Yamamura,keiichiro.yamamura@kyudai.jp
+Do Differentiable Simulators Give Better Policy Gradients?,H.J.Terry Suh,hjsuh@mit.edu
+Do More Negative Samples Necessarily Hurt In Contrastive Learning?,Nishanth Dikkala,nishanthd@google.com
+Dual Decomposition of Convex Optimization Layers for Consistent Attention in Medical Images,Tom Ron,tomron27@campus.technion.ac.il
+EAT-C: Environment-Adversarial sub-Task Curriculum for Efficient Reinforcement Learning,Shuang Ao,shuang.ao@students.tus.edu.au
+Easy Variational Inference for Categorical Models via an Independent Binary Approximation,of Computer Science. Email:,michael.wojnowicz@tufts.edu
+Efficient Approximate Inference for Stationary Kernel on Frequency Domain,Yohan Jung,becre1776@kaist.ac.kr
+Efficient Computation of Higher-Order Subgraph Attribution via Message Passing,Shinichi Nakajima,nakajima@tu-berlin.de
+Efficient Distributionally Robust Bayesian Optimization with Worst-case Sensitivity,Sebastian Shenghong Tay,seb.tsh@gmail.com
+Efficient Learning of CNNs using Patch Based Features,Eran Malach,eran.malach@mail.huji.ac.il
+Efficient Low Rank Convex Bounds for Pairwise Discrete Graphical Models,Valentin Durante,valentin.durante@inrae.fr
+Efficient Model-based Multi-agent Reinforcement Learning via Optimistic Equilibrium Computation,Pier Giuseppe Sessa,sessap@ethz.ch
+Efficient Variance Reduction for Meta-learning,James Kwok,jamesk@cse.ust.hk
+Efficiently Learning the Topology and Behavior of a Networked Dynamical System Via Active Queries,S. S. Ravi,ssravi0@gmail.com
+End-to-End Balancing for Causal Continuous Treatment-Effect Estimation,Mohammad Taha Bahadori,bahadorm@amazon.com
+Entropic Causal Inference: Graph Identifiability,Spencer Compton,scompton@mit.edu
+Entropic Gromov-Wasserstein between Gaussian Distributions,"Nhat Ho, Tung Pham","minhnhat@utexas.edu,
+v.tungph4@vinai.io"
+EqR: Equivariant Representations for Data-Efficient Reinforcement Learning,Arnab Kumar Mondal,arnab.mondal@mila.quebec
+Equivariance versus Augmentation for Spherical Images,Daniel Persson,daniel.persson@chalmers.se
+Equivariant Diffusion for Molecule Generation in 3D,Emiel Hoogeboom,e.hoogeboom@uva.nl
+Equivariant Priors for compressed sensing with unknown orientation,Anna Kuzina,av.kuzina@yandex.ru
+Equivariant Quantum Graph Circuits,P ´eter Mernyei,pmernyei@gmail.com
+Error-driven Input Modulation: Solving the Credit Assignment Problem without a Backward Pass,Giorgia Dellaferrera,giorgia.dellaferrera@gmail.com
+Estimating and Penalizing Induced Preference Shifts in Recommender Systems,<md,c@berkeley.edu
+Estimation in Rotationally Invariant Generalized Linear Models via Approximate Message Passing,Ramji Venkataramanan,rv285@cam.ac.uk
+Evolving Curricula with Regret-Based Environment Design,Jack Parker-Holder,jackph@robots.ox.ac.uk
+Exact Learning of Preference Structure: Single-peaked Preferences and Beyond,Edith Elkind,edith.elkind@ox.ac.uk
+Exploiting Independent Instruments: Identification and Distribution Generalization,Sorawit Saengkyongam,ss@math.ku.dk
+Exploiting Redundancy: Separable Group Convolutional Networks on Lie Groups,Knigge,d.m.knigge@uva.nl
+Extended Unconstrained Features Model for Exploring Deep Neural Collapse,Tom Tirer,tirer.tom@gmail.com
+Extracting Latent State Representations with Linear Dynamics from Rich Observations,Abraham Frandsen,abef@cs.duke.edu
+FITNESS: (Fine Tune on New and Similar Samples) to detect anomalies in streams with drift and outliers,Abishek Sankararaman,abisanka@amazon.com
+FOCUS: Familiar Objects in Common and Uncommon Settings,Priyatham Kattakinda,pkattaki@umd.edu
+Failure and success of the spectral bias prediction for Laplace Kernel Ridge Regression: the case of low-dimensional data,Umberto M. Tomasini,umberto.tomasini@epfl.ch
+Fair and Fast k-Center Clustering for Data Summarization,Adam Kurpisz,adam.kurpisz@ifor.math.ethz.ch
+Fast Aquatic Swimmer Optimization with Differentiable Projective Dynamics and Neural Network Hydrodynamic Models,Elvis Nava,elvis.nava@ai.ethz.ch
+Fast Convex Optimization for Two-Layer ReLU Networks: Equivalent Model Classes and Cone Decompositions,Aaron Mishkin,amishkin@cs.stanford.edu
+Fast Finite Width Neural Tangent Kernel,Roman Novak,romann@google.com
+Fast Population-Based Reinforcement Learning on a Single Machine,Arthur Flajolet,a.flajolet@instadeep.com
+Fast Relative Entropy Coding with A* coding,Gergely Flamich,gf332@cam.ac.uk
+Fast rates for noisy interpolation require rethinking the effect of inductive bias,Konstantin Donhauser,konstantin.donhauser@ai.ethz.ch
+Faster Algorithms for Learning Convex Functions,Ali Siahkamari,siaa@bu.edu
+Faster Privacy Accounting via Evolving Discretization,Pritish Kamath,pritish@alum.mit.edu
+Feature Learning and Signal Propagation in Deep Neural Networks,Yizhang Lou,yizhang.lou@sjc.ox.ac.uk
+Feature Space Particle Inference for Neural Network Ensembles,Shingo Yashima,yashima.shingo@core.d-itlab.co.jp
+Feature and Parameter Selection in Stochastic Linear Bandits,Ahamdreza Moradipari,ahmadreza moradipari@ucsb.edu
+Feature selection using e-values,Subhabrata Majumdar,smajumdar@splunk.com
+FedNL: Making Newton-Type Methods Applicable to Federated Learning,Safaryan,mher.safaryan@gmail.com
+"FedNest: Federated Bilevel, Minimax, and Compositional Optimization",Davoud Ataee Tarzanagh,tarzanaq@umich.edu
+FedNew: A Communication-Efficient and Privacy-Preserving Newton-Type Method for Federated Learning,Anis Elgabli,anis.elgabli@oulu.fi
+FedScale: Benchmarking Model and System Performance of Federated Learning at Scale,Fan Lai,fanlai@umich.edu
+Federated Learning with Partial Model Personalization,Krishna Pillutla,pillutla@cs.washington.edu
+Federated Learning with Positive and Unlabeled Data,Yunhe Wangy,yunhe.wang@huawei.com
+Federated Minimax Optimization: Improved Convergence Analyses and Algorithms,Pranay Sharma,pranaysh@andrew.cmu.edu
+Federated Reinforcement Learning: Linear Speedup Under Markovian Sampling,Sajad Khodadadian,skhodadadian3@gatech.edu
+Fenrir: Physics-Enhanced Regression for Initial Value Problems,Filip Tronarp,ﬁlip.tronarp@uni-tuebingen.de
+Fictitious Play and Best-Response Dynamics in Identical Interest and Zero-Sum Stochastic Games,Lucas Baudin,lucas.baudin@dauphine.eu
+First-Order Regret in Reinforcement Learning with Linear Function Approximation: A Robust Estimation Approach,Andrew Wagenmaker,ajwagen@cs.washington.edu
+Fisher SAM: Information Geometry and Sharpness Aware Minimisation,Minyoung Kim,mikim21@gmail.com
+Fishr: Invariant Gradient Variances for Out-of-Distribution Generalization,Alexandre Ram ´e,alexandre.rame@sorbonneuniversite.fr
+Flashlight: Enabling Innovation in Tools for Machine Learning,Jacob Kahn,jacobkahn@fb.com
+"Fluctuations, Bias, Variance & Ensemble of Learners: Exact Asymptotics for Convex Losses in High-Dimension",Bruno Loureiro,bruno.loureiro@epﬂ.ch
+"For Learning in Symmetric Teams, Local Optima are Global Nash Equilibria",Scott Emmons,emmons@berkeley.edu
+Forget-free Continual Learning with Winning Subnetworks,Chang D. Yoo,cd_yoo@kaist.ac.kr
+Framework for Evaluating Faithfulness of Local Explanations,Sanjoy Dasgupta,dasgupta@eng.ucsd.edu
+FriendlyCore: Practical Differentially Private Aggregation,Eliad Tsfadia,eliadtsfadia@gmail.com
+From Dirichlet to Rubin: Optimistic Exploration in RL without Bonuses,Daniil Tiapkin,dtyapkin@hse.ru
+From Noisy Prediction to True Label: Noisy Prediction Calibration via Generative Model,Il-Chul Moon,icmoon@kaist.ac.kr
+From block-Toeplitz matrices to differential equations on graphs: towards a general theory for scalable masked Transformers,Krzysztof Choromanski,kchoro@google.com
+From data to functa: Your data point is a function and you can treat it like one,Emilien Dupont,dupont@stats.ox.ac.uk
+Fully-Connected Network on Noncompact Symmetric Space and Ridgelet Transform based on Helgason-Fourier Analysis,Sho Sonoda,sho.sonoda@riken.jp
+Function-space Inference with Sparse Implicit Processes,Santana,simon.rodriguez@icmat.es
+Functional Generalized Empirical Likelihood Estimation for Conditional Moment Restrictions,Heiner Kremer,hkremer@tuebingen.mpg.de
+Functional Output Regression with Infimal Convolution: Exploring the Huber and $ε$-insensitive Losses,Alex Lambert,alex.lambert@kuleuven.be
+GLIDE: Towards Photorealistic Image Generation and Editing with Text-Guided Diffusion Models,Alex Nichol,alex@openai.com
+GNNRank: Learning Global Rankings from Pairwise Comparisons via Directed Graph Neural Networks,Mihai Cucuringu,mihai.cucuringu@stats.ox.ac.uk
+Gaussian Process Uniform Error Bounds with Unknown Hyperparameters for Safety-Critical Applications,Alexandre Capone,alexandre.capone@tum.de
+GenLabel: Mixup Relabeling using Generative Models,Kangwook Lee,kw1jjang@gmail.com
+"General-purpose, long-context autoregressive modeling with Perceiver AR",Curtis Hawthorne,fjord@google.com
+Generalised Policy Improvement with Geometric Policy Composition,Shantanu Thakoor,thakoor@deepmind.com
+Generalization Bounds using Lower Tail Exponents in Stochastic Optimizers,Liam Hodgkinson,liam.hodgkinson@gmail.com
+Generalization and Robustness Implications in Object-Centric Learning,Andrea Dittadi,adit@dtu.dk
+Generalized Beliefs for Cooperative AI,Darius Muglich,dariusm1997@yahoo.com
+Generalized Leverage Scores: Geometric Interpretation and Applications,Bruno Ordozgoiti,b.[lastname]@qmul.ac.uk
+Generalized Results for the Existence and Consistency of the MLE in the Bradley-Terry-Luce Model,Heejong Bong,hbong@andrew.cmu.edu
+Generalized Strategic Classification and the Case of Aligned Incentives,Nir Rosenfeld,nirr@cs.technion.ac.il
+Generalizing to New Physical Systems via Context-Informed Dynamics Model,Matthieu Kirchmeyer,matthieu.kirchmeyer@sorbonne-universite.fr
+Generating Distributional Adversarial Examples to Evade Statistical Detectors,Yigitcan Kaya,cankaya@umd.edu
+Generative Cooperative Networks for Natural Language Generation,Sylvain Lamprier,sylvain.lamprier@isir.upmc.fr
+Generative Modeling for Multi-task Visual Learning,Zhipeng Bao,zbao@cs.cmu.edu
+Generative Trees: Adversarial and Copycat,Richard Nock,richardnock@google.com
+"Generic Coreset for Scalable Learning of Monotonic Kernels: Logistic Regression, Sigmoid and more",Elad Tolochinsky,eladt26@gmail.com
+Geometric Multimodal Contrastive Representation Learning,Miguel Vasco,miguel.vasco@tecnico.ulisboa.pt
+Goal Misgeneralization in Deep Reinforcement Learning,Lauro Langosco,langosco.lauro@gmail.com
+Gradient Based Clustering,Aleksandar Armacki,aarmacki@andrew.cmu.edu
+Gradient Descent on Neurons and its Link to Approximate Second-order Optimization,Frederik Benzing,benzingf@inf.ethz.ch
+Graph-Coupled Oscillator Networks,T. Konstantin Rusch,konstantin.rusch@sam.math.ethz.ch
+Guarantees for Epsilon-Greedy Reinforcement Learning with Function Approximation,Christoph Dann,cdann@cdann.net
+Hardness and Algorithms for Robust and Sparse Optimization,Eric Price,ecprice@gmail.com
+Head2Toe: Utilizing Intermediate Representations for Better Transfer Learning,Utku Evci,evcu@google.com
+Hermite Polynomial Features for Private Data Generation,Mi Jung Park,mijungp@cs.ubc.ca
+Hindering Adversarial Attacks with Implicit Neural Representations,Andrei A. Rusu,andrei@deepmind.com
+History Compression via Language Models in Reinforcement Learning,Fabian Paischer,paischer@ml.jku.at
+How Faithful is your Synthetic Data? Sample-level Metrics for Evaluating and Auditing Generative Models,A. M. Alaa,amalaa@mit.edu
+How Tempering Fixes Data Augmentation in Bayesian Neural Networks,Gregor Bachmann,gregor.bachmann@inf.ethz.ch
+How to Stay Curious while avoiding Noisy TVs using Aleatoric Uncertainty Estimation,Augustine Mavor-Parker,a.mavorparker@cs.ucl.ac.uk
+How to Steer Your Adversary: Targeted and Efficient Model Stealing Defenses with Gradient Redirection,Mantas Mazeika,mantas3@illinois.edu
+How to Train Your Wide Neural Network Without Backprop: An Input-Weight Alignment Perspective,Akhilan Boopathy,akhilan@mit.edu
+HyperImpute: Generalized Iterative Imputation with Automatic Model Selection,Bogdan Cebere,bcc38@cam.ac.uk
+HyperTransformer: Model Generation for Supervised and Semi-Supervised Few-Shot Learning,Andrey Zhmoginov,azhmogin@google.com
+"IGLUE: A Benchmark for Transfer Learning across Modalities, Tasks, and Languages",Emanuele Bugliarello,emanuele@di.ku.dk
+Identifiability Conditions for Domain Adaptation,Ishaan Gulrajani,igul@stanford.edu
+Image-to-Image Regression with Distribution-Free Uncertainty Quantification and Applications in Imaging,Anastasios N. Angelopoulos,angelopoulos@berkeley.edu
+Imitation Learning by Estimating Expertise of Demonstrators,Mark Beliaev,mbeliaev@ucsb.edu
+Implicit Bias of Linear Equivariant Networks,Bobak T. Kiani,bkiani@mit.edu
+Implicit Bias of the Step Size in Linear Diagonal Neural Networks,Mor Shpigel Nacson,mor.shpigel@gmail.com
+Implicit Regularization in Hierarchical Tensor Factorization and Deep Convolutional Neural Networks,Noam Razin,noamrazin@mail.tau.ac.il
+Implicit Regularization with Polynomial Growth in Deep Tensor Factorization,Kais Hariz,kais.hariz@univamu.fr
+Improved Convergence Rates for Sparse Approximation Methods in Kernel-Based Learning,Sattar Vakili,sattr.vakili@mtkresearch.com
+Improved Regret for Differentially Private Exploration in Linear MDP,Dung Daniel Ngo,ngo00054@umn.edu
+Improved StyleGAN-v2 based Inversion for Out-of-Distribution Images,Rakshith Subramanyam,rsubra17@asu.edu
+Improving Ensemble Distillation With Weight Averaging and Diversifying Perturbation,Giung Nam,giung@kaist.ac.kr
+Improving Language Models by Retrieving from Trillions of Tokens,Sebastian Borgeaud,sborgeaud@deepmind.com
+Improving Mini-batch Optimal Transport via Partial Transportation,Khai Nguyen,khainb@utexas.edu
+Improving Robustness against Real-World and Worst-Case Distribution Shifts through Decision Region Quantification,Leo Schwinn,leo.schwinn@fau.de
+Improving Transformers with Probabilistic Attention Keys,Tan Nguyen,tanmnguyen89@ucla.edu
+In defense of dual-encoders for neural ranking,Krishna Menon,adityakmenon@google.com
+Individual Preference Stability for Clustering,S. Ahmadi,saba@ttic.edu
+Inducing Causal Structure for Interpretable Neural Networks,Atticus Geiger,atticusg@stanford.edu
+Inductive Matrix Completion: No Bad Local Minima and a Fast Algorithm,Pini Zilber,pini.zilber@weizmann.ac.il
+Influence-Augmented Local Simulators: a Scalable Solution for Fast Deep RL in Large Networked Systems,Miguel Suau,m.suadecastro@tudelft.nl
+Information Discrepancy in Strategic Learning,Yahav Bechavod,yahav.bechavod@cs.huji.ac.il
+Injecting Logical Constraints into Neural Networks via Straight-Through Estimators,Joohyung Lee,joolee@asu.edu
+Input Dependent Sparse Gaussian Processes,Bahram Jafrasteh,jafrasteh.bahram@inibica.es;bahram.jafrasteh@uam.es
+Instance Dependent Regret Analysis of Kernelized Bandits,Shubhanshu Shekhar,shubhan2@andrew.cmu.edu
+Interactive Correlation Clustering with Existential Cluster Constraints,Rico Angell,rangell@cs.umass.edu
+Interactive Inverse Reinforcement Learning for Cooperative Games,Thomas Kleine B ¨uning,thomkl@ifi.uio.no
+Interactively Learning Preference Constraints in Linear Bandits,David Lindner,david.lindner@inf.ethz.ch
+Interpretable Neural Networks with Frank-Wolfe: Sparse Relevance Maps and Relevance Orderings,Jan Macdonald,macdonald@math.tu-berlin.de
+Interpretable Off-Policy Learning via Hyperbox Search,Daniel Tschernutter,dtschernutter@ethz.ch
+Interpretable and Generalizable Graph Learning via Stochastic Attention Mechanism,Siqi Miao,miao61@purdue.edu
+Invariant Ancestry Search,Phillip B. Mogensen,pbm@math.ku.dk
+Inverse Contextual Bandits: Learning How Behavior Evolves over Time,Alihan H ¨uy¨uk,ah2075@cam.ac.uk
+Investigating Generalization by Controlling Normalized Margin,Farhang,afarhang@caltech.edu
+Iterative Hard Thresholding with Adaptive Regularization: Sparser Solutions Without Sacrificing Runtime,Kyriakos Axiotis,kaxiotis@mit.edu
+It’s Raw! Audio Generation with State-Space Models,Karan Goel,kgoel@cs.stanford.edu
+Kernel Methods for Radial Transformed Compositional Data with Many Zeros,Jeongyoun Ahn,jyahn@kaist.ac.kr
+Kernelized Multiplicative Weights for 0/1-Polyhedral Games: Bridging the Gap Between Learning in Extensive-Form and Normal-Form Games,Gabriele Farina,gfarina@cs.cmu.edu
+Knowledge Base Question Answering by Case-based Reasoning over Subgraphs,Rajarshi Das,rajarshi@cs.washington.edu
+Knowledge-Grounded Self-Rationalization via Extractive and Natural Language Explanations,Bodhisattwa Prasad Majumder,bmajumde@eng.ucsd.edu
+Koopman Q-learning: Offline Reinforcement Learning via Symmetries of Dynamics,Matthias Weissenbacher,matthias.weissenbacher@a.riken.jp
+LCANets: Lateral Competition Improves Robustness Against Corruption and Attack,Michael Teti,mteti@lanl.gov
+LIDL: Local Intrinsic Dimension Estimation Using Approximate Likelihood,Piotr Tempczyk,piotr.tempczyk@mimuw.edu.pl
+LIMO: Latent Inceptionism for Targeted Molecule Generation,Michael Gilson,mgilson@health.ucsd.edu
+LSB: Local Self-Balancing MCMC in Discrete Spaces,Emanuele Sansone,emanuele.sansone@kuleuven.be
+Label Ranking through Nonparametric Regression,Eleni Psaroudaki,epsaroudaki@mail.ntua.gr
+Label-Descriptive Patterns and Their Application to Characterizing Classification Errors,Michael A. Hedderich,mhedderich@lsv.uni-saarland.de
+Label-Free Explainability for Unsupervised Models,Jonathan Crabb ´e,jc2133@cam.ac.uk
+Lagrangian Method for Q-Function Learning (with Applications to Machine Translation),Huang Bojun,bojhuang@gmail.com
+Large Batch Experience Replay,Thibault Lahire,thibaultlahire.research@gmail.com
+Last Iterate Risk Bounds of SGD with Decaying Stepsize for Overparameterized Linear Regression,Vladimir Braverman,vova@cs.jhu.edu
+Lazy Estimation of Variable Importance for Large Neural Networks,Rebecca Willett,willett@uchicago.edu
+LeNSE: Learning To Navigate Subgraph Embeddings for Large-Scale Combinatorial Optimisation,Giovanni Montana,g.montana@warwick.ac.uk
+Learning Dynamics and Generalization in Deep Reinforcement Learning,Clare Lyle,clare.lyle@cs.ox.ac.uk
+Learning Efficient and Robust Ordinary Differential Equations via Invertible Neural Networks,Weiming Zhi,weiming.zhi@sydney.edu.au
+Learning General Halfspaces with Adversarial Label Noise via Online Gradient Descent,Vasilis Kontonis,kontonis@wisc.edu
+Learning Stable Classifiers by Transferring Unstable Features,Yujia Bao,yujia@csail.mit.edu
+Learning Symmetric Embeddings for Equivariant World Models,Jung Yeon Park,park.jungy@northeastern.edu
+Learning fair representation with a parametric integral probability metric,Yongdai Kim,ydkim0903@gmail.com
+Learning inverse folding from millions of predicted structures,Chloe Hsu,chloehsu@berkeley.edu
+Learning of Cluster-based Feature Importance for Electronic Health Record Time-series,Henrique Aguiar,henrique.aguiar@eng.ox.ac.uk
+Learning to Cut by Looking Ahead: Cutting Plane Selection via Imitation Learning,Max Paulus,max.paulus@inf.ethz.ch
+"Learning to Hash Robustly, Guaranteed",Daniel Beaglehole,dbeaglehole@ucsd.edu
+Learning to Infer Structures of Network Games,Emanuele Rossi,emanuele.rossi1909@gmail.com
+Learning to Predict Graphs with Fused Gromov-Wasserstein Barycenters,Luc Brogat-Motte,luc.motte@telecom-paris.fr
+Learning-based Optimisation of Particle Accelerators Under Partial Observability Without Real-World Training,Kaiser,jan.kaiser@desy.de
+Least Squares Estimation using Sketched Data with Heteroskedastic Errors,Sokbae Lee,sl3841@columbia.edu
+Leverage Score Sampling for Tensor Product Matrices in Input Sparsity Time,David Woodruff,dwoodruf@cs.cmu.edu
+Leveraging Approximate Symbolic Models for Reinforcement Learning via Skill Diversity,Lin Guan,lguan9@asu.edu
+Lie Point Symmetry Data Augmentation for Neural PDE Solvers,Johannes Brandstetter,brandstetter@ml.jku.at
+Lightweight Projective Derivative Codes for Compressed Asynchronous Gradient Descent,Pedro Soto,psoto@gradcenter.cuny.edu
+Linear Adversarial Concept Erasure,Shauli Ravfogel,shauli.ravfogel@gmail.com
+Linear-Time Gromov Wasserstein Distances using Low Rank Couplings and Costs,meyer scetbon,meyer.scetbon@ensae.fr
+Local Linear Convergence of Douglas-Rachford for Linear Programming: a Probabilistic Analysis,Ois´ın Faust,opbf2@maths.cam.ac.uk
+Locally Sparse Neural Networks for Tabular Biomedical Data,Yuval Kluger,yuval.kluger@yale.edu
+Log-Euclidean Signatures for Intrinsic Distances Between Unaligned Datasets,Tal Shnitzer,talsd@mit.edu
+Low-Complexity Deep Convolutional Neural Networks on Fully Homomorphic Encryption Using Multiplexed Parallel Convolutions,Joon-Woo Lee,joonwoo42@snu.ac.kr
+LyaNet: A Lyapunov Framework for Training Neural ODEs,Ivan Dario Jimenez Rodriguez,ivan.jimenez@caltech.edu
+MAML and ANIL Provably Learn Representations,Liam Collins,liamc@utexas.edu
+MASER: Multi-Agent Reinforcement Learning with Subgoals Generated from Experience Replay Buffer,Youngchul Sung,ycsung@kaist.ac.kr
+Marginal Tail-Adaptive Normalizing Flows,Mike Laszkiewicz,Mike.Laszkiewicz@rub.de
+Markov Chain Monte Carlo for Continuous-Time Switching Dynamical Systems,Heinz Koeppl,heinz.koeppl@tudarmstadt.de
+Maslow’s Hammer in Catastrophic Forgetting: Node Re-Use vs. Node Activation,Sebastian Lee,sebastian.lee14@imperial.ac.uk
+Massively Parallel $k$-Means Clustering for Perturbation Resilient Instances,Vincent Cohen-Addad,cohenaddad@google.com
+Matching Learned Causal Effects of Neural Networks with Domain Priors,Sai Srinivas Kancheti,cs21resch01004@iith.ac.in
+Matching Normalizing Flows and Probability Paths on Manifolds,Heli Ben-Hamu,heli.benhamu@weizmann.ac.il
+Meaningfully debugging model mistakes using conceptual counterfactual explanations,Mert Yuksekgonul,merty@stanford.edu
+Measure Estimation in the Barycentric Coding Model,Matthew Werenski,matthew.werenski@tufts.edu
+Measuring Representational Robustness of Neural Networks Through Shared Invariances,Vedant Nanda,vedant@cs.umd.edu
+Measuring dissimilarity with diffeomorphism invariance,Th ´eophile Cantelobre,theophile.cantelobre@inria.fr
+Memory-Based Model Editing at Scale,Eric Mitchell,eric.mitchell@cs.stanford.edu
+Meta-Learning Hypothesis Spaces for Sequential Decision-making,Parnian Kassraie,pkassraie@ethz.ch
+Minimax Classification under Concept Drift with Multidimensional Adaptation and Performance Guarantees,Ver´ onica ´Alvarez,valvarez@bcamath.org
+Minimizing Control for Credit Assignment with Strong Feedback,Alexander Meulemans,ameulema@ethz.ch
+Minimum Cost Intervention Design for Causal Effect Identification,Sina Akbari,sina.akbari@epﬂ.ch
+Mirror Learning: A Unifying Framework of Policy Optimisation,Jakub Grudzien Kuba,jakub.grudzien@new.ox.ac.uk
+Mitigating Gender Bias in Face Recognition using the von Mises-Fisher Mixture Model,JeanR´emy Conti,jeanremy.conti@telecom-paris.fr
+Mitigating Modality Collapse in Multimodal VAEs via Impartial Optimization,Adri ´an Javaloy,ajavaloy@cs.uni-saarland.de
+Model Selection in Batch Policy Optimization,Jonathan N. Lee,jnl@stanford.edu
+Model soups: averaging weights of multiple fine-tuned models improves accuracy without increasing inference time,<mitchn,w@uw.edu
+Model-Value Inconsistency as a Signal for Epistemic Uncertainty,Angelos Filos,angelos.ﬁlos@cs.ox.ac.uk
+Modeling Irregular Time Series with Continuous Recurrent Units,Mona Schirmer,mona.schirmer@ensae.fr
+Modeling Strong and Human-Like Gameplay with KL-Regularized Search,Athul Paul Jacob,apjacob@mit.edu
+Modeling Structure with Undirected Neural Networks,Tsvetomila Mihaylova,tsvetomila.mihaylova@tecnico.ulisboa.pt
+Modular Conformal Calibration,Charles Marx,ctmarx@stanford.edu
+Monarch: Expressive Structured Matrices for Efficient and Accurate Training,Tri Dao,trid@cs.stanford.edu
+More Efficient Sampling for Tensor Decomposition With Worst-Case Guarantees,Osman Asif Malik,oamalik@lbl.gov
+Multi-Task Learning as a Bargaining Game,Aviv Navon,aviv.navon@biu.ac.il
+Multi-scale Feature Learning Dynamics: Insights for Double Descent,Mohammad Pezeshki,pezeshki@mila.quebec
+Multiclass learning with margin: exponential rates with no bias-variance trade-off,Stefano Vigogna,vigogna@mat.uniroma2.it
+Multicoated Supermasks Enhance Hidden Networks,Yasuyuki Okoshi,okoshi.yasuyuki@artic.iir.titech.ac.jp
+Multirate Training of Neural Networks,Tiffany Vlaar,Tiffany.Vlaar@ed.ac.uk
+NISPA: Neuro-Inspired Stability-Plasticity Adaptation for Continual Learning in Sparse Networks,Constantine Dovrolis,constantine@gatech.edu
+NOMU: Neural Optimization-based Model Uncertainty,Jakob Weissteiner,weissteiner@iﬁ.uzh.ch
+Near-Exact Recovery for Tomographic Inverse Problems via Deep Learning,Martin Genzel,martingenzel@gmail.com
+Near-optimal rate of consistency for linear models with missing values,Alexis Ayme,alexis.ayme@sorbonne-universite.fr
+Nested Bandits,Panayotis Mertikopoulos,panayotis.mertikopoulos@imag.fr
+Nesterov Accelerated Shuffling Gradient Method for Convex Optimization,Lam M. Nguyen,LamNguyen.MLTD@ibm.com
+Neural Fisher Discriminant Analysis: Optimal Neural Network Embeddings in Polynomial Time,Burak Bartan,bbartan@stanford.edu
+Neural Inverse Kinematic,Raphael Bensadoun,raphael@menteebot.com
+"Neural Language Models are not Born Equal to Fit Brain Data, but Training Helps",Alexandre Pasquiou,alexandre.pasquiou@inria.fr
+Neural Laplace: Learning diverse classes of differential equations in the Laplace domain,Samuel Holt,sih31@cam.ac.uk
+Neural Network Poisson Models for Behavioural and Neural Spike Train Data,Amir Dezfouli,amir.dezfouli@data61.csiro.au
+Neural Network Pruning Denoises the Features and Makes Local Connectivity Emerge in Visual Tasks,Franco Pellegrini,franco.pellegrini@phys.ens.fr
+Neural Tangent Kernel Analysis of Deep Narrow Neural Networks,Albert No,albertno@hongik.ac.kr
+Neural Tangent Kernel Beyond the Infinite-Width Limit: Effects of Depth and Initialization,Mariia Seleznova,selez@math.lmu.de
+Neural Tangent Kernel Empowered Federated Learning,Chau-Wai Wong,chauwai.wong@ncsu.edu
+Neuro-Symbolic Language Modeling with Automaton-augmented Retrieval,Uri Alon,ualon@cs.cmu.edu
+Neurocoder: General-Purpose Computation Using Stored Neural Programs,Hung Le,thai.le@deakin.edu.au
+Neurotoxin: Durable Backdoors in Federated Learning,Ashwinee Panda,ashwinee@princeton.edu
+Non-Vacuous Generalisation Bounds for Shallow Neural Networks,Felix Biggs,contact@felixbiggs.com
+Nonlinear Feature Diffusion on Hypergraphs,Konstantin Prokopchik,konstantin.prokopchik@gssi.it
+Nonparametric Involutive Markov Chain Monte Carlo,Carol Mak,pui.mak@cs.ox.ac.uk
+Nyström Kernel Mean Embeddings,Antoine Chatalic,first.last@dibris.unige.it
+Object Permanence Emerges in a Random Walk along Memory,Pavel Tokmakov,pavel.tokmakov@tri.global
+Off-Policy Evaluation for Large Action Spaces via Embeddings,Yuta Saito,ys552@cornell.edu
+Offline Meta-Reinforcement Learning with Online Self-Supervision,Vitchyr H. Pong,vitchyr@eecs.berkeley.edu
+Offline RL Policies Should Be Trained to be Adaptive,Dibya Ghosh,dibya@berkeley.edu
+On Implicit Bias in Overparameterized Bilevel Optimization,Paul Vicol,pvicol@cs.toronto.edu
+On Last-Iterate Convergence Beyond Zero-Sum Games,Ioannis Anagnostides,ianagnos@cs.cmu.edu
+On Learning Mixture of Linear Regressions in the Non-Realizable Setting,Soumyabrata Pal,soumyabrata@google.com
+On Measuring Causal Contributions via do-interventions,Yonghan Jung,jung222@purdue.edu
+On the Adversarial Robustness of Causal Algorithmic Recourse,Ricardo Dominguez-Olmedo,ricardo.olmedo@tuebingen.mpg.de
+On the Convergence of Inexact Predictor-Corrector Methods for Linear Programming,Gregory Dexter,gdexter@purdue.edu
+On the Difficulty of Defending Self-Supervised Learning against Model Extraction,Adam Dziedzic,adam.dziedzic@utoronto.ca
+On the Effects of Artificial Data Modification,Antonia Marcu,am1g15@soton.ac.uk
+On the Finite-Time Complexity and Practical Computation of Approximate Stationarity Concepts of Lipschitz Functions,Anthony Man-Cho So,manchoso@se.cuhk.edu.hk
+On the Hidden Biases of Policy Mirror Ascent in Continuous Action Spaces,Amrit Singh Bedi,amritbd@umd.edu
+On the Impossibility of Learning to Cooperate with Adaptive Partner Strategies in Repeated Games,Robert Loftin,R.T.Loftin@tudelft.nl
+On the Practicality of Deterministic Epistemic Uncertainty,"Janis, Postels",jpostels@ethz.ch
+On the Robustness of CountSketch to Adaptive Inputs,< edith@cohenwang.com,lyuxin1999@gmail.com
+On the Surrogate Gap between Contrastive and Supervised Losses,Han Bao (currently with Kyoto University),bao@i.kyoto-u.ac.jp
+One-Pass Algorithms for MAP Inference of Nonsymmetric Determinantal Point Processes,Aravind Reddy,aravind.reddy@cs.northwestern.edu
+One-Pass Diversified Sampling with Application to Terabyte-Scale Genomic Sequence Streams,Benjamin Coleman,brc7@rice.edu
+Online Algorithms with Multiple Predictions,Keerti Anand,kanand@cs.duke.edu
+Online Balanced Experimental Design,David Arbour,darbour26@gmail.com
+Online Learning for Min Sum Set Cover and Pandora’s Box,Evangelia Gergatsouli,evagerg@cs.wisc.edu
+Online Learning with Knapsacks: the Best of Both Worlds,Matteo Castiglioni,matteo.castiglioni@polimi.it
+Online and Consistent Correlation Clustering,Andreas Maggiori,andreas.maggiori@epﬂ.ch
+Only tails matter: Average-Case Universality and Robustness in the Convex Regime,Leonardo Cunha,leonardocunha2107@gmail.com
+Optimal Algorithms for Mean Estimation under Local Differential Privacy,Hilal Asi,asi@stanford.edu
+Optimal Clipping and Magnitude-aware Differentiation for Improved Quantization-aware Training,Charbel Sakr,csakr@nvidia.com
+Optimal and Efficient Dynamic Regret Algorithms for Non-Stationary Dueling Bandits,Aadirupa Saha,aasa@microsoft.com
+Optimistic Linear Support and Successor Features as a Basis for Optimal Policy Transfer,Lucas N. Alegre,lnalegre@inf.ufrgs.br
+Optimizing Sequential Experimental Design with Deep Reinforcement Learning,"Tom, Blau",tom.blau@data61.csiro.au
+Optimizing Tensor Network Contraction Using Reinforcement Learning,Eli Merom,emeirom@nvidia.com
+Orchestra: Unsupervised Federated Learning via Globally Consistent Clustering,Ekdeep Singh Lubana,eslubana@umich.edu
+Order Constraints in Optimal Transport,Fabian Lim,ﬂim@sg.ibm.com
+Overcoming Oscillations in Quantization-Aware Training,Markus Nagel,markusn@qti.qualcomm.com
+PAC-Bayesian Bounds on Rate-Efficient Classifiers,A. Abbas,alhabib.abbas.13@ucl.ac.uk
+PAC-Net: A Model Pruning Approach to Inductive Transfer Learning,Sanghoon Myung,shoon.myung@samsung.com
+PAGE-PG: A Simple and Loopless Variance-Reduced Policy Gradient Method with Probabilistic Gradient Estimation,Matilde Gargiani,gmatilde@ethz.ch
+PINs: Progressive Implicit Networks for Multi-Scale Neural Representations,Zoe Landgraf,zoelandgraf@fb.com
+PLATINUM: Semi-Supervised Model Agnostic Meta-Learning using Submodular Mutual Information,Suraj Kothawade,suraj.kothawade@utdallas.edu
+POEM: Out-of-Distribution Detection with Posterior Sampling,Yifei Ming,ming5@wisc.edu
+POET: Training Neural Networks on Tiny Devices with Integrated Rematerialization and Paging,Patil,shishirpatil@berkeley.edu
+Pairwise Conditional Gradients without Swap Steps and Sparser Kernel Herding,Kazuma Tsuji,kazumatsuji.research@gmail.com
+Parsimonious Learning-Augmented Caching,Sungjin Im,sjin.im@gmail.com
+Path-Aware and Structure-Preserving Generation of Synthetically Accessible Molecules,Yousung Jung,ysjn@kaist.ac.kr
+Path-Gradient Estimators for Continuous Normalizing Flows,Pan Kessel,pan.kessel@tu-berlin.de
+Personalization Improves Privacy-Accuracy Tradeoffs in Federated Learning,Alberto Bietti,alberto.bietti@nyu.edu
+Personalized Federated Learning through Local Memorization,Othmane Marfoq,othmane.marfoq@inria.fr
+Planning with Diffusion for Flexible Behavior Synthesis,janner@berkeley.edu,yilundu@mit.edu
+Plug & Play Attacks: Towards Robust and Flexible Model Inversion Attacks,Lukas Struppek,lukas.struppek@cs.tu-darmstadt.de
+Plug-In Inversion: Model-Agnostic Inversion for Vision with Data Augmentations,Amin Ghiasi,ghiasi@umd.edu
+PoF: Post-Training of Feature Extractor for Improving Generalization,Ikuro Sato,isato@c.titech.ac.jp
+Power-Law Escape Rate of SGD,Takashi Mori,takashi.mori.fh@riken.jp
+Practical Almost-Linear-Time Approximation Algorithms for Hybrid and Overlapping Graph Clustering,Konstantinos Ameranis,kameranis@uchicago.edu
+Preconditioning for Scalable Gaussian Process Hyperparameter Optimization,Jonathan Wenger,jonathan.wenger@uni-tuebingen.de
+Principal Component Flows,Edmond Cunningham,edmondcunnin@cs.umass.edu
+"Prioritized Training on Points that are Learnable, Worth Learning, and not yet Learnt",Sören Mindermann,soeren.mindermann@gmail.com
+Private frequency estimation via projective geometry,Vitaly Feldman,vitaly.edu@gmail.com
+Probabilistic ODE Solutions in Millions of Dimensions,Nicholas Kr ¨amer,nicholas.kraemer@uni-tuebingen.de
+Probabilistically Robust Learning: Balancing Average and Worst-case Performance,Alexander Robey,arobey1@seas.upenn.edu
+Prototype Based Classification from Hierarchy to Fairness,Mycal Tucker,mycal@mit.edu
+Proving Theorems using Incremental Learning and Hindsight Experience Replay,Eser Ayg ¨un,eser@deepmind.com
+ProxSkip: Yes! Local Gradient Steps Provably Lead to Communication Acceleration! Finally!,Peter Richt ´arik,peter.richtarik@kaust.edu.sa
+Proximal Denoiser for Convergent Plug-and-Play Optimization with Nonconvex Regularization,Samuel Hurault,samuel.hurault@math.u-bordeaux.fr
+Proximal and Federated Random Reshuffling,Konstantin Mishchenko,konsta.mish@gmail.com
+Public Data-Assisted Mirror Descent for Private Model Training,Arun Ganesh,arunganesh@berkeley.edu
+Pure Noise to the Rescue of Insufficient Data: Improving Imbalanced Classification by Training on Random Noise Images,Shiran Zada,shiran.elyahuzada@weizmann.ac.il
+Quantifying and Learning Linear Symmetry-Based Disentanglement,Loek Tonnaer,l.m.a.tonnaer@tue.nl
+Quantum-Inspired Algorithms from Randomized Numerical Linear Algebra,Kenneth Clarkson,klclarks@us.ibm.com
+RUMs from Head-to-Head Contests,Matteo Almanza,almanza@di.uniroma1.it
+Random Gegenbauer Features for Scalable Kernel Methods,"insu.han@yale.edu >, Amir Zandieh",azandieh@mpiinf.mpg.de
+Re-evaluating Word Mover’s Distance,Sato,r.sato@ml.ist.i.kyoto-u.ac.jp
+Reconstructing Nonlinear Dynamical Systems from Multi-Modal Time Series,Daniel Durstewitz,daniel.durstewitz@zimannheim.de
+Refined Convergence Rates for Maximum Likelihood Estimation under Finite Mixture Models,Tudor Manole,tmanole@stat.cmu.edu
+Regret Bounds for Stochastic Shortest Path Problems with Linear Function Approximation,Daniel Vial,dvial@utexas.edu
+Regret Minimization with Performative Feedback,Meena Jagadeesan,mjagadeesan@berkeley.edu
+Reinforcement Learning with Action-Free Pre-Training from Videos,Younggyo Seo,younggyo.seo@kaist.ac.kr
+Representation Topology Divergence: A Method for Comparing Neural Network Representations.,Serguei Barannikov,S.Barannikov@skoltech.ru
+Rethinking Fano’s Inequality in Ensemble Learning,Morishita,terufumi.morishita.wp@hitachi.com
+Retrieval-Augmented Reinforcement Learning,Anirudh Goyal,anirudhgoyal9119@gmail.com
+Retroformer: Pushing the Limits of End-to-end Retrosynthesis Transformer,Chang-Yu Hsieh,kimhsieh@tencent.com
+Reverse Engineering $\ell_p$ attacks: A block-sparse optimization approach with recovery guarantees,Darshan Thaker,dbthaker@jhu.edu
+Reverse Engineering the Neural Tangent Kernel,James B. Simon,james.simon@berkeley.edu
+Revisiting Contrastive Learning through the Lens of Neighborhood Component Analysis: an Integrated Framework,Ching-Yun Ko,cyko@mit.edu
+Revisiting Label Smoothing and Knowledge Distillation Compatibility: What was Missing?,Ngai-Man Cheung,ngaiman cheung@sutd.edu.sg
+Revisiting the Effects of Stochasticity for Hamiltonian Samplers,Giulio Franzese,giulio.franzese@eurecom.fr
+RieszNet and ForestRiesz: Automatic Debiased Machine Learning with Neural Nets and Random Forests,V´ıctor Quintas-Mart ´ınez,vquintas@mit.edu
+Robin Hood and Matthew Effects: Differential Privacy Has Disparate Impact on Synthetic Data,Georgi Ganev,georgi.ganev.16@ucl.ac.uk
+Robust Counterfactual Explanations for Tree-Based Ensembles,Sanghamitra Dutta,sanghamitra2612@gmail.com
+Robust Fine-Tuning of Deep Neural Networks with Hessian-based Generalization Guarantees,All authors,"{h.ju, li.dongyu,
+ho.zhang }@northeastern.edu"
+Robust Kernel Density Estimation with Median-of-Means principle,Batiste Le Bars,batiste.lebars@inria.fr
+Robust Multi-Objective Bayesian Optimization Under Input Noise,Samuel Daulton,sdaulton@fb.com
+Robust SDE-Based Variational Formulations for Solving Linear PDEs via Deep Learning,Julius Berner,julius.berner@univie.ac.at
+Robust Training under Label Noise by Over-parameterization,Chong You,cyou@google.com
+Robust alignment of cross-session recordings of neural population activity by behaviour via unsupervised domain adaptation,Justin Jude,justinjude@me.com
+Robustness Implies Generalization via Data-Dependent Generalization Bounds,Kenji Kawaguchi,kenji@nus.edu.sg
+Robustness in Multi-Objective Submodular Optimization: a Quantile Approach,Cedric Malherbe,cedric.malherbe@huawei.com
+Role-based Multiplex Network Embedding,Gang Kou,kougang@swufe.edu.cn;kougang@yahoo.com
+SCHA-VAE: Hierarchical Context Aggregation for Few-Shot Generation,Giorgio Giannone,gigi@dtu.dk
+SPDY: Accurate Pruning with Speedup Guarantees,Elias Frantar,elias.frantar@ist.ac.at
+SPECTRE: Spectral Conditioning Helps to Overcome the Expressivity Limits of One-shot Graph Generators,Karolis Martinkus,martinkus@ethz.com
+SQ-VAE: Variational Bayes on Discrete Representation with Self-annealed Stochastic Quantization,Yuhta Takida,yuta.takida@sony.com
+Safe Learning in Tree-Form Sequential Decision Making: Handling Hard and Soft Constraints,Martino Bernasconi,martino.bernasconideluca@polimi.it
+Sample Efficient Learning of Predictors that Complement Humans,Mozannar,mozannar@mit.edu
+Sample-Efficient Reinforcement Learning with loglog(T) Switching Cost,Dan Qiao,danqiao@ucsb.edu
+Sanity Simulations for Saliency Methods,Joon Sik Kim,joonkim@cmu.edu
+Saute RL: Almost Surely Safe Reinforcement Learning Using State Augmentation,Aivar Sootla,aivar.sootla@huawei.com
+Scalable Computation of Causal Bounds,Madhumitha Shridharan,ms6143@columbia.edu
+Scalable Deep Gaussian Markov Random Fields for General Graphs,Joel Oskarsson,joel.oskarsson@liu.se
+Scalable Deep Reinforcement Learning Algorithms for Mean Field Games,Mathieu Lauriere,mathieu.lauriere@nyu.edu
+Scalable First-Order Bayesian Optimization via Structured Automatic Differentiation,Sebastian Ament,ament@cs.cornell.edu
+Scalable Spike-and-Slab,Niloy Biswas,niloy biswas@g.harvard.edu
+Scaling Gaussian Process Optimization by Evaluating a Few Unique Candidates Multiple Times,Daniele Calandriello,dcalandriello@google.com
+Scaling Out-of-Distribution Detection for Real-World Settings,Dan Hendrycks,hendrycks@berkeley.edu
+Score Matching Enables Causal Discovery of Nonlinear Additive Noise Models,Paul Rolland,paul.rolland@epﬂ.ch
+Score-Guided Intermediate Level Optimization: Fast Langevin Mixing for Inverse Problems,Giannis Daras,giannisdaras@utexas.edu
+Score-based Generative Modeling of Graphs via the System of Stochastic Differential Equations,Jaehyeong Jo,harryjo97@kaist.ac.kr
+Secure Distributed Training at Scale,Eduard Gorbunov,eduard.gorbunov@phystech.edu
+Secure Quantized Training for Deep Learning,Marcel Keller,marcel.keller@data61.csiro.au
+Selective Network Linearization for Efficient Private Inference,Minsu Cho,mc8065@nyu.edu
+Selective Regression under Fairness Criteria,Abhin Shah,abhin@mit.edu
+Self-Supervised Models of Audio Effectively Explain Human Cortical Responses to Speech,Aditya Vaidya,avaidya@utexas.edu
+Self-conditioning Pre-Trained Language Models,Xavier Suau,xsuaucuadros@apple.com
+Self-supervised learning with random-projection quantizer for speech recognition,Chung-Cheng Chiu,chungchengc@google.com
+Sequential Covariate Shift Detection Using Classifier Two-Sample Tests,Sooyong Jang,sooyong@seas.upenn.edu
+Sequential and Parallel Constrained Max-value Entropy Search via Information Lower Bound,Masayuki Karasuyama,karasuyama@nitech.ac.jp
+Set Based Stochastic Subsampling,Bruno Andreis,andries@kaist.ac.kr
+Short-Term Plasticity Neurons Learning to Learn and Forget,Timoleon Moraitis,timoleon.moraitis@huawei.com
+Showing Your Offline Reinforcement Learning Work: Online Evaluation Budget Matters,Vladislav Kurenkov,v.kurenkov@tinkoff.ai
+Shuffle Private Linear Contextual Bandits,Sayak Ray Chowdhury,sayak@bu.edu
+Simple and near-optimal algorithms for hidden stratification and multi-group learning,Christopher Tosh,christopher.j.tosh@gmail.com
+Simultaneous Graph Signal Clustering and Graph Learning,Abdullah Karaaslanli,karaasl1@msu.edu
+Sketching Algorithms and Lower Bounds for Ridge Regression,Praneeth Kacham,pkacham@cs.cmu.edu
+Skin Deep Unlearning: Artefact and Instrument Debiasing in the Context of Melanoma Classification,Peter Bevan,peterbevan@hotmail.co.uk
+Smoothed Adaptive Weighting for Imbalanced Semi-Supervised Learning: Improve Reliability Against Unknown Distribution Data,Zhengfeng Lai,lzhengfeng@ucdavis.edu
+Smoothed Adversarial Linear Contextual Bandits with Knapsacks,Vidyashankar Sivakumar,shankar861@gmail.com
+SoQal: Selective Oracle Questioning for Consistency Based Active Learning of Cardiac Signals,Dani Kiyasseh,dkiyass1@caltech.edu
+Soft Truncation: A Universal Training Technique of Score-based Diffusion Model for High Precision Score Estimation,Dongjun Kim,dongjoun57@kaist.ac.kr
+SpaceMAP: Visualizing High-Dimensional Data by Space Expansion,Xinrui Zu,X.Zu1@tudelft.nl
+Sparse Mixed Linear Regression with Guarantees: Taming an Intractable Problem with Invex Relaxation,Adarsh Barik,abarik@purdue.edu
+Sparsity in Partially Controllable Linear Systems,Yonathan Efroni,jonathan.efroni@gmail.com
+Spectral Representation of Robustness Measures for Optimization Under Input Uncertainty,Jixiang Qing,Jixiang.Qing@UGent.be
+SpeqNets: Sparsity-aware permutation-equivariant graph networks,Christopher Morris,chris@christophermorris.info
+Stabilizing Off-Policy Deep Reinforcement Learning from Pixels,Edoardo Cetin,edoardo.cetin@kcl.ac.uk
+Stabilizing Q-learning with Linear Architectures for Provable Efficient Learning,Andrea Zanette,zanette@berkeley.edu
+Stable Conformal Prediction Sets,Eugene Ndiaye,endiaye3@gatech.edu
+Staged Training for Transformer Language Models,Iz Beltagy,beltagy@allenai.org
+Statistical inference with implicit SGD: proximal Robbins-Monro vs. Polyak-Ruppert,JoongHo Won,wonj@stats.snu.ac.kr
+Steerable 3D Spherical Neurons,Pavlo Melnyk,pavlo.melnyk@liu.se
+Stochastic Contextual Dueling Bandits under Linear Stochastic Transitivity Models,Viktor Bengs,Viktor.bengs@lmu.de
+Stochastic Deep Networks with Linear Competing Units for Model-Agnostic Meta-Learning,Konstantinos Kalais,ki.kalais@cut.ac.cy
+Stochastic Reweighted Gradient Descent,Ayoub El Hanchi,aelhan@cs.toronto.edu
+Stochastic Rising Bandits,Alberto Maria Metelli,albertomaria.metelli@polimi.it
+Stochastic smoothing of the top-K calibrated hinge loss for deep imbalanced classification,Camille Garcin,camille.garcin@umontpellier.fr
+Strategic Instrumental Variable Regression: Recovering Causal Relationships From Strategic Responses,Keegan Harris,keeganh@cs.cmu.edu
+Strategic Representation,Vineet Nair,vineet@cs.technion.ac.il
+Strategies for Safe Multi-Armed Bandits with Logarithmic Regret and Risk,Aditya Gangrade,agangra2@andrew.cmu.edu
+Streaming Algorithm for Monotone k-Submodular Maximization with Cardinality Constraints,Alina Ene,aene@bu.edu
+Streaming Algorithms for High-Dimensional Robust Statistics,Ankit Pensia,ankitp@cs.wisc.edu
+Streaming Inference for Infinite Feature Models,Rylan Schaeffer,rschaef@cs.stanford.edu
+StreamingQA: A Benchmark for Adaptation to New Knowledge over Time in Question Answering Models,Tom´aˇs Koˇcisk´y,tkocisky@deepmind.com
+Structure Preserving Neural Networks: A Case Study in the Entropy Closure of the Boltzmann Equation,Steffen Schotth ¨ofer,steffen.schotthoefer@kit.edu
+Structure-preserving GANs,Jeremiah Birrell,birrell@math.umass.edu
+Structured Stochastic Gradient MCMC,Antonios Alexos,aalexos@uci.edu
+Supervised Learning with General Risk Functionals,Liu Leqi,leqil@cs.cmu.edu
+Surrogate Likelihoods for Variational Annealed Importance Sampling,Martin Jankowiak,mjankowi@broadinstitute.org
+Symmetric Machine Theory of Mind,<mscla,r@cs.washington.edu
+"TURF: Two-Factor, Universal, Robust, Fast Distribution Learning Algorithm",Vaishakh Ravindrakumar,varavind@ucsd.edu
+Tackling covariate shift with node-based Bayesian neural networks,Trung Trinh,trung.trinh@aalto.fi
+Tell me why! Explanations support learning relational and causal structure,Andrew Lampinen,lampinen@deepmind.com
+Temporal Difference Learning for Model Predictive Control,Nicklas Hansen,nihansen@ucsd.edu
+Test-Time Training Can Close the Natural Distribution Shift Performance Gap in Deep Learning Based Compressed Sensing,Mohammad Zalbagi Darestani,mz35@rice.edu
+The CLRS Algorithmic Reasoning Benchmark,Petar Veli ˇckovi ´c,petarv@deepmind.com
+The Complexity of k-Means Clustering when Little is Known,Robert Ganian,rganian@gmail.com
+The Importance of Non-Markovianity in Maximum State Entropy Exploration,Mirco Mutti,mirco.mutti@polimi.it
+The Infinite Contextual Graph Markov Model,Daniele Castellana,daniele.castellana@di.unipi.it
+The Multivariate Community Hawkes Model for Dependent Relational Events in Continuous-time Networks,Subhadeep Paul,paul.963@osu.edu
+The Neural Race Reduction: Dynamics of Abstraction in Gated Networks,Andrew Saxe,a.saxe@ucl.ac.uk
+The Primacy Bias in Deep Reinforcement Learning,Evgenii Nikishin,evgenii.nikishin@mila.quebec
+The State of Sparse Training in Deep Reinforcement Learning,Laura Graesser,lauragraesser@google.com
+The Unsurprising Effectiveness of Pre-Trained Vision Models for Control,Simone Parisi,simone@robot-learning.de
+"The dynamics of representation learning in shallow, non-linear autoencoders",Sebastian Goldt,sgoldt@sissa.it
+The power of first-order smooth optimization for black-box non-smooth problems,Alexander Gasnikov,gasnikov.av@mipt.ru
+Thresholded Lasso Bandit,Kaito Ariu,ariu@kth.se
+Tight and Robust Private Mean Estimation with Few Users,Shyam Narayanan,shyamsn@mit.edu
+Towards Coherent and Consistent Use of Entities in Narrative Generation,Pinelopi Papalampidi,p.papalampidi@sms.ed.ac.uk
+"Towards Noise-adaptive, Problem-adaptive (Accelerated) Stochastic Gradient Descent",Sharan Vaswani,vaswani.sharan@gmail.com
+Towards Scaling Difference Target Propagation by Learning Backprop Targets,Maxence Ernoult,maxence.ernoult@ibm.com
+Towards Understanding Sharpness-Aware Minimization,Maksym Andriushchenko,maksym.andriushchenko@epﬂ.ch
+Towards Uniformly Superhuman Autonomy via Subdominance Minimization,B. Ziebart,bziebart@uic.edu
+Towards understanding how momentum improves generalization in deep learning,Samy Jelassi,sjelassi@princeton.edu
+Tractable Dendritic RNNs for Reconstructing Nonlinear Dynamical Systems,Manuel Brenner,manuel.brenner@zi-mannheim.de
+Training Characteristic Functions with Reinforcement Learning: XAI-methods play Connect Four,Stephan W ¨aldchen,waeldchen@zib.de
+Training OOD Detectors in their Natural Habitats,Julian Katz-Samuels,katzsamuels@wisc.edu
+Tranception: Protein Fitness Prediction with Autoregressive Transformers and Inference-time Retrieval,Pascal Notin,pascal.notin@cs.ox.ac.uk
+Transfer Learning In Differential Privacy’s Hybrid-Model,Refael Kohen,refael.kohen@gmail.com
+Transfer and Marginalize: Explaining Away Label Noise with Privileged Information,Mark Collier,markcollier@google.com
+Transformer Neural Processes: Uncertainty-Aware Meta Learning Via Sequence Modeling,Tung Nguyen,tungnd@cs.ucla.edu
+Transformers are Meta-Reinforcement Learners,Melo,luckeciano@gmail.com
+Translating Robot Skills: Learning Unsupervised Skill Correspondences Across Robots,Tanmay Shankar,tanmay.shankar@gmail.com
+UNIREX: A Unified Learning Framework for Language Model Rationale Extraction,Aaron Chan,chanaaro@usc.edu
+Unaligned Supervision for Automatic Music Transcription in The Wild,Ben Maman,benmaman@mail.tau.ac.il
+UnderGrad: A Universal Black-Box Optimization Method with Almost Dimension-Free Convergence Rate Guarantees,Kimon Antonakopoulos,kimon.antonakopoulos@epfl.ch
+Understanding Contrastive Learning Requires Incorporating Inductive Biases,Nikunj Saunshi,nsaunshi@cs.princeton.edu
+Understanding Dataset Difficulty with $\mathcal{V}$-Usable Information,Kawin Ethayarajh,kawin@stanford.edu
+Understanding Gradient Descent on the Edge of Stability in Deep Learning,Sanjeev Arora,arora@cs.princeton.edu
+Understanding Robust Generalization in Learning Regular Languages,Soham Dan,sohamdan@seas.upenn.edu
+Understanding the unstable convergence of gradient descent,Kwangjun Ahn,kjahn@mit.edu
+UniRank: Unimodal Bandit Algorithms for Online Ranking,Camille-Sovanneary Gauthier,camillesovanneary.gauthier@louisvuitton.com
+Unified Scaling Laws for Routed Language Models,Aidan Clark,aidan.b.clark@gmail.com
+Universal Joint Approximation of Manifolds and Densities by Simple Injective Flows,Michael Puthawala,map19@rice.edu
+Universal and data-adaptive algorithms for model selection in linear contextual bandits,Vidya Muthukumar,vmuthukumar8@gatech.edu
+Universality of Winning Tickets: A Renormalization Group Perspective,William T. Redman,wredman@ucsb.edu
+Unraveling Attention via Convex Duality: Analysis and Interpretations of Vision Transformers,Arda Sahiner,sahiner@stanford.edu
+Unsupervised Detection of Contextualized Embedding Bias with Application to Ideology,Valentin Hofmann,valentin.hofmann@ling-phil.ox.ac.uk
+Unsupervised Ground Metric Learning Using Wasserstein Singular Vectors,Geert-Jan Huizing,huizing@ens.fr
+Unsupervised Image Representation Learning with Deep Latent Particles,Tal Daniel,taldanielm@campus.technion.ac.il
+Utility Theory for Sequential Decision Making,Mehran Shakerinava,mehran.shakerinava@mila.quebec
+Utilizing Expert Features for Contrastive Learning of Time-Series Representations,Manuel Nonnenmacher,manuel.nonnenmacher@de.bosch.com
+Validating Causal Inference Methods,Harsh Parikh,harsh.parikh@duke.edu
+VarScene: A Deep Generative Model for Realistic Scene Graph Synthesis,Abir De,abir@cse.iitb.ac.in
+VariGrow: Variational Architecture Growing for Task-Agnostic Continual Learning based on Bayesian Novelty,Randy Ardywibowo,randyardywibowo@tamu.edu
+Variational Feature Pyramid Networks,Panagiotis Dimitrakopoulos,p.dimitrakopoulos@uoi.gr
+Variational Inference for Infinitely Deep Neural Networks,Achille Nazaret,achille.nazaret@columbia.edu
+Variational Inference with Locally Enhanced Bounds for Hierarchical Models,Tomas Geffner,tgeffner@cs.umass.edu
+Variational Mixtures of ODEs for Inferring Cellular Gene Expression Dynamics,David Blaauw,blaauw@umich.edu
+Variational On-the-Fly Personalization,Jangho Kim,kjh91@snu.ac.kr
+Variational Sparse Coding with Learned Thresholding,Kion Fallah,kion@gatech.edu
+ViT-NeT: Interpretable Vision Transformers with Neural Tree Decoder,Byoung Chul Ko,niceko@kmu.ac.kr
+Virtual Homogeneity Learning: Defending against Data Heterogeneity in Federated Learning,Xiaowen Chu,xwchu@ust.hk
+Volatility Based Kernels and Moving Average Means for Accurate Forecasting with Gaussian Processes,Greg Benton,gwb260@nyu.edu
+"Why Should I Trust You, Bellman? The Bellman Error is a Poor Replacement for Value Error",Scott Fujimoto,scott.fujimoto@mail.mcgill.ca
+Why the Rich Get Richer? On the Balancedness of Random Partition Models,Changwoo J. Lee,c.lee@stat.tamu.edu
+Wide Bayesian neural networks have a simple weight posterior: theory and accelerated sampling,Jiri Hron,jh2084@cam.ac.uk
+Wide Neural Networks Forget Less Catastrophically,Seyed Iman Mirzadeh,seyediman.mirzadeh@wsu.edu
+Winning the Lottery Ahead of Time: Efficient Early Network Pruning,John Rachwan,john.rachwan@tum.de
+XAI for Transformers: Better Explanations through Conservative Propagation,Ameen Ali,ameenali@mail.tau.ac.il
+YourTTS: Towards Zero-Shot Multi-Speaker TTS and Zero-Shot Voice Conversion for Everyone,Edresson Casanova,edresson@usp.br
+Zero-Shot Reward Specification via Grounded Natural Language,Parsa Mahmoudieh,parsa.m@berkeley.edu
+Zero-shot AutoML with Pretrained Models,Fabio Ferreira,ferreira@cs.uni-freiburg.de
+"data2vec: A General Framework for Self-supervised Learning in Speech, Vision and Language",Alexei Baevski,abaevski@fb.com
+pathGCN: Learning General Graph Spatial Operators from Paths,Moshe Eliasof,eliasof@post.bgu.ac.il

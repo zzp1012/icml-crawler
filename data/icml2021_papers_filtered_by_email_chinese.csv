@@ -1,0 +1,59 @@
+title,correspondence_author,correspondence_email
+A Value-Function-based Interior-point Method for Non-convex Bi-level Optimization,Jin Zhang,zhangj9@sustech.edu.cn
+AdaXpert: Adapting Neural Architecture for Growing Data,Mingkui Tan,mingkuitan@scut.edu.cn
+Adversarial Option-Aware Hierarchical Imitation Learning,yFuchun Sun,fcsun@mail.tsinghua.edu.cn
+Asymmetric Loss Functions for Learning with Noisy Labels,Xianming Liu,csxm@hit.edu.cn
+Asymptotic Normality and Confidence Intervals for Prediction Risk of the Min-Norm Least Squares Estimator,Qinwen Wang,wqw@fudan.edu.cn
+AutoAttend: Automated Attention Representation Search,Xin Wang,xinwang@tsinghua.edu.cn
+BASGD: Buffered Asynchronous SGD for Byzantine Learning,Wu-Jun Li,liwujun@nju.edu.cn
+Budgeted Heterogeneous Treatment Effect Estimation,Hua Zhou,zhouzh@lamda.nju.edu.cn
+CARTL: Cooperative Adversarially-Robust Transfer Learning,Qian Wang,qianwang@whu.edu.cn
+Communication-Efficient Distributed SVD via Local Power Iterations,Xiang Li,lx10077@pku.edu.cn
+Discriminative Complementary-Label Learning with Weighted Loss,Min-Ling Zhang,zhangml@seu.edu.cn
+Evolving Attention with Residual Convolutions,Yujing Wang,yujwang@pku.edu.cn
+Explainable Automated Graph Representation Learning with Hyperparameter Importance,Xin Wang,xinwang@tsinghua.edu.cn
+Explore Visual Concept Formation for Image Classification,Yihua Tan,yhtan@hust.edu.cn
+FL-NTK: A Neural Tangent Kernel-based Framework for Federated Learning Analysis,Baihe Huang,baihehuang@pku.edu.cn
+FOP: Factorizing Optimal Joint Policy of Maximum-Entropy Multi-Agent Reinforcement Learning,Guangming Xie,xiegming@pku.edu.cn
+Fast Algorithms for Stackelberg Prediction Game with Least Squares Loss,Rujun Jiang,rjjiang@fudan.edu.cn
+From Local to Global Norm Emergence: Dissolving Self-reinforcing Substructures with Incremental Social Instruments,Zijian Zhang,zhangzijian@bit.edu.cn
+GBHT: Gradient Boosting Histogram Transform for Density Estimation,Yisen Wang,yisen.wang@pku.edu.cn
+Graph Neural Networks Inspired by Classical Iterative Algorithms,Zengfeng Huang,huangzf@fudan.edu.cn
+GraphNorm: A Principled Approach to Accelerating Graph Neural Network Training,Liwei Wang,wanglw@pku.edu.cn
+Group Fisher Pruning for Practical Network Compression,Wenming Yang,yang.wenming@sz.tsinghua.edu.cn
+Homomorphic Sensing: Sparsity and Noise,"Liangzu Peng, Boshi Wang, Manolis C. Tsakiris","penglz,wangbsh,mtsakiris@shanghaitech.edu.cn"
+Improved OOD Generalization via Adversarial Training and Pretraing,Mingyang Yi,yimingyang17@mails.ucas.edu.cn
+Interpreting and Disentangling Feature Components of Various Complexity from DNNs,Quanshi Zhang,zqs1022@sjtu.edu.cn
+Joining datasets via data augmentation in the label space for neural networks,Gang Chen,cg@zju.edu.cn
+KD3A: Unsupervised Multi-Source Decentralized Domain Adaptation via Knowledge Distillation,Wei Chen,chenvis@zju.edu.cn
+KNAS: Green Neural Architecture Search,Jingjing Xu,jingjingxu@pku.edu.cn
+Label Distribution Learning Machine,Xin Geng,xgeng@seu.edu.cn
+Learning Fair Policies in Decentralized Cooperative Multi-Agent Reinforcement Learning,Paul Weng,paul.weng@sjtu.edu.cn
+Learning Self-Modulating Attention in Continuous Time Space with Applications to Sequential Recommendation,Junchi Yan,yanjunchi@sjtu.edu.cn
+Learning to Rehearse in Long Sequence Memorization,Zhou Zhao,zhaozhou@zju.edu.cn
+LogME: Practical Assessment of Pre-trained Models for Transfer Learning,Mingsheng Long,mingsheng@tsinghua.edu.cn
+Matrix Completion with Model-free Weighting,Xiaojun Mao,maoxj@fudan.edu.cn
+Model-Free Reinforcement Learning: from Clipped Pseudo-Regret to Sample Complexity,Zihan Zhang,zihanzh17@mails.tsinghua.edu.cn
+Monotonic Robust Policy Optimization with Model Discrepancy,Y uankun Jiang,yuankunjiang@sjtu.edu.cn
+Neural-Pull: Learning Signed Distance Function from Point clouds by Learning to Pull Space onto Surface,Yu-Shen Liu,liuyushen@tsinghua.edu.cn
+On Perceptual Lossy Compression: The Cost of Perceptual Reconstruction and An Optimal Training Framework,Fei Wen,wenfei@sjtu.edu.cn
+One Pass Late Fusion Multi-view Clustering,Xinwang Liu,xinwangliu@nudt.edu.cn
+Pointwise Binary Classification with Pairwise Confidence Comparisons,Lei Feng,lfeng@cqu.edu.cn
+Principled Exploration via Optimistic Bootstrapping and Backward Induction,Chenjia Bai,baichenjia@stu.hit.edu.cn
+Randomized Algorithms for Submodular Function Maximization with a $k$-System Constraint,Kai Han,hankai@ustc.edu.cn
+Regret and Cumulative Constraint Violation Analysis for Online Convex Optimization with Long Term Constraints,Tao Yang,yangtao@mail.neu.edu.cn
+Rethinking Rotated Object Detection with Gaussian Wasserstein Distance Loss,Junchi Yan,yangjunchi@sjtu.edu.cn
+SagaNet: A Small Sample Gated Network for Pediatric Cancer Diagnosis,Sun,slsun@cs.ecnu.edu.cn
+Self-supervised Graph-level Representation Learning with Local and Global Structure,Minghao Xu,xuminghao118@sjtu.edu.cn
+Sharper Generalization Bounds for Clustering,Yong Liu,liuyonggsai@ruc.edu.cn
+"SimAM: A Simple, Parameter-Free Attention Module for Convolutional Neural Networks",Xiaohua Xie,xiexiaoh6@mail.sysu.edu.cn
+Soft then Hard: Rethinking the Quantization in Neural Image Compression,Zongyu Guo,guozy@mail.ustc.edu.cn
+Testing DNN-based Autonomous Driving Systems under Critical Environmental Conditions,Minxue Pan,mxp@nju.edu.cn
+The Emergence of Individuality,Zongqing Lu,zongqing.lu@pku.edu.cn
+Theory of Spectral Method for Union of Subspaces-Based Random Geometry Graph,Yuantao Gu,gyt@tsinghua.edu.cn
+Towards Certifying L-infinity Robustness using Neural Networks with L-inf-dist Neurons,Liwei Wang,wanglw@cis.pku.edu.cn
+Towards Open-World Recommendation: An Inductive Model-based Collaborative Filtering Approach,Xiaofeng Gao,gaoxf@cs.sjtu.edu.cn
+UniSpeech: Unified Speech Representation Learning with Labeled and Unlabeled Data,Chengyi Wang,cywang@mail.nankai.edu.cn
+Unsupervised Co-part Segmentation through Assembly,Baoquan Chen,baoquan@pku.edu.cn
+Variational (Gradient) Estimate of the Score Function in Energy-based Latent Variable Models,Jun Zhu,dcszj@tsinghua.edu.cn
+Watermarking Deep Neural Networks with Greedy Residuals,Yuesheng Zhu,zhuys@pku.edu.cn

@@ -1,0 +1,1157 @@
+title,first_author,pdf_url,correspondence_author,correspondence_email
+(Locally) Differentially Private Combinatorial Semi-Bandits,Xiaoyu Chen,http://proceedings.mlr.press/v119/chen20y/chen20y.pdf,Xiaoyu Chen,cxy30@pku.edu.cn
+A Chance-Constrained Generative Framework for Sequence Optimization,Xianggen Liu,http://proceedings.mlr.press/v119/liu20i/liu20i.pdf,"Xianggen
+Liu",liuxg16@mails.tsinghua.edu.cn
+A Distributional Framework For Data Valuation,Amirata Ghorbani,http://proceedings.mlr.press/v119/ghorbani20a/ghorbani20a.pdf,"James
+Zou",jamesz@stanford.edu
+A Finite-Time Analysis of Q-Learning with Neural Network Function Approximation,Pan Xu,http://proceedings.mlr.press/v119/xu20c/xu20c.pdf,Quanquan Gu,qgu@cs.ucla.edu
+A Flexible Framework for Nonparametric Graphical Modeling that Accommodates Machine Learning,Yunhua Xiang,http://proceedings.mlr.press/v119/xiang20a/xiang20a.pdf,Yunhua Xiang,xiangyh@uw.edu
+A Flexible Latent Space Model for Multilayer Networks,Xuefei Zhang,http://proceedings.mlr.press/v119/zhang20aa/zhang20aa.pdf,Ji Zhu,jizhu@umich.edu
+A Free-Energy Principle for Representation Learning,Yansong Gao,http://proceedings.mlr.press/v119/gao20a/gao20a.pdf,Yansong Gao,gaoyans@sas.upenn.edu
+A Game Theoretic Framework for Model Based Reinforcement Learning,Aravind Rajeswaran,http://proceedings.mlr.press/v119/rajeswaran20a/rajeswaran20a.pdf,Aravind Rajeswaran,aravraj@cs.washington.edu
+A Generative Model for Molecular Distance Geometry,Gregor Simm,http://proceedings.mlr.press/v119/simm20a/simm20a.pdf,Gregor N. C. Simm,gncs2@cam.ac.uk
+A Generic First-Order Algorithmic Framework for Bi-Level Programming Beyond Lower-Level Singleton,Risheng Liu,http://proceedings.mlr.press/v119/liu20l/liu20l.pdf,,
+A Geometric Approach to Archetypal Analysis via Sparse Projections,Vinayak Abrol,http://proceedings.mlr.press/v119/abrol20a/abrol20a.pdf,<abro,l@maths.ox.ac.uk
+A Graph to Graphs Framework for Retrosynthesis Prediction,Chence Shi,http://proceedings.mlr.press/v119/shi20d/shi20d.pdf,Chence Shi,chenceshi@pku.edu.cn
+A Markov Decision Process Model for Socio-Economic Systems Impacted by Climate Change,Salman Sadiq Shuvo,http://proceedings.mlr.press/v119/shuvo20a/shuvo20a.pdf,Yasin Yilmaz,yasiny@usf.edu
+A Mean Field Analysis Of Deep ResNet And Beyond: Towards Provably Optimization Via Overparameterization From Depth,Yiping Lu,http://proceedings.mlr.press/v119/lu20b/lu20b.pdf,Yiping Lu,yplu@stanford.edu
+A Natural Lottery Ticket Winner: Reinforcement Learning with Ordinary Neural Circuits,Ramin Hasani,http://proceedings.mlr.press/v119/hasani20a/hasani20a.pdf,Ramin Hasani,rhasani@mit.edu
+A Nearly-Linear Time Algorithm for Exact Community Recovery in Stochastic Block Model,Peng Wang,http://proceedings.mlr.press/v119/wang20ac/wang20ac.pdf,Zirui Zhou,zirui.zhou@huawei.com
+A Pairwise Fair and Community-preserving Approach to k-Center Clustering,Brian Brubach,http://proceedings.mlr.press/v119/brubach20a/brubach20a.pdf,Brian Brubach,bb100@wellesley.edu
+A Quantile-based Approach for Hyperparameter Transfer Learning,David Salinas,http://proceedings.mlr.press/v119/salinas20a/salinas20a.pdf,,
+A Sample Complexity Separation between Non-Convex and Convex Meta-Learning,Nikunj Saunshi,http://proceedings.mlr.press/v119/saunshi20a/saunshi20a.pdf,Nikunj Saunshi,nsaunshi@cs.princeton.edu
+A Sequential Self Teaching Approach for Improving Generalization in Sound Event Recognition,Anurag Kumar,http://proceedings.mlr.press/v119/kumar20a/kumar20a.pdf,Anurag Kumar,anuragkr@fb.com
+A Simple Framework for Contrastive Learning of Visual Representations,Ting Chen,http://proceedings.mlr.press/v119/chen20j/chen20j.pdf,Ting Chen,iamtingchen@google.com
+A Swiss Army Knife for Minimax Optimal Transport,Sofien Dhouib,http://proceedings.mlr.press/v119/dhouib20a/dhouib20a.pdf,Soﬁen Dhouib,soﬁane.dhouib@creatis.insa-lyon.fr
+A Tree-Structured Decoder for Image-to-Markup Generation,Jianshu Zhang,http://proceedings.mlr.press/v119/zhang20g/zhang20g.pdf,Jun Du,jundu@ustc.edu.cn
+A Unified Theory of Decentralized SGD with Changing Topology and Local Updates,Anastasia Koloskova,http://proceedings.mlr.press/v119/koloskova20a/koloskova20a.pdf,Anastasia Koloskova,anastasia.koloskova@epﬂ.ch
+A distributional view on multi-objective policy optimization,Abbas Abdolmaleki,http://proceedings.mlr.press/v119/abdolmaleki20a/abdolmaleki20a.pdf,"Abbas
+Abdolmaleki",aabdolmaleki@google.com
+A general recurrent state space framework for modeling neural dynamics during decision-making,David Zoltowski,http://proceedings.mlr.press/v119/zoltowski20a/zoltowski20a.pdf,Zoltowski,zoltowski@princeton.edu
+A new regret analysis for Adam-type algorithms,Ahmet Alacaoglu,http://proceedings.mlr.press/v119/alacaoglu20b/alacaoglu20b.pdf,,
+A simpler approach to accelerated optimization: iterative averaging meets optimism,Pooria Joulani,http://proceedings.mlr.press/v119/joulani20a/joulani20a.pdf,Pooria Joulani,pjoulani@google.com
+ACFlow: Flow Models for Arbitrary Conditional Likelihoods,Yang Li,http://proceedings.mlr.press/v119/li20a/li20a.pdf,Yang Li,yangli95@cs.unc.edu
+AR-DAE: Towards Unbiased Neural Entropy Gradient Estimation,Jae Hyun Lim,http://proceedings.mlr.press/v119/lim20a/lim20a.pdf,Hyun Lim,jae.hyun.lim@umontreal.ca
+Abstraction Mechanisms Predict Generalization in Deep Neural Networks,Alex Gain,http://proceedings.mlr.press/v119/gain20a/gain20a.pdf,,
+Accelerated Message Passing for Entropy-Regularized MAP Inference,Jonathan Lee,http://proceedings.mlr.press/v119/lee20e/lee20e.pdf,Jonathan Lee,jnl@stanford.edu
+Accelerated Stochastic Gradient-free and Projection-free Methods,Feihu Huang,http://proceedings.mlr.press/v119/huang20j/huang20j.pdf,Feihu Huang,huangfeihu@nuaa.edu.cn
+Accelerating Large-Scale Inference with Anisotropic Vector Quantization,Ruiqi Guo,http://proceedings.mlr.press/v119/guo20h/guo20h.pdf,Philip Sun,sunphil@google.com
+Accelerating the diffusion-based ensemble sampling by non-reversible dynamics,Futoshi Futami,http://proceedings.mlr.press/v119/futami20a/futami20a.pdf,"futami@ms.k.u-tokyo.ac.jp >, Issei Sato",sato@g.ecc.utokyo.ac.jp
+Acceleration for Compressed Gradient Descent in Distributed and Federated Optimization,Zhize Li,http://proceedings.mlr.press/v119/li20g/li20g.pdf,Zhize Li,zhize.li@kaust.edu.sa
+Acceleration through spectral density estimation,Fabian Pedregosa,http://proceedings.mlr.press/v119/pedregosa20a/pedregosa20a.pdf,Fabian Pedregosa,pedregosa@google.com
+Accountable Off-Policy Evaluation With Kernel Bellman Statistics,Yihao Feng,http://proceedings.mlr.press/v119/feng20d/feng20d.pdf,Yihao Feng,yihao@cs.utexas.edu
+Active Learning on Attributed Graphs via Graph Cognizant Logistic Regression and Preemptive Query Generation,Florence Regol,http://proceedings.mlr.press/v119/regol20a/regol20a.pdf,Florence Regol,ﬂorence.robertregol@mail.mcgill.ca
+Active World Model Learning with Progress Curiosity,Kuno Kim,http://proceedings.mlr.press/v119/kim20e/kim20e.pdf,Kim,khkim@cs.stanford.edu
+AdaScale SGD: A User-Friendly Algorithm for Distributed Training,Tyler Johnson,http://proceedings.mlr.press/v119/johnson20a/johnson20a.pdf,T. Johnson,tbjohns@apple.com
+Adaptive Adversarial Multi-task Representation Learning,Yuren Mao,http://proceedings.mlr.press/v119/mao20a/mao20a.pdf,Weiwei Liu,liuweiwei863@gmail.com
+Adaptive Checkpoint Adjoint Method for Gradient Estimation in Neural ODE,Juntang Zhuang,http://proceedings.mlr.press/v119/zhuang20a/zhuang20a.pdf,Juntang Zhuang,j.zhuang@yale.edu
+Adaptive Droplet Routing in Digital Microfluidic Biochips Using Deep Reinforcement Learning,Tung-Che Liang,http://proceedings.mlr.press/v119/liang20c/liang20c.pdf,Tung-Che Liang,tung.che.liang@duke.edu
+Adaptive Estimator Selection for Off-Policy Evaluation,Yi Su,http://proceedings.mlr.press/v119/su20d/su20d.pdf,Akshay Krishnamurthy,akshaykr@microsoft.com
+Adaptive Gradient Descent without Descent,Yura Malitsky,http://proceedings.mlr.press/v119/malitsky20a/malitsky20a.pdf,Yura Malitsky,y.malitsky@gmail.com
+Adaptive Region-Based Active Learning,Corinna Cortes,http://proceedings.mlr.press/v119/cortes20a/cortes20a.pdf,Ningshan Zhang,nzhang@stern.nyu.edu
+Adaptive Reward-Poisoning Attacks against Reinforcement Learning,Xuezhou Zhang,http://proceedings.mlr.press/v119/zhang20u/zhang20u.pdf,"Xuezhou
+Zhang",xzhang784@wisc.edu
+Adaptive Sampling for Estimating Probability Distributions,Shubhanshu Shekhar,http://proceedings.mlr.press/v119/shekhar20a/shekhar20a.pdf,Shubhanshu Shekhar,shshekha@eng.uscd.edu
+Adaptive Sketching for Fast and Convergent Canonical Polyadic Decomposition,Alex Gittens,http://proceedings.mlr.press/v119/gittens20a/gittens20a.pdf,Alex Gittens,gittea@rpi.edu
+Adding seemingly uninformative labels helps in low data regimes,Christos Matsoukas,http://proceedings.mlr.press/v119/matsoukas20a/matsoukas20a.pdf,Christos Matsoukas,matsou@kth.se
+Adversarial Attacks on Copyright Detection Systems,Parsa Saadatpanah,http://proceedings.mlr.press/v119/saadatpanah20a/saadatpanah20a.pdf,Parsa Saadatpanah,parsa@cs.umd.edu
+Adversarial Attacks on Probabilistic Autoregressive Forecasting Models,Raphaël Dang-Nhu,http://proceedings.mlr.press/v119/dang-nhu20a/dang-nhu20a.pdf,Rapha ¨el Dang-Nhu,dangnhur@student.ethz.ch
+Adversarial Filters of Dataset Biases,Ronan Le Bras,http://proceedings.mlr.press/v119/bras20a/bras20a.pdf,,
+Adversarial Learning Guarantees for Linear Hypotheses and Neural Networks,Pranjal Awasthi,http://proceedings.mlr.press/v119/awasthi20a/awasthi20a.pdf,Natalie S. Frank,nf1066@nyu.edu
+Adversarial Mutual Information for Text Generation,Boyuan Pan,http://proceedings.mlr.press/v119/pan20a/pan20a.pdf,"Boyuan
+Pan",panby@zju.edu.cn
+Adversarial Neural Pruning with Latent Vulnerability Suppression,Divyam Madaan,http://proceedings.mlr.press/v119/madaan20a/madaan20a.pdf,Divyam Madaan,dmadaan@kaist.ac.kr
+Adversarial Nonnegative Matrix Factorization,Lei Luo,http://proceedings.mlr.press/v119/luo20c/luo20c.pdf,Heng Huang,heng.huang@pitt.edu
+Adversarial Risk via Optimal Transport and Optimal Couplings,Muni Sreenivas Pydi,http://proceedings.mlr.press/v119/pydi20a/pydi20a.pdf,Muni Sreenivas Pydi,pydi@wisc.edu
+Adversarial Robustness Against the Union of Multiple Perturbation Models,Pratyush Maini,http://proceedings.mlr.press/v119/maini20a/maini20a.pdf,Pratyush Maini,pratyush.maini@gmail.com
+Adversarial Robustness for Code,Pavol Bielik,http://proceedings.mlr.press/v119/bielik20a/bielik20a.pdf,Pavol Bielik,pavol.bielik@inf.ethz.ch
+Adversarial Robustness via Runtime Masking and Cleansing,Yi-Hsuan Wu,http://proceedings.mlr.press/v119/wu20f/wu20f.pdf,Shan-Hung Wu,shwu@cs.nthu.edu.tw
+Agent57: Outperforming the Atari Human Benchmark,Adrià Puigdomènech Badia,http://proceedings.mlr.press/v119/badia20a/badia20a.pdf,Puigdomènech Badia,adriap@google.com
+Aggregation of Multiple Knockoffs,Tuan-Binh Nguyen,http://proceedings.mlr.press/v119/nguyen20a/nguyen20a.pdf,Tuan-Binh Nguyen,tuanbinh.nguyen@inria.fr
+Aligned Cross Entropy for Non-Autoregressive Machine Translation,Marjan Ghazvininejad,http://proceedings.mlr.press/v119/ghazvininejad20a/ghazvininejad20a.pdf,"Marjan
+Ghazvininejad",ghazvini@fb.com
+All in the Exponential Family: Bregman Duality in Thermodynamic Variational Inference,Rob Brekelmans,http://proceedings.mlr.press/v119/brekelmans20a/brekelmans20a.pdf,Rob Brekelmans,brekelma@usc.edu
+Alleviating Privacy Attacks via Causal Learning,Shruti Tople,http://proceedings.mlr.press/v119/tople20a/tople20a.pdf,Tople,shruti.tople@microsoft.com
+Almost Tune-Free Variance Reduction,Bingcong Li,http://proceedings.mlr.press/v119/li20n/li20n.pdf,Bingcong Li,lixx5599@umn.edu
+Amortised Learning by Wake-Sleep,Li Wenliang,http://proceedings.mlr.press/v119/wenliang20a/wenliang20a.pdf,Li K. Wenliang,kevinli@gatsby.ucl.ac.uk
+Amortized Finite Element Analysis for Fast PDE-Constrained Optimization,Tianju Xue,http://proceedings.mlr.press/v119/xue20a/xue20a.pdf,Tianju Xue,txue@princeton.edu
+Amortized Population Gibbs Samplers with Neural Sufficient Statistics,Hao Wu,http://proceedings.mlr.press/v119/wu20h/wu20h.pdf,Hao Wu,haowu@ccs.neu.edu
+An Accelerated DFO Algorithm for Finite-sum Convex Functions,Yuwen Chen,http://proceedings.mlr.press/v119/chen20r/chen20r.pdf,"Chen, Yuwen",aaronchenyuwen@gmail.com
+An EM Approach to Non-autoregressive Conditional Sequence Generation,Zhiqing Sun,http://proceedings.mlr.press/v119/sun20c/sun20c.pdf,Zhiqing Sun,zhiqings@cs.cmu.edu
+An Explicitly Relational Neural Network Architecture,Murray Shanahan,http://proceedings.mlr.press/v119/shanahan20a/shanahan20a.pdf,Murray Shanahan,mshanahan@google.com
+An Imitation Learning Approach for Cache Replacement,Evan Liu,http://proceedings.mlr.press/v119/liu20f/liu20f.pdf,Evan Z. Liu,evanliu@cs.stanford.edu
+An Investigation of Why Overparameterization Exacerbates Spurious Correlations,Shiori Sagawa,http://proceedings.mlr.press/v119/sagawa20a/sagawa20a.pdf,Shiori Sagawa,ssagawa@cs.stanford.edu
+An Optimistic Perspective on Offline Reinforcement Learning,Rishabh Agarwal,http://proceedings.mlr.press/v119/agarwal20c/agarwal20c.pdf,Rishabh Agarwal,rishabhagarwal@google.com
+An end-to-end Differentially Private Latent Dirichlet Allocation Using a Spectral Algorithm,Chris Decarolis,http://proceedings.mlr.press/v119/decarolis20a/decarolis20a.pdf,,
+An end-to-end approach for the verification problem: learning the right distance,Joao Monteiro,http://proceedings.mlr.press/v119/monteiro20a/monteiro20a.pdf,Jo˜ao Monteiro,joao.monteiro@emt.inrs.ca
+Analytic Marching: An Analytic Meshing Solution from Deep Implicit Surface Networks,Jiabao Lei,http://proceedings.mlr.press/v119/lei20a/lei20a.pdf,Kui Jia,kuijia@scut.edu.cn
+Anderson Acceleration of Proximal Gradient Methods,Vien Mai,http://proceedings.mlr.press/v119/mai20a/mai20a.pdf,V . V . Mai,maivv@kth.se
+Angular Visual Hardness,Beidi Chen,http://proceedings.mlr.press/v119/chen20n/chen20n.pdf,Beidi Chen,beidi.chen@rice.edu
+Approximating Stacked and Bidirectional Recurrent Architectures with the Delayed Recurrent Neural Network,Javier Turek,http://proceedings.mlr.press/v119/turek20a/turek20a.pdf,Javier S. Turek,javier.turek@intel.com
+Approximation Capabilities of Neural ODEs and Invertible Residual Networks,Han Zhang,http://proceedings.mlr.press/v119/zhang20h/zhang20h.pdf,"Tom
+Arodz",tarodz@vcu.edu
+Approximation Guarantees of Local Search Algorithms via Localizability of Set Functions,Kaito Fujii,http://proceedings.mlr.press/v119/fujii20a/fujii20a.pdf,Kaito Fujii,fujiik@nii.ac.jp
+Associative Memory in Iterated Overparameterized Sigmoid Autoencoders,Yibo Jiang,http://proceedings.mlr.press/v119/jiang20e/jiang20e.pdf,Cengiz Pehlevan,cpehlevan@seas.harvard.edu
+Asynchronous Coagent Networks,James Kostas,http://proceedings.mlr.press/v119/kostas20a/kostas20a.pdf,James E. Kostas,jekostas@umass.edu
+Attacks Which Do Not Kill Training Make Adversarial Learning Stronger,Jingfeng Zhang,http://proceedings.mlr.press/v119/zhang20z/zhang20z.pdf,Jingfeng Zhang,jzhang@comp.nus.edu.sg
+Attentive Group Equivariant Convolutional Networks,David Romero,http://proceedings.mlr.press/v119/romero20a/romero20a.pdf,David W. Romero,d.w.romeroguzman@vu.nl
+AutoGAN-Distiller: Searching to Compress Generative Adversarial Networks,Yonggan Fu,http://proceedings.mlr.press/v119/fu20b/fu20b.pdf,Zhangyang Wang,atlaswang@tamu.edu
+AutoML-Zero: Evolving Machine Learning Algorithms From Scratch,Esteban Real,http://proceedings.mlr.press/v119/real20a/real20a.pdf,,
+Automated Synthetic-to-Real Generalization,Wuyang Chen,http://proceedings.mlr.press/v119/chen20x/chen20x.pdf,,
+Automatic Reparameterisation of Probabilistic Programs,Maria Gorinova,http://proceedings.mlr.press/v119/gorinova20a/gorinova20a.pdf,,
+Automatic Shortcut Removal for Self-Supervised Representation Learning,Matthias Minderer,http://proceedings.mlr.press/v119/minderer20a/minderer20a.pdf,Matthias Minderer,mjlm@google.com
+"BINOCULARS for efficient, nonmyopic sequential experimental design",Shali Jiang,http://proceedings.mlr.press/v119/jiang20b/jiang20b.pdf,Shali Jiang,jiang.s@wustl.edu
+Balancing Competing Objectives with Noisy Data: Score-Based Classifiers for Welfare-Aware Machine Learning,Esther Rolf,http://proceedings.mlr.press/v119/rolf20a/rolf20a.pdf,Esther Rolf,esther rolf@berkeley.edu
+Bandits for BMO Functions,Tianyu Wang,http://proceedings.mlr.press/v119/wang20q/wang20q.pdf,Tianyu Wang,tianyu@cs.duke.edu
+Bandits with Adversarial Scaling,Thodoris Lykouris,http://proceedings.mlr.press/v119/lykouris20a/lykouris20a.pdf,Thodoris Lykouris,thlykour@microsoft.com
+Batch Reinforcement Learning with Hyperparameter Gradients,Byungjun Lee,http://proceedings.mlr.press/v119/lee20d/lee20d.pdf,,
+Batch Stationary Distribution Estimation,Junfeng Wen,http://proceedings.mlr.press/v119/wen20a/wen20a.pdf,,
+Bayesian Differential Privacy for Machine Learning,Aleksei Triastcyn,http://proceedings.mlr.press/v119/triastcyn20a/triastcyn20a.pdf,Aleksei Triastcyn,aleksei.triastcyn@epﬂ.ch
+Bayesian Experimental Design for Implicit Models by Mutual Information Neural Estimation,Steven Kleinegesse,http://proceedings.mlr.press/v119/kleinegesse20a/kleinegesse20a.pdf,Steven Kleinegesse,steven.kleinegesse@ed.ac.uk
+Bayesian Graph Neural Networks with Adaptive Connection Sampling,Arman Hasanzadeh,http://proceedings.mlr.press/v119/hasanzadeh20a/hasanzadeh20a.pdf,Arman Hasanzadeh,armanihm@tamu.edu
+Bayesian Learning from Sequential Data using Gaussian Processes with Signature Covariances,Csaba Toth,http://proceedings.mlr.press/v119/toth20a/toth20a.pdf,Csaba Toth,csaba.toth@maths.ox.ac.uk
+Bayesian Optimisation over Multiple Continuous and Categorical Inputs,Binxin Ru,http://proceedings.mlr.press/v119/ru20a/ru20a.pdf,Binxin Ru,robin@robots.ox.ac.uk
+Bayesian Sparsification of Deep C-valued Networks,Ivan Nazarov,http://proceedings.mlr.press/v119/nazarov20a/nazarov20a.pdf,Ivan Nazarov,ivan.nazarov@skolkovotech.ru
+Being Bayesian about Categorical Probability,Taejong Joo,http://proceedings.mlr.press/v119/joo20a/joo20a.pdf,Taejong Joo,tjoo@estsoft.com
+"Being Bayesian, Even Just a Bit, Fixes Overconfidence in ReLU Networks",Agustinus Kristiadi,http://proceedings.mlr.press/v119/kristiadi20a/kristiadi20a.pdf,Agustinus Kristiadi,agustinus.kristiadi@uni-tuebingen.de
+Best Arm Identification for Cascading Bandits in the Fixed Confidence Setting,Zixin Zhong,http://proceedings.mlr.press/v119/zhong20a/zhong20a.pdf,Zixin Zhong,zixin.zhong@u.nus.edu
+Better depth-width trade-offs for neural networks through the lens of dynamical systems,Vaggos Chatziafratis,http://proceedings.mlr.press/v119/chatziafratis20a/chatziafratis20a.pdf,Vaggos Chatziafratis,vaggos@cs.stanford.edu
+Beyond Signal Propagation: Is Feature Diversity Necessary in Deep Neural Network Initialization?,Yaniv Blumenfeld,http://proceedings.mlr.press/v119/blumenfeld20a/blumenfeld20a.pdf,Yaniv Blumenfeld,yanivblm6@gmail.com
+Beyond Synthetic Noise: Deep Learning on Controlled Noisy Labels,Lu Jiang,http://proceedings.mlr.press/v119/jiang20c/jiang20c.pdf,Lu Jiang,lujiang@google.com
+Beyond UCB: Optimal and Efficient Contextual Bandits with Regression Oracles,Dylan Foster,http://proceedings.mlr.press/v119/foster20a/foster20a.pdf,Dylan Foster,dylanf@mit.edu
+Bidirectional Model-based Policy Optimization,Hang Lai,http://proceedings.mlr.press/v119/lai20b/lai20b.pdf,Hang Lai,laihang@apex.sjtu.edu.cn
+Bio-Inspired Hashing for Unsupervised Similarity Search,Chaitanya Ryali,http://proceedings.mlr.press/v119/ryali20a/ryali20a.pdf,,
+Bisection-Based Pricing for Repeated Contextual Auctions against Strategic Buyer,Anton Zhiyanov,http://proceedings.mlr.press/v119/zhiyanov20a/zhiyanov20a.pdf,Anton Zhiyanov,zhiyanovap@gmail.com
+Black-Box Methods for Restoring Monotonicity,Evangelia Gergatsouli,http://proceedings.mlr.press/v119/gergatsouli20a/gergatsouli20a.pdf,Evangelia Gergatsouli,evagerg@cs.wisc.edu
+Black-Box Variational Inference as a Parametric Approximation to Langevin Dynamics,Matthew Hoffman,http://proceedings.mlr.press/v119/hoffman20a/hoffman20a.pdf,Matthew Hoffman,mhoffman@google.com
+Black-box Certification and Learning under Adversarial Perturbations,Hassan Ashtiani,http://proceedings.mlr.press/v119/ashtiani20a/ashtiani20a.pdf,Hassan Ashtiani,zokaeiam@mcmaster.ca
+BoXHED: Boosted eXact Hazard Estimator with Dynamic covariates,Xiaochen Wang,http://proceedings.mlr.press/v119/wang20o/wang20o.pdf,,
+Boosted Histogram Transform for Regression,Yuchao Cai,http://proceedings.mlr.press/v119/cai20a/cai20a.pdf,Hanfang Yang,hyang@ruc.edu.cn
+Boosting Deep Neural Network Efficiency with Dual-Module Inference,Liu Liu,http://proceedings.mlr.press/v119/liu20c/liu20c.pdf,Liu Liu,liuliu@ucsb.edu
+Boosting Frank-Wolfe by Chasing Gradients,Cyrille Combettes,http://proceedings.mlr.press/v119/combettes20a/combettes20a.pdf,Cyrille W. Combettes,cyrille@gatech.edu
+Boosting for Control of Dynamical Systems,Naman Agarwal,http://proceedings.mlr.press/v119/agarwal20b/agarwal20b.pdf,<namanagarwa,l@google.com
+Bootstrap Latent-Predictive Representations for Multitask Reinforcement Learning,Zhaohan Daniel Guo,http://proceedings.mlr.press/v119/guo20g/guo20g.pdf,Mohammad Gheshlaghi Azar,mazar@google.com
+Born-Again Tree Ensembles,Thibaut Vidal,http://proceedings.mlr.press/v119/vidal20a/vidal20a.pdf,Thibaut Vidal,vidalt@inf.pucrio.br
+Bounding the fairness and accuracy of classifiers from population statistics,Sivan Sabato,http://proceedings.mlr.press/v119/sabato20a/sabato20a.pdf,Sivan Sabato,sabatos@cs.bgu.ac.il
+Breaking the Curse of Many Agents: Provable Mean Embedding Q-Iteration for Mean-Field Reinforcement Learning,Lingxiao Wang,http://proceedings.mlr.press/v119/wang20z/wang20z.pdf,Lingxiao Wang,lingxiaowang2022@u.northwestern.edu
+Breaking the Curse of Space Explosion: Towards Efficient NAS with Curriculum Search,Yong Guo,http://proceedings.mlr.press/v119/guo20b/guo20b.pdf,Mingkui Tan,mingkuitan@scut.edu.cn
+Bridging the Gap Between f-GANs and Wasserstein GANs,Jiaming Song,http://proceedings.mlr.press/v119/song20a/song20a.pdf,,
+Budgeted Online Influence Maximization,Pierre Perrault,http://proceedings.mlr.press/v119/perrault20a/perrault20a.pdf,Pierre Perrault,pierre.perrault@outlook.com
+CAUSE: Learning Granger Causality from Event Sequences using Attribution Methods,Wei Zhang,http://proceedings.mlr.press/v119/zhang20v/zhang20v.pdf,Wei Zhang,zhangwei@cs.wisc.edu
+CLUB: A Contrastive Log-ratio Upper Bound of Mutual Information,Pengyu Cheng,http://proceedings.mlr.press/v119/cheng20b/cheng20b.pdf,Pengyu Cheng,pengyu.cheng@duke.edu
+CURL: Contrastive Unsupervised Representations for Reinforcement Learning,Michael Laskin,http://proceedings.mlr.press/v119/laskin20a/laskin20a.pdf,"Michael Laskin, Aravind Srinivas","mlaskin,
+aravind srinivas@berkeley.edu"
+"Calibration, Entropy Rates, and Memory in Language Models",Mark Braverman,http://proceedings.mlr.press/v119/braverman20a/braverman20a.pdf,Cyril Zhang,cyril.zhang@princeton.edu
+"Can Autonomous Vehicles Identify, Recover From, and Adapt to Distribution Shifts?",Angelos Filos,http://proceedings.mlr.press/v119/filos20a/filos20a.pdf,,los@cs.ox.ac.uk
+Can Increasing Input Dimensionality Improve Deep Reinforcement Learning?,Kei Ota,http://proceedings.mlr.press/v119/ota20a/ota20a.pdf,Kei Ota,Ota.Kei@ds.MitsubishiElectric.co.jp
+Can Stochastic Zeroth-Order Frank-Wolfe Method Converge Faster for Non-Convex Problems?,Hongchang Gao,http://proceedings.mlr.press/v119/gao20b/gao20b.pdf,Heng Huang,heng.huang@pitt.edu
+Causal Effect Estimation and Optimal Dose Suggestions in Mobile Health,Liangyu Zhu,http://proceedings.mlr.press/v119/zhu20c/zhu20c.pdf,"Liangyu
+Zhu",lzhu12@ncsu.edu
+Causal Effect Identifiability under Partial-Observability,Sanghack Lee,http://proceedings.mlr.press/v119/lee20a/lee20a.pdf,Sanghack Lee,sanghacklee@cs.columbia.edu
+Causal Inference using Gaussian Processes with Structured Latent Confounders,Sam Witty,http://proceedings.mlr.press/v119/witty20a/witty20a.pdf,"Sam
+Witty",switty@cs.umass.edu
+Causal Modeling for Fairness In Dynamical Systems,Elliot Creager,http://proceedings.mlr.press/v119/creager20a/creager20a.pdf,Elliot Creager,creager@cs.toronto.edu
+Causal Strategic Linear Regression,Yonadav Shavit,http://proceedings.mlr.press/v119/shavit20a/shavit20a.pdf,Yonadav Shavit,yonadav@g.harvard.edu
+Causal Structure Discovery from Distributions Arising from Mixtures of DAGs,Basil Saeed,http://proceedings.mlr.press/v119/saeed20a/saeed20a.pdf,Caroline Uhler,cuhler@mit.edu
+Cautious Adaptation For Reinforcement Learning in Safety-Critical Settings,Jesse Zhang,http://proceedings.mlr.press/v119/zhang20e/zhang20e.pdf,Jesse Zhang,jessezhang@berkeley.edu
+Certified Data Removal from Machine Learning Models,Chuan Guo,http://proceedings.mlr.press/v119/guo20c/guo20c.pdf,Chuan Guo,cg563@cornell.edu
+Certified Robustness to Label-Flipping Attacks via Randomized Smoothing,Elan Rosenfeld,http://proceedings.mlr.press/v119/rosenfeld20b/rosenfeld20b.pdf,Elan Rosenfeld,elan@cmu.edu
+Channel Equilibrium Networks for Learning Deep Representation,Wenqi Shao,http://proceedings.mlr.press/v119/shao20a/shao20a.pdf,Wenqi Shao,weqish@link.cuhk.edu.hk
+Characterizing Distribution Equivalence and Structure Learning for Cyclic and Acyclic Directed Graphs,Amiremad Ghassami,http://proceedings.mlr.press/v119/ghassami20a/ghassami20a.pdf,AmirEmad Ghassami,ghassam2@illinois.edu
+Choice Set Optimization Under Discrete Choice Models of Group Decisions,Kiran Tomlinson,http://proceedings.mlr.press/v119/tomlinson20a/tomlinson20a.pdf,Kiran Tomlinson,kt@cs.cornell.edu
+Circuit-Based Intrinsic Methods to Detect Overfitting,Satrajit Chatterjee,http://proceedings.mlr.press/v119/chatterjee20a/chatterjee20a.pdf,Satrajit Chatterjee,schatter@google.com
+Class-Weighted Classification: Trade-offs and Robust Approaches,Ziyu Xu,http://proceedings.mlr.press/v119/xu20b/xu20b.pdf,Ziyu Xu,ziyux@cs.cmu.edu
+Clinician-in-the-Loop Decision Making: Reinforcement Learning with Near-Optimal Set-Valued Policies,Shengpu Tang,http://proceedings.mlr.press/v119/tang20c/tang20c.pdf,Shengpu Tang,tangsp@umich.edu
+"Closed Loop Neural-Symbolic Learning via Integrating Neural Perception, Grammar Parsing, and Symbolic Reasoning",Qing Li,http://proceedings.mlr.press/v119/li20f/li20f.pdf,Qing Li,liqing@ucla.edu
+Closing the convergence gap of SGD without replacement,Shashank Rajput,http://proceedings.mlr.press/v119/rajput20a/rajput20a.pdf,Shashank Rajput,rajput3@wisc.edu
+CoMic: Complementary Task Learning & Mimicry for Reusable Skills,Leonard Hasenclever,http://proceedings.mlr.press/v119/hasenclever20a/hasenclever20a.pdf,,
+Collaborative Machine Learning with Incentive-Aware Model Rewards,Rachael Hwee Ling Sim,http://proceedings.mlr.press/v119/sim20a/sim20a.pdf,"Bryan Kian
+Hsiang Low",lowkh@comp.nus.edu.sg
+Collapsed Amortized Variational Inference for Switching Nonlinear Dynamical Systems,Zhe Dong,http://proceedings.mlr.press/v119/dong20e/dong20e.pdf,Zhe Dong,zhedong@google.com
+Combinatorial Pure Exploration for Dueling Bandit,Wei Chen,http://proceedings.mlr.press/v119/chen20d/chen20d.pdf,Wei Chen,weic@microsoft.com
+Combining Differentiable PDE Solvers and Graph Neural Networks for Fluid Flow Prediction,Filipe De Avila Belbute-Peres,http://proceedings.mlr.press/v119/de-avila-belbute-peres20a/de-avila-belbute-peres20a.pdf,Filipe de Avila Belbute-Peres,ﬁliped@cs.cmu.edu
+Communication-Efficient Distributed PCA by Riemannian Optimization,Long-Kai Huang,http://proceedings.mlr.press/v119/huang20e/huang20e.pdf,Long-Kai Huang,LHUANG018@e.ntu.edu.sg
+Communication-Efficient Distributed Stochastic AUC Maximization with Deep Neural Networks,Zhishuai Guo,http://proceedings.mlr.press/v119/guo20f/guo20f.pdf,Tianbao Yang,tianbaoyang@uiowa.edu
+Complexity of Finding Stationary Points of Nonconvex Nonsmooth Functions,Jingzhao Zhang,http://proceedings.mlr.press/v119/zhang20p/zhang20p.pdf,Jingzhao Zhang,jzhzhang@mit.edu
+Composable Sketches for Functions of Frequencies: Beyond the Worst Case,Edith Cohen,http://proceedings.mlr.press/v119/cohen20a/cohen20a.pdf,,
+Compressive sensing with un-trained neural networks: Gradient descent finds a smooth approximation,Reinhard Heckel,http://proceedings.mlr.press/v119/heckel20a/heckel20a.pdf,"Reinhard
+Heckel",reinhard.heckel@tum.de
+Computational and Statistical Tradeoffs in Inferring Combinatorial Structures of Ising Model,Ying Jin,http://proceedings.mlr.press/v119/jin20g/jin20g.pdf,,
+ConQUR: Mitigating Delusional Bias in Deep Q-Learning,Dijia Su,http://proceedings.mlr.press/v119/su20c/su20c.pdf,DiJia (Andy) Su,andy.2008.su@gmail.com
+Concentration bounds for CVaR estimation: The cases of light-tailed and heavy-tailed distributions,Prashanth L.A.,http://proceedings.mlr.press/v119/l-a-20a/l-a-20a.pdf,Prashanth L.A.,prashla@cse.iitm.ac.in
+Concept Bottleneck Models,Pang Wei Koh,http://proceedings.mlr.press/v119/koh20a/koh20a.pdf,Pang Wei Koh,pangwei@cs.stanford.edu
+Concise Explanations of Neural Networks using Adversarial Training,Prasad Chalasani,http://proceedings.mlr.press/v119/chalasani20a/chalasani20a.pdf,,
+Conditional gradient methods for stochastically constrained convex minimization,Maria-Luiza Vladarean,http://proceedings.mlr.press/v119/vladarean20a/vladarean20a.pdf,Maria-Luiza Vladarean,marialuiza.vladarean@epﬂ.ch
+Confidence Sets and Hypothesis Testing in a Likelihood-Free Inference Setting,Niccolo Dalmasso,http://proceedings.mlr.press/v119/dalmasso20a/dalmasso20a.pdf,Niccol `o Dalmasso,ndalmass@stat.cmu.edu
+Confidence-Aware Learning for Deep Neural Networks,Jooyoung Moon,http://proceedings.mlr.press/v119/moon20a/moon20a.pdf,Sangheum Hwang,shwang@seoultech.ac.kr
+Confidence-Calibrated Adversarial Training: Generalizing to Unseen Attacks,David Stutz,http://proceedings.mlr.press/v119/stutz20a/stutz20a.pdf,David Stutz,david.stutz@mpi-inf.mpg.de
+Consistent Estimators for Learning to Defer to an Expert,Hussein Mozannar,http://proceedings.mlr.press/v119/mozannar20b/mozannar20b.pdf,Hussein Mozannar,mozannar@mit.edu
+Consistent Structured Prediction with Max-Min Margin Markov Networks,Alex Nowak,http://proceedings.mlr.press/v119/nowak20a/nowak20a.pdf,,alex.nowakvila@inria.fr
+Constant Curvature Graph Convolutional Networks,Gregor Bachmann,http://proceedings.mlr.press/v119/bachmann20a/bachmann20a.pdf,Gregor Bachmann,gregor.bachmann@inf.ethz.ch
+Constrained Markov Decision Processes via Backward Value Functions,Harsh Satija,http://proceedings.mlr.press/v119/satija20a/satija20a.pdf,Harsh Satija,harsh.satija@mail.mcgill.ca
+Constructive Universal High-Dimensional Distribution Generation through Deep ReLU Networks,Dmytro Perekrestenko,http://proceedings.mlr.press/v119/perekrestenko20a/perekrestenko20a.pdf,Dmytro Perekrestenko,pdmytro@mins.ee.ethz.ch
+Context Aware Local Differential Privacy,Jayadev Acharya,http://proceedings.mlr.press/v119/acharya20a/acharya20a.pdf,Jayadev Acharya,acharya@cornell.edu
+Context-aware Dynamics Model for Generalization in Model-Based Reinforcement Learning,Kimin Lee,http://proceedings.mlr.press/v119/lee20g/lee20g.pdf,Lee,kiminlee@berkeley.edu
+Continuous Graph Neural Networks,Louis-Pascal Xhonneux,http://proceedings.mlr.press/v119/xhonneux20a/xhonneux20a.pdf,Jian Tang,jian.tang@hec.ca
+Continuous Time Bayesian Networks with Clocks,Nicolai Engelmann,http://proceedings.mlr.press/v119/engelmann20a/engelmann20a.pdf,Nicolai Engelmann,nicolai.engelmann@bcs.tu-darmstadt.de
+Continuous-time Lower Bounds for Gradient-based Algorithms,Michael Muehlebach,http://proceedings.mlr.press/v119/muehlebach20a/muehlebach20a.pdf,Michael Muehlebach,michaelm@berkeley.edu
+Continuously Indexed Domain Adaptation,Hao Wang,http://proceedings.mlr.press/v119/wang20h/wang20h.pdf,Hao Wang,hoguewang@gmail.com
+Contrastive Multi-View Representation Learning on Graphs,Kaveh Hassani,http://proceedings.mlr.press/v119/hassani20a/hassani20a.pdf,Kaveh Hassani,kaveh.hassani@autodesk.com
+Control Frequency Adaptation via Action Persistence in Batch Reinforcement Learning,Alberto Maria Metelli,http://proceedings.mlr.press/v119/metelli20a/metelli20a.pdf,"Alberto
+Maria Metelli",albertomaria.metelli@polimi.it
+ControlVAE: Controllable Variational Autoencoder,Huajie Shao,http://proceedings.mlr.press/v119/shao20b/shao20b.pdf,Tarek Abdelzaher,zaher@illinois.edu
+Controlling Overestimation Bias with Truncated Mixture of Continuous Distributional Quantile Critics,Arsenii Kuznetsov,http://proceedings.mlr.press/v119/kuznetsov20a/kuznetsov20a.pdf,"Arsenii
+Kuznetsov",brickerino@gmail.com
+Convergence Rates of Variational Inference in Sparse Deep Learning,Badr-Eddine Chérief-Abdellatif,http://proceedings.mlr.press/v119/cherief-abdellatif20a/cherief-abdellatif20a.pdf,Badr-Eddine Chérief-Abdellatif,badr.eddine.cherief.abdellatif@ensae.fr
+Convergence of a Stochastic Gradient Method with Momentum for Non-Smooth Non-Convex Optimization,Vien Mai,http://proceedings.mlr.press/v119/mai20b/mai20b.pdf,V . V . Mai,maivv@kth.se
+Converging to Team-Maxmin Equilibria in Zero-Sum Multiplayer Games,Youzhi Zhang,http://proceedings.mlr.press/v119/zhang20c/zhang20c.pdf,"Youzhi
+Zhang",yzhang137@ntu.edu.sg
+Convex Calibrated Surrogates for the Multi-Label F-Measure,Mingyuan Zhang,http://proceedings.mlr.press/v119/zhang20w/zhang20w.pdf,,
+Convex Representation Learning for Generalized Invariance in Semi-Inner-Product Space,Yingyi Ma,http://proceedings.mlr.press/v119/ma20b/ma20b.pdf,Xinhua Zhang,zhangx@uic.edu
+Convolutional Kernel Networks for Graph-Structured Data,Dexiong Chen,http://proceedings.mlr.press/v119/chen20h/chen20h.pdf,,rstname.lastname@inria.fr
+Convolutional dictionary learning based auto-encoders for natural exponential-family distributions,Bahareh Tolooshams,http://proceedings.mlr.press/v119/tolooshams20a/tolooshams20a.pdf,Bahareh Tolooshams,btolooshams@seas.harvard.edu
+Cooperative Multi-Agent Bandits with Heavy Tails,Abhimanyu Dubey,http://proceedings.mlr.press/v119/dubey20a/dubey20a.pdf,Abhimanyu Dubey,dubeya@mit.edu
+Coresets for Clustering in Graphs of Bounded Treewidth,Daniel Baker,http://proceedings.mlr.press/v119/baker20a/baker20a.pdf,Daniel Baker,dnb@cs.jhu.edu
+Coresets for Data-efficient Training of Machine Learning Models,Baharan Mirzasoleiman,http://proceedings.mlr.press/v119/mirzasoleiman20a/mirzasoleiman20a.pdf,Baharan Mirzasoleiman,baharan@cs.ucla.edu
+Correlation Clustering with Asymmetric Classification Errors,Jafar Jafarov,http://proceedings.mlr.press/v119/jafarov20a/jafarov20a.pdf,Jafar Jafarov,jafarov@uchicago.edu
+Cost-Effective Interactive Attention Learning with Neural Attention Processes,Jay Heo,http://proceedings.mlr.press/v119/heo20a/heo20a.pdf,,
+Cost-effectively Identifying Causal Effects When Only Response Variable is Observable,Tian-Zuo Wang,http://proceedings.mlr.press/v119/wang20w/wang20w.pdf,Sheng-Jun Huang,huangsj@nuaa.edu.cn
+Counterfactual Cross-Validation: Stable Model Selection Procedure for Causal Inference Models,Yuta Saito,http://proceedings.mlr.press/v119/saito20a/saito20a.pdf,Yuta Saito,saito.y.bj@m.titech.ac.jp
+Countering Language Drift with Seeded Iterated Learning,Yuchen Lu,http://proceedings.mlr.press/v119/lu20c/lu20c.pdf,,
+Curse of Dimensionality on Randomized Smoothing for Certifiable Robustness,Aounon Kumar,http://proceedings.mlr.press/v119/kumar20b/kumar20b.pdf,Aounon Kumar,aounon@umd.edu
+Curvature-corrected learning dynamics in deep neural networks,Dongsung Huh,http://proceedings.mlr.press/v119/huh20a/huh20a.pdf,Dongsung Huh,huh@ibm.com
+Customizing ML Predictions for Online Algorithms,Keerti Anand,http://proceedings.mlr.press/v119/anand20a/anand20a.pdf,Keerti Anand,kanand@cs.duke.edu
+DINO: Distributed Newton-Type Optimization Method,Rixon Crane,http://proceedings.mlr.press/v119/crane20a/crane20a.pdf,Rixon Crane,r.crane@uq.edu.au
+DROCC: Deep Robust One-Class Classification,Sachin Goyal,http://proceedings.mlr.press/v119/goyal20c/goyal20c.pdf,Prateek Jain,prajain@microsoft.com
+DRWR: A Differentiable Renderer without Rendering for Unsupervised 3D Structure Learning from Silhouette Images,Zhizhong Han,http://proceedings.mlr.press/v119/han20b/han20b.pdf,Liu,liuyushen@tsinghua.edu.cn
+Data Amplification: Instance-Optimal Property Estimation,Yi Hao,http://proceedings.mlr.press/v119/hao20a/hao20a.pdf,Yi Hao,yih179@eng.ucsd.edu
+Data Valuation using Reinforcement Learning,Jinsung Yoon,http://proceedings.mlr.press/v119/yoon20a/yoon20a.pdf,,
+Data preprocessing to mitigate bias: A maximum entropy based approach,L. Elisa Celis,http://proceedings.mlr.press/v119/celis20a/celis20a.pdf,L. Elisa Celis,elisa.celis@yale.edu
+Data-Dependent Differentially Private Parameter Learning for Directed Graphical Models,Amrita Roy Chowdhury,http://proceedings.mlr.press/v119/chowdhury20a/chowdhury20a.pdf,Chowdhury,amrita@cs.wisc.edu
+Data-Efficient Image Recognition with Contrastive Predictive Coding,Olivier Henaff,http://proceedings.mlr.press/v119/henaff20a/henaff20a.pdf,Olivier J. H ´enaff,henaff@google.com
+DeBayes: a Bayesian Method for Debiasing Network Embeddings,Maarten Buyl,http://proceedings.mlr.press/v119/buyl20a/buyl20a.pdf,Maarten Buyl,maarten.buyl@ugent.be
+Debiased Sinkhorn barycenters,Hicham Janati,http://proceedings.mlr.press/v119/janati20a/janati20a.pdf,Hicham Janati,hicham.janati@inria.fr
+Decentralised Learning with Random Features and Distributed Gradient Descent,Dominic Richards,http://proceedings.mlr.press/v119/richards20a/richards20a.pdf,Patrick Rebeschini,patrick.rebeschini@stats.ox.ac.uk
+Decentralized Reinforcement Learning: Global Decision-Making via Local Economic Transactions,Michael Chang,http://proceedings.mlr.press/v119/chang20b/chang20b.pdf,Michael Chang,mbchang@berkeley.edu
+Decision Trees for Decision-Making under the Predict-then-Optimize Framework,Adam N. Elmachtoub,http://proceedings.mlr.press/v119/elmachtoub20a/elmachtoub20a.pdf,Adam N. Elmachtoub,adam@ieor.columbia.edu
+Decoupled Greedy Learning of CNNs,Eugene Belilovsky,http://proceedings.mlr.press/v119/belilovsky20a/belilovsky20a.pdf,Eugene Belilovsky,eugene.belilovsky@mila.quebec
+Deep Coordination Graphs,Wendelin Boehmer,http://proceedings.mlr.press/v119/boehmer20a/boehmer20a.pdf,Wendelin B ¨ohmer,wendelin.boehmer@gmail.com
+Deep Divergence Learning,Hatice Kubra Cilingir,http://proceedings.mlr.press/v119/cilingir20a/cilingir20a.pdf,Kubra Cilingir,kubra@bu.edu
+Deep Gaussian Markov Random Fields,Per Sidén,http://proceedings.mlr.press/v119/siden20a/siden20a.pdf,,
+Deep Graph Random Process for Relational-Thinking-Based Speech Recognition,Hengguan Huang,http://proceedings.mlr.press/v119/huang20k/huang20k.pdf,Ye Wang,wangye@comp.nus.edu.sg
+Deep Isometric Learning for Visual Recognition,Haozhi Qi,http://proceedings.mlr.press/v119/qi20a/qi20a.pdf,Haozhi Qi,hqi@berkeley.edu
+Deep Molecular Programming: A Natural Implementation of Binary-Weight ReLU Neural Networks,Marko Vasic,http://proceedings.mlr.press/v119/vasic20a/vasic20a.pdf,Marko Vasic,vasic@utexas.edu
+Deep PQR: Solving Inverse Reinforcement Learning using Anchor Actions,Sinong Geng,http://proceedings.mlr.press/v119/geng20a/geng20a.pdf,"Sinong
+Geng",sgeng@princeton.edu
+Deep Reasoning Networks for Unsupervised Pattern De-mixing with Constraint Reasoning,Di Chen,http://proceedings.mlr.press/v119/chen20a/chen20a.pdf,Di Chen,di@cs.cornell.edu
+Deep Reinforcement Learning with Robust and Smooth Policy,Qianli Shen,http://proceedings.mlr.press/v119/shen20b/shen20b.pdf,Tuo Zhao,tourzhao@gatech.edu
+Deep Streaming Label Learning,Zhen Wang,http://proceedings.mlr.press/v119/wang20n/wang20n.pdf,Zhen Wang,zwan4121@uni.sydney.edu.au
+Deep k-NN for Noisy Labels,Dara Bahri,http://proceedings.mlr.press/v119/bahri20a/bahri20a.pdf,"Dara
+Bahri",dbahri@google.com
+DeepCoDA: personalized interpretability for compositional health data,Thomas Quinn,http://proceedings.mlr.press/v119/quinn20a/quinn20a.pdf,Thomas P. Quinn,contacttomquinn@gmail.com
+DeepMatch: Balancing Deep Covariate Representations for Causal Inference Using Adversarial Training,Nathan Kallus,http://proceedings.mlr.press/v119/kallus20a/kallus20a.pdf,Nathan Kallus,kallus@cornell.edu
+Defense Through Diverse Directions,Christopher Bender,http://proceedings.mlr.press/v119/bender20a/bender20a.pdf,,
+DeltaGrad: Rapid retraining of machine learning models,Yinjun Wu,http://proceedings.mlr.press/v119/wu20b/wu20b.pdf,,
+Description Based Text Classification with Reinforcement Learning,Duo Chai,http://proceedings.mlr.press/v119/chai20a/chai20a.pdf,,li@shannonai.com
+Designing Optimal Dynamic Treatment Regimes: A Causal Reinforcement Learning Approach,Junzhe Zhang,http://proceedings.mlr.press/v119/zhang20a/zhang20a.pdf,Junzhe Zhang,junzhez@cs.columbia.edu
+DessiLBI: Exploring Structural Sparsity of Deep Networks via Differential Inclusion Paths,Yanwei Fu,http://proceedings.mlr.press/v119/fu20d/fu20d.pdf,Yuan Yao,yuany@ust.hk
+Detecting Out-of-Distribution Examples with Gram Matrices,Chandramouli Shama Sastry,http://proceedings.mlr.press/v119/sastry20a/sastry20a.pdf,Chandramouli Shama Sastry,chandramouli.sastry@gmail.com
+Differentiable Likelihoods for Fast Inversion of ’Likelihood-Free’ Dynamical Systems,Hans Kersting,http://proceedings.mlr.press/v119/kersting20a/kersting20a.pdf,Hans Kersting,hans.kersting@unituebingen.de
+Differentiable Product Quantization for End-to-End Embedding Compression,Ting Chen,http://proceedings.mlr.press/v119/chen20l/chen20l.pdf,Ting Chen,iamtingchen@google.com
+Differentially Private Set Union,Sivakanth Gopi,http://proceedings.mlr.press/v119/gopi20a/gopi20a.pdf,"Sivakanth
+Gopi",sigopi@microsoft.com
+Differentiating through the Fréchet Mean,Aaron Lou,http://proceedings.mlr.press/v119/lou20a/lou20a.pdf,Aaron Lou,al968@cornell.edu
+Discount Factor as a Regularizer in Reinforcement Learning,Ron Amit,http://proceedings.mlr.press/v119/amit20a/amit20a.pdf,Ron Amit,ronamit@campus.technion.ac.il
+Discriminative Adversarial Search for Abstractive Summarization,Thomas Scialom,http://proceedings.mlr.press/v119/scialom20a/scialom20a.pdf,,
+Discriminative Jackknife: Quantifying Uncertainty in Deep Learning via Higher-Order Influence Functions,Ahmed Alaa,http://proceedings.mlr.press/v119/alaa20a/alaa20a.pdf,M. Alaa,ahmedmalaa@ucla.edu
+Disentangling Trainability and Generalization in Deep Neural Networks,Lechao Xiao,http://proceedings.mlr.press/v119/xiao20b/xiao20b.pdf,Lechao Xiao,xlc@google.com
+Dispersed Exponential Family Mixture VAEs for Interpretable Text Generation,Wenxian Shi,http://proceedings.mlr.press/v119/shi20f/shi20f.pdf,Wenxian Shi,shiwenxian@bytedance.com
+Dissecting Non-Vacuous Generalization Bounds based on the Mean-Field Approximation,Konstantinos Pitas,http://proceedings.mlr.press/v119/pitas20a/pitas20a.pdf,Konstantinos Pitas,konstantinos.pitas@epﬂ.ch
+Distance Metric Learning with Joint Representation Diversification,Xu Chu,http://proceedings.mlr.press/v119/chu20a/chu20a.pdf,"Yasha
+Wang",wangyasha@pku.edu.cn
+Distinguishing Cause from Effect Using Quantiles: Bivariate Quantile Causal Discovery,Natasa Tagasovska,http://proceedings.mlr.press/v119/tagasovska20a/tagasovska20a.pdf,Natasa Tagasovska,natasa.tagasovska@epﬂ.ch
+Distributed Online Optimization over a Heterogeneous Network with Any-Batch Mirror Descent,Nima Eshraghi,http://proceedings.mlr.press/v119/eshraghi20a/eshraghi20a.pdf,Eshraghi,nima.eshraghi@mail.utoronto.ca
+Distribution Augmentation for Generative Modeling,Heewoo Jun,http://proceedings.mlr.press/v119/jun20a/jun20a.pdf,Heewoo Jun,heewoo@openai.com
+Distributionally Robust Policy Evaluation and Learning in Offline Contextual Bandits,Nian Si,http://proceedings.mlr.press/v119/si20a/si20a.pdf,,
+Divide and Conquer: Leveraging Intermediate Feature Representations for Quantized Training of Neural Networks,Ahmed Taha Elthakeb,http://proceedings.mlr.press/v119/elthakeb20a/elthakeb20a.pdf,Ahmed T. Elthakeb,elthakeb@ucsd.com
+"Divide, Conquer, and Combine: a New Inference Strategy for Probabilistic Programs with Stochastic Support",Yuan Zhou,http://proceedings.mlr.press/v119/zhou20e/zhou20e.pdf,Yuan Zhou,yuan.zhou@cs.ox.ac.uk
+Do GANs always have Nash equilibria?,Farzan Farnia,http://proceedings.mlr.press/v119/farnia20a/farnia20a.pdf,,
+Do RNN and LSTM have Long Memory?,Jingyu Zhao,http://proceedings.mlr.press/v119/zhao20c/zhao20c.pdf,Guodong Li,gdli@hku.hk
+Do We Need Zero Training Loss After Achieving Zero Training Error?,Takashi Ishida,http://proceedings.mlr.press/v119/ishida20a/ishida20a.pdf,Takashi Ishida,ishida@ms.k.u-tokyo.ac.jp
+Do We Really Need to Access the Source Data? Source Hypothesis Transfer for Unsupervised Domain Adaptation,Jian Liang,http://proceedings.mlr.press/v119/liang20a/liang20a.pdf,Jian Liang,liangjian92@gmail.com
+Does label smoothing mitigate label noise?,Michal Lukasik,http://proceedings.mlr.press/v119/lukasik20a/lukasik20a.pdf,,
+Does the Markov Decision Process Fit the Data: Testing for the Markov Property in Sequential Decision Making,Chengchun Shi,http://proceedings.mlr.press/v119/shi20c/shi20c.pdf,"Chengchun
+Shi",c.shi7@lse.ac.uk
+Domain Adaptive Imitation Learning,Kuno Kim,http://proceedings.mlr.press/v119/kim20c/kim20c.pdf,Kuno Kim,khkim@cs.stanford.edu
+Domain Aggregation Networks for Multi-Source Domain Adaptation,Junfeng Wen,http://proceedings.mlr.press/v119/wen20b/wen20b.pdf,Junfeng Wen,junfengwen@gmail.com
+Don’t Waste Your Bits! Squeeze Activations and Gradients for Deep Neural Networks via TinyScript,Fangcheng Fu,http://proceedings.mlr.press/v119/fu20c/fu20c.pdf,Bin Cui,bin.cui@pku.edu.cn
+Double Reinforcement Learning for Efficient and Robust Off-Policy Evaluation,Nathan Kallus,http://proceedings.mlr.press/v119/kallus20b/kallus20b.pdf,Masatoshi Uehara,ueharamasatoshi136@gmail.com
+Double Trouble in Double Descent: Bias and Variance(s) in the Lazy Regime,Stéphane D’Ascoli,http://proceedings.mlr.press/v119/d-ascoli20a/d-ascoli20a.pdf,Stephane d’Ascoli,stephane.dascoli@gmail.com
+Double-Loop Unadjusted Langevin Algorithm,Paul Rolland,http://proceedings.mlr.press/v119/rolland20a/rolland20a.pdf,Paul Rolland,paul.rolland@epﬂ.ch
+Doubly Stochastic Variational Inference for Neural Processes with Hierarchical Latent Variables,Qi Wang,http://proceedings.mlr.press/v119/wang20s/wang20s.pdf,Qi Wang,q.wang3@uva.nl
+Doubly robust off-policy evaluation with shrinkage,Yi Su,http://proceedings.mlr.press/v119/su20a/su20a.pdf,,
+DropNet: Reducing Neural Network Complexity via Iterative Pruning,Chong Min John Tan,http://proceedings.mlr.press/v119/tan20a/tan20a.pdf,"John
+Tan Chong Min",e0441892@nus.edu.sg
+Dual Mirror Descent for Online Allocation Problems,Santiago Balseiro,http://proceedings.mlr.press/v119/balseiro20a/balseiro20a.pdf,Balseiro,srb2155@columbia.edu
+Dual-Path Distillation: A Unified Framework to Improve Black-Box Attacks,Yonggang Zhang,http://proceedings.mlr.press/v119/zhang20o/zhang20o.pdf,Xinmei Tian,xinmei@ustc.edu.cn
+Duality in RKHSs with Infinite Dimensional Outputs: Application to Robust Losses,Pierre Laforgue,http://proceedings.mlr.press/v119/laforgue20a/laforgue20a.pdf,,
+Dynamic Knapsack Optimization Towards Efficient Multi-Channel Sequential Advertising,Xiaotian Hao,http://proceedings.mlr.press/v119/hao20b/hao20b.pdf,Junqi Jin,junqi.jjq@alibaba-inc.com
+Dynamics of Deep Neural Networks and Neural Tangent Hierarchy,Jiaoyang Huang,http://proceedings.mlr.press/v119/huang20l/huang20l.pdf,Jiaoyang Huang,jiaoyang@ias.edu
+ECLIPSE: An Extreme-Scale Linear Program Solver for Web-Applications,Kinjal Basu,http://proceedings.mlr.press/v119/basu20a/basu20a.pdf,,
+Educating Text Autoencoders: Latent Representation Guidance via Denoising,Tianxiao Shen,http://proceedings.mlr.press/v119/shen20c/shen20c.pdf,Tianxiao Shen,tianxiao@mit.edu
+Efficient Continuous Pareto Exploration in Multi-Task Learning,Pingchuan Ma,http://proceedings.mlr.press/v119/ma20a/ma20a.pdf,,
+Efficient Domain Generalization via Common-Specific Low-Rank Decomposition,Vihari Piratla,http://proceedings.mlr.press/v119/piratla20a/piratla20a.pdf,Vihari Piratla,viharipiratla@gmail.com
+Efficient Identification in Linear Structural Causal Models with Auxiliary Cutsets,Daniel Kumor,http://proceedings.mlr.press/v119/kumor20a/kumor20a.pdf,Daniel Kumor,dkumor@purdue.edu
+Efficient Intervention Design for Causal Discovery with Latents,Raghavendra Addanki,http://proceedings.mlr.press/v119/addanki20a/addanki20a.pdf,Raghavendra Addanki,raddanki@cs.umass.edu
+Efficient Non-conjugate Gaussian Process Factor Models for Spike Count Data using Polynomial Approximations,Stephen Keeley,http://proceedings.mlr.press/v119/keeley20a/keeley20a.pdf,Stephen Keeley,skeeley@princeton.edu
+Efficient Optimistic Exploration in Linear-Quadratic Regulators via Lagrangian Relaxation,Marc Abeille,http://proceedings.mlr.press/v119/abeille20a/abeille20a.pdf,,
+Efficient Policy Learning from Surrogate-Loss Classification Reductions,Andrew Bennett,http://proceedings.mlr.press/v119/bennett20a/bennett20a.pdf,Andrew Bennett,awb222@cornell.edu
+Efficient Proximal Mapping of the 1-path-norm of Shallow Networks,Fabian Latorre,http://proceedings.mlr.press/v119/latorre20a/latorre20a.pdf,,
+"Efficient Robustness Certificates for Discrete Data: Sparsity-Aware Randomized Smoothing for Graphs, Images and More",Aleksandar Bojchevski,http://proceedings.mlr.press/v119/bojchevski20a/bojchevski20a.pdf,Aleksandar Bojchevski,a.bojchevski@in.tum.de
+Efficient and Scalable Bayesian Neural Nets with Rank-1 Factors,Michael Dusenberry,http://proceedings.mlr.press/v119/dusenberry20a/dusenberry20a.pdf,Dusenberry,dusenberrymw@google.com
+Efficient nonparametric statistical inference on population feature importance using Shapley values,Brian Williamson,http://proceedings.mlr.press/v119/williamson20a/williamson20a.pdf,Brian D. Williamson,bwillia2@fredhutch.org
+Efficiently Learning Adversarially Robust Halfspaces with Noise,Omar Montasser,http://proceedings.mlr.press/v119/montasser20a/montasser20a.pdf,Omar Montasser,omar@ttic.edu
+Efficiently Solving MDPs with Stochastic Mirror Descent,Yujia Jin,http://proceedings.mlr.press/v119/jin20f/jin20f.pdf,Yujia Jin,yujiajin@stanford.edu
+Efficiently sampling functions from Gaussian process posteriors,James Wilson,http://proceedings.mlr.press/v119/wilson20a/wilson20a.pdf,j.wilson17@imperial.ac.uk,viacheslav.borovitskiy@gmail.com
+Einsum Networks: Fast and Scalable Learning of Tractable Probabilistic Circuits,Robert Peharz,http://proceedings.mlr.press/v119/peharz20a/peharz20a.pdf,Robert Peharz,r.peharz@tue.nl
+Eliminating the Invariance on the Loss Landscape of Linear Autoencoders,Reza Oftadeh,http://proceedings.mlr.press/v119/oftadeh20a/oftadeh20a.pdf,Reza Oftadeh,reza.oftadeh@tamu.edu
+Emergence of Separable Manifolds in Deep Language Representations,Jonathan Mamou,http://proceedings.mlr.press/v119/mamou20a/mamou20a.pdf,SueYeon Chung,sueyeon@mit.edu
+Empirical Study of the Benefits of Overparameterization in Learning Latent Variable Models,Rares-Darius Buhai,http://proceedings.mlr.press/v119/buhai20a/buhai20a.pdf,RaresDarius Buhai,rbuhai@mit.edu
+Encoding Musical Style with Transformer Autoencoders,Kristy Choi,http://proceedings.mlr.press/v119/choi20b/choi20b.pdf,Kristy Choi,kechoi@cs.stanford.edu
+Energy-Based Processes for Exchangeable Data,Mengjiao Yang,http://proceedings.mlr.press/v119/yang20b/yang20b.pdf,Mengjiao Yang,sherryy@google.com
+Enhanced POET: Open-ended Reinforcement Learning through Unbounded Invention of Learning Challenges and their Solutions,Rui Wang,http://proceedings.mlr.press/v119/wang20l/wang20l.pdf,,
+Enhancing Simple Models by Exploiting What They Already Know,Amit Dhurandhar,http://proceedings.mlr.press/v119/dhurandhar20a/dhurandhar20a.pdf,Amit Dhurandhar,adhuran@us.ibm.com
+Entropy Minimization In Emergent Languages,Eugene Kharitonov,http://proceedings.mlr.press/v119/kharitonov20a/kharitonov20a.pdf,Eugene Kharitonov,kharitonov@fb.com
+Equivariant Flows: Exact Likelihood Generative Learning for Symmetric Densities,Jonas Köhler,http://proceedings.mlr.press/v119/kohler20a/kohler20a.pdf,Jonas K ¨ohler,jonas.koehler@fu-berlin.de
+Equivariant Neural Rendering,Emilien Dupont,http://proceedings.mlr.press/v119/dupont20a/dupont20a.pdf,Emilien Dupont,dupont@stats.ox.ac.uk
+Error Estimation for Sketched SVD via the Bootstrap,Miles Lopes,http://proceedings.mlr.press/v119/lopes20a/lopes20a.pdf,Miles E. Lopes,melopes@ucdavis.edu
+Error-Bounded Correction of Noisy Labels,Songzhu Zheng,http://proceedings.mlr.press/v119/zheng20c/zheng20c.pdf,,
+Estimating Generalization under Distribution Shifts via Domain-Invariant Representations,Ching-Yao Chuang,http://proceedings.mlr.press/v119/chuang20a/chuang20a.pdf,Ching-Yao Chuang,cychuang@mit.edu
+Estimating Model Uncertainty of Neural Networks in Sparse Information Form,Jongseok Lee,http://proceedings.mlr.press/v119/lee20b/lee20b.pdf,Jongseok Lee,jongseok.lee@dlr.de
+"Estimating Q(s,s’) with Deep Deterministic Dynamics Gradients",Ashley Edwards,http://proceedings.mlr.press/v119/edwards20a/edwards20a.pdf,Ashley D. Edwards,ashedw88@gmail.com
+Estimating the Error of Randomized Newton Methods: A Bootstrap Approach,Jessie X.T. Chen,http://proceedings.mlr.press/v119/chen20o/chen20o.pdf,<melope,s@ucdavis.edu
+Estimating the Number and Effect Sizes of Non-null Hypotheses,Jennifer Brennan,http://proceedings.mlr.press/v119/brennan20a/brennan20a.pdf,,
+Estimation of Bounds on Potential Outcomes For Decision Making,Maggie Makar,http://proceedings.mlr.press/v119/makar20a/makar20a.pdf,Maggie Makar,mmakar@mit.edu
+Evaluating Lossy Compression Rates of Deep Generative Models,Sicong Huang,http://proceedings.mlr.press/v119/huang20c/huang20c.pdf,"Alireza Makhzani, Roger Grosse","makhzani,
+rgrosse@cs.toronto.edu"
+Evaluating Machine Accuracy on ImageNet,Vaishaal Shankar,http://proceedings.mlr.press/v119/shankar20c/shankar20c.pdf,Vaishaal Shankar,vaishaal@berkeley.edu
+Evaluating the Performance of Reinforcement Learning Algorithms,Scott Jordan,http://proceedings.mlr.press/v119/jordan20a/jordan20a.pdf,Scott Jordan,sjordan@cs.umass.edu
+Evolutionary Reinforcement Learning for Sample-Efficient Multiagent Coordination,Somdeb Majumdar,http://proceedings.mlr.press/v119/majumdar20a/majumdar20a.pdf,Khadka,shauharda.khadka@intel.com
+Evolutionary Topology Search for Tensor Network Decomposition,Chao Li,http://proceedings.mlr.press/v119/li20l/li20l.pdf,Chao Li,chao.li@riken.jp
+"Expert Learning through Generalized Inverse Multiobjective Optimization: Models, Insights, and Algorithms",Chaosheng Dong,http://proceedings.mlr.press/v119/dong20f/dong20f.pdf,Bo Zeng,chaosheng@pitt.edu
+Explainable and Discourse Topic-aware Neural Language Understanding,Yatin Chaudhary,http://proceedings.mlr.press/v119/chaudhary20a/chaudhary20a.pdf,Yatin Chaudhary,yatin.chaudhary@drimco.net
+Explainable k-Means and k-Medians Clustering,Michal Moshkovitz,http://proceedings.mlr.press/v119/moshkovitz20a/moshkovitz20a.pdf,Nave Frost,navefrost@mail.tau.ac.il
+Explaining Groups of Points in Low-Dimensional Representations,Gregory Plumb,http://proceedings.mlr.press/v119/plumb20a/plumb20a.pdf,Gregory Plumb,gdplumb@andrew.cmu.edu
+Explicit Gradient Learning for Black-Box Optimization,Elad Sarafian,http://proceedings.mlr.press/v119/sarafian20a/sarafian20a.pdf,,
+Exploration Through Reward Biasing: Reward-Biased Maximum Likelihood Estimation for Stochastic Multi-Armed Bandits,Xi Liu,http://proceedings.mlr.press/v119/liu20g/liu20g.pdf,Ping-Chun Hsieh,pinghsieh@nctu.edu.tw
+"Explore, Discover and Learn: Unsupervised Discovery of State-Covering Skills",Victor Campos,http://proceedings.mlr.press/v119/campos20a/campos20a.pdf,Campos,victor.campos@bsc.es
+Extra-gradient with player sampling for faster convergence in n-player games,Samy Jelassi,http://proceedings.mlr.press/v119/jelassi20a/jelassi20a.pdf,Samy Jelassi,sjelassi@princeton.edu
+Extrapolation for Large-batch Training in Deep Learning,Tao Lin,http://proceedings.mlr.press/v119/lin20b/lin20b.pdf,Tao Lin,tao.lin@epﬂ.ch
+Extreme Multi-label Classification from Aggregated Labels,Yanyao Shen,http://proceedings.mlr.press/v119/shen20f/shen20f.pdf,,
+FACT: A Diagnostic for Group Fairness Trade-offs,Joon Sik Kim,http://proceedings.mlr.press/v119/kim20a/kim20a.pdf,Joon Sik Kim,joonkim@cmu.edu
+FR-Train: A Mutual Information-Based Approach to Fair and Robust Training,Yuji Roh,http://proceedings.mlr.press/v119/roh20a/roh20a.pdf,"Steven
+Euijong Whang",swhang@kaist.ac.kr
+Fair Generative Modeling via Weak Supervision,Kristy Choi,http://proceedings.mlr.press/v119/choi20a/choi20a.pdf,Kristy Choi,kechoi@cs.stanford.edu
+Fair Learning with Private Demographic Data,Hussein Mozannar,http://proceedings.mlr.press/v119/mozannar20a/mozannar20a.pdf,Hussein Mozannar,mozannar@mit.edu
+Fair k-Centers via Maximum Matching,Matthew Jones,http://proceedings.mlr.press/v119/jones20a/jones20a.pdf,respondence to: Matthew Jones,jones.m@northeastern.edu
+Fairwashing explanations with off-manifold detergent,Christopher Anders,http://proceedings.mlr.press/v119/anders20a/anders20a.pdf,"Pan
+Kessel",pan.kessel@tu-berlin.de
+Familywise Error Rate Control by Interactive Unmasking,Boyan Duan,http://proceedings.mlr.press/v119/duan20d/duan20d.pdf,Boyan Duan,boyand@stat.cmu.edu
+Fast Adaptation to New Environments via Policy-Dynamics Value Functions,Roberta Raileanu,http://proceedings.mlr.press/v119/raileanu20a/raileanu20a.pdf,Roberta Raileanu,raileanu@cs.nyu.edu
+Fast Deterministic CUR Matrix Decomposition with Accuracy Assurance,Yasutoshi Ida,http://proceedings.mlr.press/v119/ida20a/ida20a.pdf,Yasutoshi Ida,yasutoshi.ida@ieee.org
+Fast Differentiable Sorting and Ranking,Mathieu Blondel,http://proceedings.mlr.press/v119/blondel20a/blondel20a.pdf,Mathieu Blondel,mblondel@google.com
+Fast Learning of Graph Neural Networks with Guaranteed Generalizability: One-hidden-layer Case,Shuai Zhang,http://proceedings.mlr.press/v119/zhang20y/zhang20y.pdf,Shuai Zhang,zhangs21@rpi.edu
+Fast OSCAR and OWL Regression via Safe Screening Rules,Runxue Bao,http://proceedings.mlr.press/v119/bao20b/bao20b.pdf,Heng Huang,heng.huang@pitt.edu
+Fast and Consistent Learning of Hidden Markov Models by Incorporating Non-Consecutive Correlations,Robert Mattila,http://proceedings.mlr.press/v119/mattila20a/mattila20a.pdf,Robert Mattila,rmattila@kth.se
+Fast and Private Submodular and $k$-Submodular Functions Maximization with Matroid Constraints,Akbar Rafiey,http://proceedings.mlr.press/v119/rafiey20a/rafiey20a.pdf,Akbar Raﬁey,araﬁey@sfu.ca
+Fast and Three-rious: Speeding Up Weak Supervision with Triplet Methods,Daniel Fu,http://proceedings.mlr.press/v119/fu20a/fu20a.pdf,Daniel Y . Fu,danfu@cs.stanford.edu
+Fast computation of Nash Equilibria in Imperfect Information Games,Remi Munos,http://proceedings.mlr.press/v119/munos20a/munos20a.pdf,Remi Munos,munos@google.com
+Faster Graph Embeddings via Coarsening,Matthew Fahrbach,http://proceedings.mlr.press/v119/fahrbach20a/fahrbach20a.pdf,Matthew Fahrbach,fahrbach@google.com
+Feature Noise Induces Loss Discrepancy Across Groups,Fereshte Khani,http://proceedings.mlr.press/v119/khani20a/khani20a.pdf,Fereshte Khani,fereshte@stanford.edu
+Feature Quantization Improves GAN Training,Yang Zhao,http://proceedings.mlr.press/v119/zhao20d/zhao20d.pdf,Chunyuan Li,chunyl@microsoft.com
+Feature Selection using Stochastic Gates,Yutaro Yamada,http://proceedings.mlr.press/v119/yamada20a/yamada20a.pdf,Kluger,yuval.kluger@yale.edu
+Feature-map-level Online Adversarial Knowledge Distillation,Inseop Chung,http://proceedings.mlr.press/v119/chung20a/chung20a.pdf,Inseop Chung,jis3613@snu.ac.kr
+FedBoost: A Communication-Efficient Algorithm for Federated Learning,Jenny Hamer,http://proceedings.mlr.press/v119/hamer20a/hamer20a.pdf,Jenny Hamer,hamer@google.com
+Federated Learning with Only Positive Labels,Felix Yu,http://proceedings.mlr.press/v119/yu20f/yu20f.pdf,Felix X. Yu,felixyu@google.com
+FetchSGD: Communication-Efficient Federated Learning with Sketching,Daniel Rothchild,http://proceedings.mlr.press/v119/rothchild20a/rothchild20a.pdf,Daniel Rothchild,drothchild@berkeley.edu
+Few-shot Domain Adaptation by Causal Mechanism Transfer,Takeshi Teshima,http://proceedings.mlr.press/v119/teshima20a/teshima20a.pdf,Takeshi Teshima,teshima@ms.k.utokyo.ac.jp
+Few-shot Relation Extraction via Bayesian Meta-learning on Relation Graphs,Meng Qu,http://proceedings.mlr.press/v119/qu20a/qu20a.pdf,Meng Qu,meng.qu@umontreal.ca
+Fiduciary Bandits,Gal Bahar,http://proceedings.mlr.press/v119/bahar20a/bahar20a.pdf,Omer Ben-Porat,omerbp@campus.technion.ac.il
+Fiedler Regularization: Learning Neural Networks with Graph Sparsity,Edric Tam,http://proceedings.mlr.press/v119/tam20a/tam20a.pdf,Edric Tam,edric.tam@duke.edu
+Finding trainable sparse networks through Neural Tangent Transfer,Tianlin Liu,http://proceedings.mlr.press/v119/liu20o/liu20o.pdf,Friedemann Zenke,friedemann.zenke@fmi.ch
+Fine-Grained Analysis of Stability and Generalization for Stochastic Gradient Descent,Yunwen Lei,http://proceedings.mlr.press/v119/lei20c/lei20c.pdf,Yiming Ying,yying@albany.edu
+Finite-Time Convergence in Continuous-Time Optimization,Orlando Romero,http://proceedings.mlr.press/v119/romero20b/romero20b.pdf,Orlando Romero,oromero@seas.upenn.edu
+Finite-Time Last-Iterate Convergence for Multi-Agent Learning in Games,Tianyi Lin,http://proceedings.mlr.press/v119/lin20h/lin20h.pdf,Tianyi Lin,darrenlin@berkeley.edu
+Flexible and Efficient Long-Range Planning Through Curious Exploration,Aidan Curtis,http://proceedings.mlr.press/v119/curtis20a/curtis20a.pdf,Aidan Curtis,curtisa@mit.edu
+Forecasting Sequential Data Using Consistent Koopman Autoencoders,Omri Azencot,http://proceedings.mlr.press/v119/azencot20a/azencot20a.pdf,,
+FormulaZero: Distributionally Robust Online Adaptation via Offline Population Synthesis,Aman Sinha,http://proceedings.mlr.press/v119/sinha20a/sinha20a.pdf,Aman Sinha,amans@stanford.edu
+Fractal Gaussian Networks: A sparse random graph model based on Gaussian Multiplicative Chaos,Subhroshekhar Ghosh,http://proceedings.mlr.press/v119/ghosh20a/ghosh20a.pdf,Subhroshekhar Ghosh,subhrowork@gmail.com
+Fractional Underdamped Langevin Dynamics: Retargeting SGD with Momentum under Heavy-Tailed Gradient Noise,Umut Simsekli,http://proceedings.mlr.press/v119/simsekli20a/simsekli20a.pdf,Umut S ¸ims ¸ekli,umut.simsekli@telecom-paris.fr
+Frequency Bias in Neural Networks for Input of Non-Uniform Density,Ronen Basri,http://proceedings.mlr.press/v119/basri20a/basri20a.pdf,Ronen Basri,ronen.basri@weizmann.ac.il
+Frequentist Uncertainty in Recurrent Neural Networks via Blockwise Influence Functions,Ahmed Alaa,http://proceedings.mlr.press/v119/alaa20b/alaa20b.pdf,,
+From Chaos to Order: Symmetry and Conservation Laws in Game Dynamics,Sai Ganesh Nagarajan,http://proceedings.mlr.press/v119/nagarajan20a/nagarajan20a.pdf,"Sai
+Ganesh Nagarajan",sainagarajan@mymail.sutd.edu.sg
+From ImageNet to Image Classification: Contextualizing Progress on Benchmarks,Dimitris Tsipras,http://proceedings.mlr.press/v119/tsipras20a/tsipras20a.pdf,DT,tsipras@mit.edu
+From Importance Sampling to Doubly Robust Policy Gradient,Jiawei Huang,http://proceedings.mlr.press/v119/huang20b/huang20b.pdf,,
+From Local SGD to Local Fixed-Point Methods for Federated Learning,Grigory Malinovskiy,http://proceedings.mlr.press/v119/malinovskiy20a/malinovskiy20a.pdf,,
+From PAC to Instance-Optimal Sample Complexity in the Plackett-Luce Model,Aadirupa Saha,http://proceedings.mlr.press/v119/saha20b/saha20b.pdf,Aadirupa Saha,aadirupa@iisc.ac.in
+From Sets to Multisets: Provable Variational Inference for Probabilistic Integer Submodular Models,Aytunc Sahin,http://proceedings.mlr.press/v119/sahin20a/sahin20a.pdf,Aytunc Sahin,aytunc.sahin@inf.ethz.ch
+Frustratingly Simple Few-Shot Object Detection,Xin Wang,http://proceedings.mlr.press/v119/wang20j/wang20j.pdf,Xin Wang,xinw@berkeley.edu
+Full Law Identification in Graphical Models of Missing Data: Completeness Results,Razieh Nabi,http://proceedings.mlr.press/v119/nabi20a/nabi20a.pdf,Razieh Nabi,rnabi@jhu.edu
+Fully Parallel Hyperparameter Search: Reshaped Space-Filling,Marie-Liesse Cauwet,http://proceedings.mlr.press/v119/cauwet20a/cauwet20a.pdf,M.-L. Cauwet,marieliesse.cauwet@esiee.fr
+Fundamental Tradeoffs between Invariance and Sensitivity to Adversarial Perturbations,Florian Tramer,http://proceedings.mlr.press/v119/tramer20a/tramer20a.pdf,Florian Tramèr,tramer@cs.stanford.edu
+GNN-FiLM: Graph Neural Networks with Feature-wise Linear Modulation,Marc Brockschmidt,http://proceedings.mlr.press/v119/brockschmidt20a/brockschmidt20a.pdf,Marc Brockschmidt,mabrocks@microsoft.com
+Gamification of Pure Exploration for Linear Bandits,Rémy Degenne,http://proceedings.mlr.press/v119/degenne20a/degenne20a.pdf,R ´emy Degenne,remydegenne@gmail.com
+Generalisation error in learning with random features and the hidden manifold model,Federica Gerace,http://proceedings.mlr.press/v119/gerace20a/gerace20a.pdf,Bruno Loureiro,brloureiro@gmail.com
+Generalization Error of Generalized Linear Models in High Dimensions,Melikasadat Emami,http://proceedings.mlr.press/v119/emami20a/emami20a.pdf,Melikasadat Emami,emami@ucla.edu
+Generalization Guarantees for Sparse Kernel Approximation with Entropic Optimal Features,Liang Ding,http://proceedings.mlr.press/v119/ding20b/ding20b.pdf,Shahin Shahrampour,shahin@tamu.edu
+Generalization and Representational Limits of Graph Neural Networks,Vikas Garg,http://proceedings.mlr.press/v119/garg20c/garg20c.pdf,Vikas Garg,vgarg@csail.mit.edu
+Generalization to New Actions in Reinforcement Learning,Ayush Jain,http://proceedings.mlr.press/v119/jain20b/jain20b.pdf,Ayush Jain,ayushj@usc.edu
+Generalization via Derandomization,"Jeffrey Negrea, Gintare Karolina Dziugaite, Daniel Roy",N/A,,
+Generalized and Scalable Optimal Sparse Decision Trees,Jimmy Lin,http://proceedings.mlr.press/v119/lin20g/lin20g.pdf,Cynthia Rudin,cynthia@cs.duke.edu
+Generalizing Convolutional Neural Networks for Equivariance to Lie Groups on Arbitrary Continuous Data,Marc Finzi,http://proceedings.mlr.press/v119/finzi20a/finzi20a.pdf,,
+Generating Programmatic Referring Expressions via Program Synthesis,Jiani Huang,http://proceedings.mlr.press/v119/huang20h/huang20h.pdf,Jiani Huang,jianih@seas.upenn.edu
+Generative Adversarial Imitation Learning with Neural Network Parameterization: Global Optimality and Convergence Rate,Yufeng Zhang,http://proceedings.mlr.press/v119/zhang20d/zhang20d.pdf,Zhaoran Wang,zhaoranwang@gmail.com
+Generative Flows with Matrix Exponential,Changyi Xiao,http://proceedings.mlr.press/v119/xiao20a/xiao20a.pdf,Ligang Liu,lgliu@ustc.edu.cn
+Generative Pretraining From Pixels,Mark Chen,http://proceedings.mlr.press/v119/chen20s/chen20s.pdf,"Mark
+Chen",mark@openai.com
+Generative Teaching Networks: Accelerating Neural Architecture Search by Learning to Generate Synthetic Training Data,Felipe Petroski Such,http://proceedings.mlr.press/v119/such20a/such20a.pdf,Felipe Petroski Such,felipe.such@gmail.com
+Global Concavity and Optimization in a Class of Dynamic Discrete Choice Models,Yiding Feng,http://proceedings.mlr.press/v119/feng20b/feng20b.pdf,Y .F.,yidingfeng2021@u.northwestern.edu
+"Go Wide, Then Narrow: Efficient Training of Deep Thin Networks",Denny Zhou,http://proceedings.mlr.press/v119/zhou20f/zhou20f.pdf,Denny Zhou,dennyzhou@google.com
+Goal-Aware Prediction: Learning to Model What Matters,Suraj Nair,http://proceedings.mlr.press/v119/nair20a/nair20a.pdf,,
+Good Subnetworks Provably Exist: Pruning via Greedy Forward Selection,Mao Ye,http://proceedings.mlr.press/v119/ye20b/ye20b.pdf,,
+Goodness-of-Fit Tests for Inhomogeneous Random Graphs,Soham Dan,http://proceedings.mlr.press/v119/dan20a/dan20a.pdf,Soham Dan,sohamdan@seas.upenn.edu
+Gradient Temporal-Difference Learning with Regularized Corrections,Sina Ghiassian,http://proceedings.mlr.press/v119/ghiassian20a/ghiassian20a.pdf,Sina Ghiassian,ghiassia@ualberta.ca
+Gradient-free Online Learning in Continuous Games with Delayed Rewards,Amélie Héliou,http://proceedings.mlr.press/v119/heliou20a/heliou20a.pdf,Panayotis Mertikopoulos,panayotis.mertikopoulos@imag.fr
+GradientDICE: Rethinking Generalized Offline Estimation of Stationary Values,Shangtong Zhang,http://proceedings.mlr.press/v119/zhang20r/zhang20r.pdf,Shangtong Zhang,shangtong.zhang@cs.ox.ac.uk
+Graph Convolutional Network for Recommendation with Low-pass Collaborative Filters,Wenhui Yu,http://proceedings.mlr.press/v119/yu20e/yu20e.pdf,Wenhui Yu,yuwh16@mails.tsinghua.edu.cn
+Graph Filtration Learning,Christoph Hofer,http://proceedings.mlr.press/v119/hofer20b/hofer20b.pdf,Christoph D. Hofer,chr.dav.hofer@gmail.com
+Graph Homomorphism Convolution,Hoang Nguyen,http://proceedings.mlr.press/v119/nguyen20c/nguyen20c.pdf,Hoang NT,me@gearons.org
+Graph Optimal Transport for Cross-Domain Alignment,Liqun Chen,http://proceedings.mlr.press/v119/chen20e/chen20e.pdf,Liqun Chen,liqun.chen@duke.edu
+Graph Random Neural Features for Distance-Preserving Graph Representations,Daniele Zambon,http://proceedings.mlr.press/v119/zambon20a/zambon20a.pdf,Daniele Zambon,daniele.zambon@usi.ch
+Graph Structure of Neural Networks,Jiaxuan You,http://proceedings.mlr.press/v119/you20b/you20b.pdf,Jiaxuan You,jiaxuan@cs.stanford.edu
+Graph-based Nearest Neighbor Search: From Practice to Theory,Liudmila Prokhorenkova,http://proceedings.mlr.press/v119/prokhorenkova20a/prokhorenkova20a.pdf,Liudmila Prokhorenkova,ostroumovala@yandexteam.ru
+"Graph-based, Self-Supervised Program Repair from Diagnostic Feedback",Michihiro Yasunaga,http://proceedings.mlr.press/v119/yasunaga20a/yasunaga20a.pdf,Michihiro Yasunaga,myasu@cs.stanford.edu
+GraphOpt: Learning Optimization Models of Graph Formation,Rakshit Trivedi,http://proceedings.mlr.press/v119/trivedi20a/trivedi20a.pdf,Rakshit Trivedi,rstrivedi@gatech.edu
+Graphical Models Meet Bandits: A Variational Thompson Sampling Approach,Tong Yu,http://proceedings.mlr.press/v119/yu20b/yu20b.pdf,Tong Yu,worktongyu@gmail.com
+Growing Action Spaces,Gregory Farquhar,http://proceedings.mlr.press/v119/farquhar20a/farquhar20a.pdf,Gregory Farquhar,gregfar@google.com
+Growing Adaptive Multi-hyperplane Machines,Nemanja Djuric,http://proceedings.mlr.press/v119/djuric20a/djuric20a.pdf,Nemanja Djuric,nemanja@temple.edu
+Guided Learning of Nonconvex Models through Successive Functional Gradient Optimization,Rie Johnson,http://proceedings.mlr.press/v119/johnson20b/johnson20b.pdf,Rie Johnson,riejohnson@gmail.com
+Haar Graph Pooling,Yu Guang Wang,http://proceedings.mlr.press/v119/wang20m/wang20m.pdf,,
+Hallucinative Topological Memory for Zero-Shot Visual Planning,Kara Liu,http://proceedings.mlr.press/v119/liu20h/liu20h.pdf,Liu,karamarieliu@berkeley.edu
+Handling the Positive-Definite Constraint in the Bayesian Learning Rule,Wu Lin,http://proceedings.mlr.press/v119/lin20d/lin20d.pdf,Wu Lin,wlin2018@cs.ubc.ca
+Harmonic Decompositions of Convolutional Networks,Meyer Scetbon,http://proceedings.mlr.press/v119/scetbon20a/scetbon20a.pdf,Meyer Scetbon,meyer.scetbon@ensae.fr
+Healing Products of Gaussian Process Experts,Samuel Cohen,http://proceedings.mlr.press/v119/cohen20b/cohen20b.pdf,Samuel Cohen,samuel.cohen.19@ucl.ac.uk
+Hierarchical Generation of Molecular Graphs using Structural Motifs,Wengong Jin,http://proceedings.mlr.press/v119/jin20a/jin20a.pdf,Wengong Jin,wengong@csail.mit.edu
+Hierarchical Verification for Adversarial Robustness,Cong Han Lim,http://proceedings.mlr.press/v119/lim20b/lim20b.pdf,Cong Han Lim,conghan@uber.com
+Hierarchically Decoupled Imitation For Morphological Transfer,Donald Hejna,http://proceedings.mlr.press/v119/hejna20a/hejna20a.pdf,Donald J. Hejna III,jhejna@berkeley.edu
+High-dimensional Robust Mean Estimation via Gradient Descent,Yu Cheng,http://proceedings.mlr.press/v119/cheng20a/cheng20a.pdf,Yu Cheng,yucheng2@uic.edu
+History-Gradient Aided Batch Size Adaptation for Variance Reduced Algorithms,Kaiyi Ji,http://proceedings.mlr.press/v119/ji20a/ji20a.pdf,Kaiyi Ji,ji.367@osu.edu
+How Good is the Bayes Posterior in Deep Neural Networks Really?,Florian Wenzel,http://proceedings.mlr.press/v119/wenzel20a/wenzel20a.pdf,Florian Wenzel,ﬂorianwenzel@google.com
+How recurrent networks implement contextual processing in sentiment analysis,Niru Maheswaranathan,http://proceedings.mlr.press/v119/maheswaranathan20a/maheswaranathan20a.pdf,Niru Maheswaranathan,nirum@google.com
+How to Solve Fair k-Center in Massive Data Models,Ashish Chiplunkar,http://proceedings.mlr.press/v119/chiplunkar20a/chiplunkar20a.pdf,,
+How to Train Your Neural ODE: the World of Jacobian and Kinetic Regularization,Chris Finlay,http://proceedings.mlr.press/v119/finlay20a/finlay20a.pdf,Chris Finlay,christopher.ﬁnlay@mcgill.ca
+Hybrid Stochastic-Deterministic Minibatch Proximal Gradient: Less-Than-Single-Pass Optimization with Nearly Optimal Generalization,Pan Zhou,http://proceedings.mlr.press/v119/zhou20g/zhou20g.pdf,Xiao-Tong Yuan,xtyuan@nuist.edu.cn
+Hypernetwork approach to generating point clouds,Przemysław Spurek,http://proceedings.mlr.press/v119/spurek20a/spurek20a.pdf,Przemysław Spurek,przemyslaw.spurek@uj.edu.pl
+IPBoost – Non-Convex Boosting via Integer Programming,Marc Pfetsch,http://proceedings.mlr.press/v119/pfetsch20a/pfetsch20a.pdf,Marc Pfetsch,pfetsch@opt.tu-darmstadt.de
+Identifying Statistical Bias in Dataset Replication,Logan Engstrom,http://proceedings.mlr.press/v119/engstrom20a/engstrom20a.pdf,Logan Engstrom,engstrom@mit.edu
+Identifying the Reward Function by Anchor Actions,"Sinong Geng, Houssam Nassif, Charlie Manzanares, Max Reppen, Ronnie Sircar",N/A,,
+Implicit Class-Conditioned Domain Alignment for Unsupervised Domain Adaptation,Xiang Jiang,http://proceedings.mlr.press/v119/jiang20d/jiang20d.pdf,Xiang Jiang,xiang.jiang@dal.ca
+Implicit Euler Skip Connections: Enhancing Adversarial Robustness via Numerical Stability,Mingjie Li,http://proceedings.mlr.press/v119/li20e/li20e.pdf,,
+Implicit Generative Modeling for Efficient Exploration,Neale Ratzlaff,http://proceedings.mlr.press/v119/ratzlaff20a/ratzlaff20a.pdf,"Neale
+Ratzlaff",ratzlafn@oregonstate.edu
+Implicit Geometric Regularization for Learning Shapes,Amos Gropp,http://proceedings.mlr.press/v119/gropp20a/gropp20a.pdf,Amos Gropp,amos.gropp@weizmann.ac.il
+"Implicit Learning Dynamics in Stackelberg Games: Equilibria Characterization, Convergence Analysis, and Empirical Study",Tanner Fiez,http://proceedings.mlr.press/v119/fiez20a/fiez20a.pdf,Tanner Fiez,ﬁezt@uw.edu
+Implicit Regularization of Random Feature Models,Arthur Jacot,http://proceedings.mlr.press/v119/jacot20a/jacot20a.pdf,Arthur Jacot,arthur.jacot@epﬂ.ch
+Implicit competitive regularization in GANs,Florian Schaefer,http://proceedings.mlr.press/v119/schaefer20a/schaefer20a.pdf,Florian Schaefer,schaefer@caltech.edu
+Implicit differentiation of Lasso-type models for hyperparameter optimization,Quentin Bertrand,http://proceedings.mlr.press/v119/bertrand20a/bertrand20a.pdf,Quentin Bertrand,quentin.bertrand@inria.fr
+Improved Communication Cost in Distributed PageRank Computation – A Theoretical Study,Siqiang Luo,http://proceedings.mlr.press/v119/luo20a/luo20a.pdf,Siqiang Luo,siqiangluo@seas.harvard.edu
+Improved Optimistic Algorithms for Logistic Bandits,Louis Faury,http://proceedings.mlr.press/v119/faury20a/faury20a.pdf,Louis Faury,l.faury@criteo.com
+Improved Sleeping Bandits with Stochastic Action Sets and Adversarial Rewards,Aadirupa Saha,http://proceedings.mlr.press/v119/saha20a/saha20a.pdf,Aadirupa Saha,aadirupa@iisc.ac.in
+Improving Generative Imagination in Object-Centric World Models,Zhixuan Lin,http://proceedings.mlr.press/v119/lin20f/lin20f.pdf,Zhixuan Lin,zxlin.cs@gmail.com
+Improving Molecular Design by Stochastic Iterative Target Augmentation,Kevin Yang,http://proceedings.mlr.press/v119/yang20e/yang20e.pdf,Kevin Yang,yangk@berkeley.edu
+Improving Robustness of Deep-Learning-Based Image Reconstruction,Ankit Raj,http://proceedings.mlr.press/v119/raj20a/raj20a.pdf,Ankit Raj,ankitr3@illinois.edu
+Improving Transformer Optimization Through Better Initialization,Xiao Shi Huang,http://proceedings.mlr.press/v119/huang20f/huang20f.pdf,Xiao Shi Huang,gary@layer6.ai
+Improving generalization by controlling label-noise information in neural network weights,Hrayr Harutyunyan,http://proceedings.mlr.press/v119/harutyunyan20a/harutyunyan20a.pdf,"Hrayr
+Harutyunyan",hrayrh@isi.edu
+Improving the Gating Mechanism of Recurrent Neural Networks,Albert Gu,http://proceedings.mlr.press/v119/gu20a/gu20a.pdf,,
+Improving the Sample and Communication Complexity for Decentralized Non-Convex Optimization: Joint Gradient Estimation and Tracking,Haoran Sun,http://proceedings.mlr.press/v119/sun20a/sun20a.pdf,Haoran Sun,sun00111@umn.edu
+Imputer: Sequence Modelling via Imputation and Dynamic Programming,William Chan,http://proceedings.mlr.press/v119/chan20b/chan20b.pdf,W. Chan,williamchan@google.com
+In Defense of Uniform Convergence: Generalization via Derandomization with an Application to Interpolating Predictors,Jeffrey Negrea,http://proceedings.mlr.press/v119/negrea20a/negrea20a.pdf,J. Negrea,negrea@utstat.toronto.edu
+Incremental Sampling Without Replacement for Sequence Models,Kensen Shi,http://proceedings.mlr.press/v119/shi20a/shi20a.pdf,Kensen Shi,kshi@google.com
+Individual Calibration with Randomized Forecasting,Shengjia Zhao,http://proceedings.mlr.press/v119/zhao20e/zhao20e.pdf,Shengjia Zhao,sjzhao@stanford.edu
+Individual Fairness for k-Clustering,Sepideh Mahabadi,http://proceedings.mlr.press/v119/mahabadi20a/mahabadi20a.pdf,Sepideh Mahabadi,mahabadi@ttic.edu
+Inducing and Exploiting Activation Sparsity for Fast Inference on Deep Neural Networks,Mark Kurtz,http://proceedings.mlr.press/v119/kurtz20a/kurtz20a.pdf,Dan Alistarh,dan@neuralmagic.com
+Inductive Relation Prediction by Subgraph Reasoning,Komal Teru,http://proceedings.mlr.press/v119/teru20a/teru20a.pdf,Komal K. Teru,komal.teru@mail.mcgill.ca
+Inductive-bias-driven Reinforcement Learning For Efficient Schedules in Heterogeneous Clusters,Subho Banerjee,http://proceedings.mlr.press/v119/banerjee20a/banerjee20a.pdf,Subho S. Banerjee,ssbaner2@illinois.edu
+Inertial Block Proximal Methods for Non-Convex Non-Smooth Optimization,Hien Le,http://proceedings.mlr.press/v119/le20a/le20a.pdf,"Le
+Thi Khanh Hien",thikhanhhien.le@umons.ac.be
+Inexact Tensor Methods with Dynamic Accuracies,Nikita Doikov,http://proceedings.mlr.press/v119/doikov20a/doikov20a.pdf,Nikita Doikov,nikita.doikov@uclouvain.be
+Inferring DQN structure for high-dimensional continuous control,Andrey Sakryukin,http://proceedings.mlr.press/v119/sakryukin20a/sakryukin20a.pdf,Andrey Sakryukin,asakryukin@u.nus.edu
+Infinite attention: NNGP and NTK for deep attention networks,Jiri Hron,http://proceedings.mlr.press/v119/hron20a/hron20a.pdf,,
+Influence Diagram Bandits: Variational Thompson Sampling for Structured Bandit Problems,"Tong Yu, Branislav Kveton, Zheng Wen, Ruiyi Zhang, Ole J. Mengshoel",N/A,,
+Influenza Forecasting Framework based on Gaussian Processes,Christoph Zimmer,http://proceedings.mlr.press/v119/zimmer20a/zimmer20a.pdf,Christoph Zimmer,christoph.zimmer@de.bosch.com
+InfoGAN-CR and ModelCentrality: Self-supervised Model Training and Selection for Disentangling GANs,Zinan Lin,http://proceedings.mlr.press/v119/lin20e/lin20e.pdf,Zinan Lin,zinanl@andrew.cmu.edu
+Information Particle Filter Tree: An Online Algorithm for POMDPs with Belief-Based Rewards on Continuous Domains,Johannes Fischer,http://proceedings.mlr.press/v119/fischer20a/fischer20a.pdf,Johannes Fischer,johannes.ﬁscher@kit.edu
+Information-Theoretic Local Minima Characterization and Regularization,Zhiwei Jia,http://proceedings.mlr.press/v119/jia20a/jia20a.pdf,Zhiwei Jia,zjia@ucsd.edu
+Informative Dropout for Robust Representation Learning: A Shape-bias Perspective,Baifeng Shi,http://proceedings.mlr.press/v119/shi20e/shi20e.pdf,Baifeng Shi,bfshi@pku.edu.cn
+Input-Sparsity Low Rank Approximation in Schatten Norm,Yi Li,http://proceedings.mlr.press/v119/li20q/li20q.pdf,Yi Li,yili@ntu.edu.sg
+InstaHide: Instance-hiding Schemes for Private Distributed Learning,Yangsibo Huang,http://proceedings.mlr.press/v119/huang20i/huang20i.pdf,Yangsibo Huang,yangsibo@princeton.edu
+Inter-domain Deep Gaussian Processes,Tim G. J. Rudner,http://proceedings.mlr.press/v119/rudner20a/rudner20a.pdf,Rudner,tim.rudner@cs.ox.ac.uk
+Interference and Generalization in Temporal Difference Learning,Emmanuel Bengio,http://proceedings.mlr.press/v119/bengio20a/bengio20a.pdf,Emmanuel Bengio,bengioe@gmail.com
+Interferometric Graph Transform: a Deep Unsupervised Graph Representation,Edouard Oyallon,http://proceedings.mlr.press/v119/oyallon20a/oyallon20a.pdf,Edouard Oyallon,edouard.oyallon@lip6.fr
+Interpolation between Residual and Non-Residual Networks,Zonghan Yang,http://proceedings.mlr.press/v119/yang20g/yang20g.pdf,,
+Interpretable Off-Policy Evaluation in Reinforcement Learning by Highlighting Influential Transitions,Omer Gottesman,http://proceedings.mlr.press/v119/gottesman20a/gottesman20a.pdf,Omer Gottesman,gottesman@fas.harvard.edu
+"Interpretable, Multidimensional, Multimodal Anomaly Detection with Negative Sampling for Detection of Device Failure",John Sipple,http://proceedings.mlr.press/v119/sipple20a/sipple20a.pdf,John Sipple,sipple@google.com
+Interpretations are Useful: Penalizing Explanations to Align Neural Networks with Prior Knowledge,Laura Rieger,http://proceedings.mlr.press/v119/rieger20a/rieger20a.pdf,Laura Rieger,lauri@dtu.dk
+Interpreting Robust Optimization via Adversarial Influence Functions,Zhun Deng,http://proceedings.mlr.press/v119/deng20a/deng20a.pdf,Zhun Deng,zhundeng@g.harvard.edu
+Intrinsic Reward Driven Imitation Learning via Generative Model,Xingrui Yu,http://proceedings.mlr.press/v119/yu20d/yu20d.pdf,Xingrui Yu,Xingrui.Yu@student.uts.edu.au
+Invariant Causal Prediction for Block MDPs,Amy Zhang,http://proceedings.mlr.press/v119/zhang20t/zhang20t.pdf,Amy Zhang,amy.x.zhang@mail.mcgill.ca
+Invariant Rationalization,Shiyu Chang,http://proceedings.mlr.press/v119/chang20c/chang20c.pdf,Shiyu Chang,shiyu.chang@ibm.com
+Invariant Risk Minimization Games,Kartik Ahuja,http://proceedings.mlr.press/v119/ahuja20a/ahuja20a.pdf,Kartik Ahuja,kartik.ahuja@ibm.com
+Inverse Active Sensing: Modeling and Understanding Timely Decision-Making,Daniel Jarrett,http://proceedings.mlr.press/v119/jarrett20a/jarrett20a.pdf,Daniel Jarrett,daniel.jarrett@maths.cam.ac.uk
+Invertible generative models for inverse problems: mitigating representation error and dataset bias,Muhammad Asim,http://proceedings.mlr.press/v119/asim20a/asim20a.pdf,Max Daniels,daniels.g@northeastern.edu
+Involutive MCMC: a Unifying Framework,Kirill Neklyudov,http://proceedings.mlr.press/v119/neklyudov20a/neklyudov20a.pdf,Kirill Neklyudov,k.necludov@gmail.com
+Is Local SGD Better than Minibatch SGD?,Blake Woodworth,http://proceedings.mlr.press/v119/woodworth20a/woodworth20a.pdf,Blake Woodworth,blake@ttic.edu
+Is There a Trade-Off Between Fairness and Accuracy? A Perspective Using Mismatched Hypothesis Testing,Sanghamitra Dutta,http://proceedings.mlr.press/v119/dutta20a/dutta20a.pdf,Sanghamitra Dutta,sanghamd@andrew.cmu.edu
+"It’s Not What Machines Can Learn, It’s What We Cannot Teach",Gal Yehuda,http://proceedings.mlr.press/v119/yehuda20a/yehuda20a.pdf,Gal Yehuda,ygal@cs.technion.ac.il
+Kernel Methods for Cooperative Multi-Agent Contextual Bandits,Abhimanyu Dubey,http://proceedings.mlr.press/v119/dubey20b/dubey20b.pdf,Abhimanyu Dubey,dubeya@mit.edu
+Kernel interpolation with continuous volume sampling,Ayoub Belhadji,http://proceedings.mlr.press/v119/belhadji20a/belhadji20a.pdf,Ayoub Belhadji,ayoub.belhadji@centralelille.fr
+Kernelized Stein Discrepancy Tests of Goodness-of-fit for Time-to-Event Data,Tamara Fernandez,http://proceedings.mlr.press/v119/fernandez20a/fernandez20a.pdf,Tamara Fern ´andez,t.a.fernandez@ucl.ac.uk
+Kinematic State Abstraction and Provably Efficient Rich-Observation Reinforcement Learning,Dipendra Misra,http://proceedings.mlr.press/v119/misra20a/misra20a.pdf,Dipendra Misra,dimisra@microsoft.com
+Knowing The What But Not The Where in Bayesian Optimization,Vu Nguyen,http://proceedings.mlr.press/v119/nguyen20d/nguyen20d.pdf,Vu Nguyen,vu@robots.ox.ac.uk
+LEEP: A New Measure to Evaluate Transferability of Learned Representations,Cuong Nguyen,http://proceedings.mlr.press/v119/nguyen20b/nguyen20b.pdf,Cuong V . Nguyen,nguycuo@amazon.com
+LP-SparseMAP: Differentiable Relaxed Optimization for Sparse Structured Prediction,Vlad Niculae,http://proceedings.mlr.press/v119/niculae20a/niculae20a.pdf,Vlad Niculae,vlad@vene.ro
+LTF: A Label Transformation Framework for Correcting Label Shift,Jiaxian Guo,http://proceedings.mlr.press/v119/guo20d/guo20d.pdf,Jiaxian Guo,jguo5934@uni.sydney.edu.au
+Label-Noise Robust Domain Adaptation,Xiyu Yu,http://proceedings.mlr.press/v119/yu20c/yu20c.pdf,Xiyu Yu,yuxiyu@baidu.com
+Landscape Connectivity and Dropout Stability of SGD Solutions for Over-parameterized Neural Networks,Alexander Shevchenko,http://proceedings.mlr.press/v119/shevchenko20a/shevchenko20a.pdf,,
+Laplacian Regularized Few-Shot Learning,Imtiaz Ziko,http://proceedings.mlr.press/v119/ziko20a/ziko20a.pdf,,imtiazmasud.ziko.1@etsmtl.ca
+Latent Bernoulli Autoencoder,Jiri Fajtl,http://proceedings.mlr.press/v119/fajtl20a/fajtl20a.pdf,Jiri Fajtl,j.fajtl@kingston.ac.uk
+Latent Space Factorisation and Manipulation via Matrix Subspace Projection,Xiao Li,http://proceedings.mlr.press/v119/li20i/li20i.pdf,Chenghua Lin,c.lin@shefﬁeld.ac.uk
+Latent Variable Modelling with Hyperbolic Normalizing Flows,Joey Bose,http://proceedings.mlr.press/v119/bose20a/bose20a.pdf,Joey Bose,joey.bose@mail.mcgill.ca
+Layered Sampling for Robust Optimization Problems,Hu Ding,http://proceedings.mlr.press/v119/ding20c/ding20c.pdf,Hu Ding,"huding@ustc.edu.cn, http://staff.ustc.edu.
+cn/˜huding/"
+LazyIter: A Fast Algorithm for Counting Markov Equivalent DAGs and Designing Experiments,Ali Ahmaditeshnizi,http://proceedings.mlr.press/v119/ahmaditeshnizi20a/ahmaditeshnizi20a.pdf,Ali AhmadiTeshnizi,ali.ahmadi215@student.sharif.edu
+Learnable Group Transform For Time-Series,Romain Cosentino,http://proceedings.mlr.press/v119/cosentino20a/cosentino20a.pdf,Romain Cosentino,rom.cosentino@gmail.com
+Learning Adversarial Markov Decision Processes with Bandit Feedback and Unknown Transition,Chi Jin,http://proceedings.mlr.press/v119/jin20c/jin20c.pdf,Tiancheng Jin,tiancheng.jin@usc.edu
+Learning Adversarially Robust Representations via Worst-Case Mutual Information Maximization,Sicheng Zhu,http://proceedings.mlr.press/v119/zhu20e/zhu20e.pdf,,
+Learning Algebraic Multigrid Using Graph Neural Networks,Ilay Luz,http://proceedings.mlr.press/v119/luz20a/luz20a.pdf,Ilay Luz,ilayluz@gmail.com
+Learning Autoencoders with Relational Regularization,Hongteng Xu,http://proceedings.mlr.press/v119/xu20e/xu20e.pdf,Hongteng Xu,hongtengxu313@gmail.com
+Learning Calibratable Policies using Programmatic Style-Consistency,Eric Zhan,http://proceedings.mlr.press/v119/zhan20a/zhan20a.pdf,Eric Zhan,ezhan@caltech.edu
+Learning Compound Tasks without Task-specific Knowledge via Imitation and Self-supervised Learning,Sang-Hyun Lee,http://proceedings.mlr.press/v119/lee20f/lee20f.pdf,Sang-Hyun Lee,slee01@snu.ac.kr
+Learning De-biased Representations with Biased Representations,Hyojin Bahng,http://proceedings.mlr.press/v119/bahng20a/bahng20a.pdf,,
+Learning Deep Kernels for Non-Parametric Two-Sample Tests,Feng Liu,http://proceedings.mlr.press/v119/liu20m/liu20m.pdf,Feng Liu,Feng.Liu@uts.edu.au
+Learning Discrete Structured Representations by Adversarially Maximizing Mutual Information,Karl Stratos,http://proceedings.mlr.press/v119/stratos20a/stratos20a.pdf,Karl Stratos,karlstratos@gmail.com
+Learning Efficient Multi-agent Communication: An Information Bottleneck Approach,Rundong Wang,http://proceedings.mlr.press/v119/wang20i/wang20i.pdf,"Rundong
+Wang",rundong001@e.ntu.edu.sg
+Learning Factorized Weight Matrix for Joint Filtering,Xiangyu Xu,http://proceedings.mlr.press/v119/xu20f/xu20f.pdf,Xiangyu Xu,xuxiangyu2014@gmail.com
+Learning Fair Policies in Multi-Objective (Deep) Reinforcement Learning with Average and Discounted Rewards,Umer Siddique,http://proceedings.mlr.press/v119/siddique20a/siddique20a.pdf,Paul Weng,paul.weng@sjtu.edu
+Learning Flat Latent Manifolds with VAEs,Nutan Chen,http://proceedings.mlr.press/v119/chen20i/chen20i.pdf,Nutan Chen,nutan.chen@gmail.com
+Learning Human Objectives by Evaluating Hypothetical Behavior,Siddharth Reddy,http://proceedings.mlr.press/v119/reddy20a/reddy20a.pdf,Siddharth Reddy,sgr@berkeley.edu
+Learning Mixtures of Graphs from Epidemic Cascades,Jessica Hoffmann,http://proceedings.mlr.press/v119/hoffmann20a/hoffmann20a.pdf,Hoffmann,hoffmann@cs.utexas.edu
+Learning Near Optimal Policies with Low Inherent Bellman Error,Andrea Zanette,http://proceedings.mlr.press/v119/zanette20a/zanette20a.pdf,Andrea Zanette,zanette@stanford.edu
+Learning Opinions in Social Networks,Vincent Conitzer,http://proceedings.mlr.press/v119/conitzer20a/conitzer20a.pdf,"Vincent
+Conitzer",conitzer@cs.duke.edu
+Learning Optimal Tree Models under Beam Search,Jingwei Zhuo,http://proceedings.mlr.press/v119/zhuo20a/zhuo20a.pdf,Jingwei Zhuo,zjw169463@alibaba-inc.com
+Learning Portable Representations for High-Level Planning,Steven James,http://proceedings.mlr.press/v119/james20a/james20a.pdf,Steven James,steven.james@wits.ac.za
+Learning Quadratic Games on Networks,Yan Leng,http://proceedings.mlr.press/v119/leng20a/leng20a.pdf,Yan Leng,yan.leng@mccombs.utexas.edu
+Learning Reasoning Strategies in End-to-End Differentiable Proving,Pasquale Minervini,http://proceedings.mlr.press/v119/minervini20a/minervini20a.pdf,Pasquale Minervini,p.minervini@ucl.ac.uk
+Learning Representations that Support Extrapolation,Taylor Webb,http://proceedings.mlr.press/v119/webb20a/webb20a.pdf,Taylor Webb,taylor.w.webb@gmail.com
+Learning Robot Skills with Temporal Variational Inference,Tanmay Shankar,http://proceedings.mlr.press/v119/shankar20b/shankar20b.pdf,Tanmay Shankar,tanmay.shankar@gmail.com
+Learning Selection Strategies in Buchberger’s Algorithm,Dylan Peifer,http://proceedings.mlr.press/v119/peifer20a/peifer20a.pdf,Daniel Halpern-Leistner,daniel.hl@cornell.edu
+Learning Similarity Metrics for Numerical Simulations,Georg Kohl,http://proceedings.mlr.press/v119/kohl20a/kohl20a.pdf,Georg Kohl,georg.kohl@tum.de
+Learning Structured Latent Factors from Dependent Data:A Generative Model Framework from Information-Theoretic Perspective,Ruixiang Zhang,http://proceedings.mlr.press/v119/zhang20m/zhang20m.pdf,Ruixiang Zhang,ruixiang.zhang@umontreal.ca
+Learning Task-Agnostic Embedding of Multiple Black-Box Experts for Multi-Task Model Fusion,Nghia Hoang,http://proceedings.mlr.press/v119/hoang20b/hoang20b.pdf,Trong Nghia Hoang,nghiaht@ibm.com
+Learning To Stop While Learning To Predict,Xinshi Chen,http://proceedings.mlr.press/v119/chen20c/chen20c.pdf,Xinshi Chen,xinshi.chen@gatech.edu
+Learning What to Defer for Maximum Independent Sets,Sungsoo Ahn,http://proceedings.mlr.press/v119/ahn20a/ahn20a.pdf,Sungsoo Ahn,sungsoo.ahn@kaist.ac.kr
+Learning and Evaluating Contextual Embedding of Source Code,Aditya Kanade,http://proceedings.mlr.press/v119/kanade20a/kanade20a.pdf,Aditya Kanade,kanade@iisc.ac.in
+Learning and Sampling of Atomic Interventions from Observations,Arnab Bhattacharyya,http://proceedings.mlr.press/v119/bhattacharyya20a/bhattacharyya20a.pdf,"Arnab
+Bhattacharyya",arnabb@nus.edu.sg
+Learning disconnected manifolds: a no GAN’s land,Ugo Tanielian,http://proceedings.mlr.press/v119/tanielian20a/tanielian20a.pdf,Ugo Tanielian,u.tanielian@criteo.com
+Learning for Dose Allocation in Adaptive Clinical Trials with Safety Constraints,Cong Shen,http://proceedings.mlr.press/v119/shen20d/shen20d.pdf,Cong Shen,cong@virginia.edu
+Learning from Irregularly-Sampled Time Series: A Missing Data Perspective,Steven Cheng-Xian Li,http://proceedings.mlr.press/v119/li20k/li20k.pdf,Steven Cheng-Xian Li,li.stevecx@gmail.com
+Learning the Stein Discrepancy for Training and Evaluating Energy-Based Models without Sampling,Will Grathwohl,http://proceedings.mlr.press/v119/grathwohl20a/grathwohl20a.pdf,Will Grathwohl,wgrathwohl@cs.toronto.edu
+Learning the Valuations of a $k$-demand Agent,Hanrui Zhang,http://proceedings.mlr.press/v119/zhang20f/zhang20f.pdf,"Hanrui
+Zhang",hrzhang@cs.duke.edu
+Learning the piece-wise constant graph structure of a varying Ising model,Batiste Le Bars,http://proceedings.mlr.press/v119/bars20a/bars20a.pdf,Batiste Le Bars,batiste.lebars@cmla.ens-cachan.fr
+Learning to Branch for Multi-Task Learning,Pengsheng Guo,http://proceedings.mlr.press/v119/guo20e/guo20e.pdf,,
+Learning to Combine Top-Down and Bottom-Up Signals in Recurrent Neural Networks with Attention over Modules,Sarthak Mittal,http://proceedings.mlr.press/v119/mittal20a/mittal20a.pdf,Sarthak Mittal,sarthmit@gmail.com
+Learning to Encode Position for Transformer with Continuous Dynamical Model,Xuanqing Liu,http://proceedings.mlr.press/v119/liu20n/liu20n.pdf,,
+Learning to Learn Kernels with Variational Random Features,Xiantong Zhen,http://proceedings.mlr.press/v119/zhen20a/zhen20a.pdf,X. Zhen,zhenxt@gmail.com
+Learning to Navigate The Synthetically Accessible Chemical Space Using Reinforcement Learning,Sai Krishna Gottipati,http://proceedings.mlr.press/v119/gottipati20a/gottipati20a.pdf,Sai Krishna,saikrishnagv1996@gmail.com
+Learning to Rank Learning Curves,Martin Wistuba,http://proceedings.mlr.press/v119/wistuba20a/wistuba20a.pdf,Martin Wistuba,martin.wistuba@ibm.com
+Learning to Score Behaviors for Guided Policy Optimization,Aldo Pacchiano,http://proceedings.mlr.press/v119/pacchiano20a/pacchiano20a.pdf,"Aldo
+Pacchiano",pacchiano@berkeley.edu
+Learning to Simulate Complex Physics with Graph Networks,Alvaro Sanchez-Gonzalez,http://proceedings.mlr.press/v119/sanchez-gonzalez20a/sanchez-gonzalez20a.pdf,,alvarosg@google.com
+Learning to Simulate and Design for Structural Engineering,Kai-Hung Chang,http://proceedings.mlr.press/v119/chang20a/chang20a.pdf,Kai-Hung Chang,kaihung.chang@autodesk.com
+Learning with Bounded Instance and Label-dependent Label Noise,Jiacheng Cheng,http://proceedings.mlr.press/v119/cheng20c/cheng20c.pdf,Tongliang Liu,tongliang.liu@sydney.edu.au
+Learning with Feature and Distribution Evolvable Streams,Zhen-Yu Zhang,http://proceedings.mlr.press/v119/zhang20ad/zhang20ad.pdf,Yuan Jiang,jiangy@lamda.nju.edu.cn
+Learning with Good Feature Representations in Bandits and in RL with a Generative Model,Tor Lattimore,http://proceedings.mlr.press/v119/lattimore20a/lattimore20a.pdf,Tor Lattimore,lattimore@google.com
+Learning with Multiple Complementary Labels,Lei Feng,http://proceedings.mlr.press/v119/feng20a/feng20a.pdf,Lei Feng,feng0093@e.ntu.edu.sg
+Let’s Agree to Agree: Neural Networks Share Classification Order on Real Datasets,Guy Hacohen,http://proceedings.mlr.press/v119/hacohen20a/hacohen20a.pdf,Guy Hacohen,guy.hacohen@mail.huji.ac.il
+Leveraging Frequency Analysis for Deep Fake Image Recognition,Joel Frank,http://proceedings.mlr.press/v119/frank20a/frank20a.pdf,Joel Frank,joel.frank@rub.de
+Leveraging Procedural Generation to Benchmark Reinforcement Learning,Karl Cobbe,http://proceedings.mlr.press/v119/cobbe20a/cobbe20a.pdf,"Karl
+Cobbe",karl@openai.com
+Lifted Disjoint Paths with Application in Multiple Object Tracking,Andrea Hornakova,http://proceedings.mlr.press/v119/hornakova20a/hornakova20a.pdf,Hornakova,andrea.hornakova@mpi-inf.mpg.de
+Likelihood-free MCMC with Amortized Approximate Ratio Estimators,Joeri Hermans,http://proceedings.mlr.press/v119/hermans20a/hermans20a.pdf,Joeri Hermans,joeri.hermans@doct.uliege.be
+Linear Convergence of Randomized Primal-Dual Coordinate Method for Large-scale Linear Constrained Convex Programming,Daoli Zhu,http://proceedings.mlr.press/v119/zhu20f/zhu20f.pdf,Lei Zhao,l.zhao@sjtu.edu.cn
+Linear Lower Bounds and Conditioning of Differentiable Games,Adam Ibrahim,http://proceedings.mlr.press/v119/ibrahim20a/ibrahim20a.pdf,,
+Linear Mode Connectivity and the Lottery Ticket Hypothesis,Jonathan Frankle,http://proceedings.mlr.press/v119/frankle20a/frankle20a.pdf,Jonathan Frankle,jfrankle@mit.edu
+Linear bandits with Stochastic Delayed Feedback,Claire Vernade,http://proceedings.mlr.press/v119/vernade20a/vernade20a.pdf,Claire Vernade,vernade@google.com
+Logarithmic Regret for Adversarial Online Control,Dylan Foster,http://proceedings.mlr.press/v119/foster20b/foster20b.pdf,Dylan Foster,dylanf@mit.edu
+Logarithmic Regret for Learning Linear Quadratic Regulators Efficiently,Asaf Cassel,http://proceedings.mlr.press/v119/cassel20a/cassel20a.pdf,Assaf Cassel,acassel@mail.tau.ac.il
+Logistic Regression for Massive Data with Rare Events,Haiying Wang,http://proceedings.mlr.press/v119/wang20a/wang20a.pdf,HaiYing Wang,haiying.wang@uconn.edu
+Lookahead-Bounded Q-learning,Ibrahim El Shar,http://proceedings.mlr.press/v119/shar20a/shar20a.pdf,Ibrahim El Shar,ije8@pitt.edu
+Lorentz Group Equivariant Neural Network for Particle Physics,Alexander Bogatskiy,http://proceedings.mlr.press/v119/bogatskiy20a/bogatskiy20a.pdf,Alexander Bogatskiy,bogatsky@uchicago.edu
+Loss Function Search for Face Recognition,Xiaobo Wang,http://proceedings.mlr.press/v119/wang20t/wang20t.pdf,Shifeng Zhang,shifeng.zhang@nlpr.ia.ac.cn
+Low Bias Low Variance Gradient Estimates for Boolean Stochastic Networks,Adeel Pervez,http://proceedings.mlr.press/v119/pervez20a/pervez20a.pdf,"Adeel
+Pervez",a.a.pervez@uva.nl
+Low-Rank Bottleneck in Multi-head Attention Models,Srinadh Bhojanapalli,http://proceedings.mlr.press/v119/bhojanapalli20a/bhojanapalli20a.pdf,Srinadh Bhojanapalli,bsrinadh@google.com
+Low-Variance and Zero-Variance Baselines for Extensive-Form Games,Trevor Davis,http://proceedings.mlr.press/v119/davis20a/davis20a.pdf,Trevor Davis,trdavis1@ualberta.ca
+Low-loss connection of weight vectors: distribution-based approaches,Ivan Anokhin,http://proceedings.mlr.press/v119/anokhin20a/anokhin20a.pdf,Ivan Anokhin,i.anokhin.mm@gmail.com
+LowFER: Low-rank Bilinear Pooling for Link Prediction,Saadullah Amin,http://proceedings.mlr.press/v119/amin20a/amin20a.pdf,Saadullah Amin,saadullah.amin@dfki.de
+Lower Complexity Bounds for Finite-Sum Convex-Concave Minimax Optimization Problems,Guangzeng Xie,http://proceedings.mlr.press/v119/xie20d/xie20d.pdf,Guangzeng Xie,smsxgz@pku.edu.cn
+Manifold Identification for Ultimately Communication-Efficient Distributed Optimization,Yu-Sheng Li,http://proceedings.mlr.press/v119/li20b/li20b.pdf,Yu-Sheng Li,r07922087@csie.ntu.edu.tw
+Mapping natural-language problems to formal-language solutions using structured neural representations,Kezhen Chen,http://proceedings.mlr.press/v119/chen20g/chen20g.pdf,,
+Margin-aware Adversarial Domain Adaptation with Optimal Transport,Sofien Dhouib,http://proceedings.mlr.press/v119/dhouib20b/dhouib20b.pdf,Soﬁen Dhouib,soﬁane.dhouib@creatis.insa-lyon.fr
+Maximum Entropy Gain Exploration for Long Horizon Multi-goal Reinforcement Learning,Silviu Pitis,http://proceedings.mlr.press/v119/pitis20a/pitis20a.pdf,Silviu Pitis,spitis@cs.toronto.edu
+Maximum Likelihood with Bias-Corrected Calibration is Hard-To-Beat at Label Shift Adaptation,Amr Alexandari,http://proceedings.mlr.press/v119/alexandari20a/alexandari20a.pdf,Anshul Kundaje,anshul@kundaje.net
+Maximum-and-Concatenation Networks,Xingyu Xie,http://proceedings.mlr.press/v119/xie20b/xie20b.pdf,,
+Measuring Non-Expert Comprehension of Machine Learning Fairness Metrics,Debjani Saha,http://proceedings.mlr.press/v119/saha20c/saha20c.pdf,Michelle L. Mazurek,mmazurek@cs.umd.edu
+Median Matrix Completion: from Embarrassment to Optimality,Weidong Liu,http://proceedings.mlr.press/v119/liu20k/liu20k.pdf,Xiaojun Mao,maoxj@fudan.edu.cn
+Message Passing Least Squares Framework and its Application to Rotation Synchronization,Yunpeng Shi,http://proceedings.mlr.press/v119/shi20b/shi20b.pdf,Y unpeng Shi,shixx517@umn.edu
+Meta Variance Transfer: Learning to Augment from the Others,Seong-Jin Park,http://proceedings.mlr.press/v119/park20b/park20b.pdf,Sung Ju Hwang,sjhwang82@kaist.ac.kr
+Meta-Learning with Shared Amortized Variational Inference,Ekaterina Iakovleva,http://proceedings.mlr.press/v119/iakovleva20a/iakovleva20a.pdf,Ekaterina Iakovleva,ekaterina.iakovleva@inria.fr
+Meta-learning for Mixed Linear Regression,Weihao Kong,http://proceedings.mlr.press/v119/kong20a/kong20a.pdf,Weihao Kong,kweihao@gmail.com
+Meta-learning with Stochastic Linear Bandits,Leonardo Cella,http://proceedings.mlr.press/v119/cella20a/cella20a.pdf,Leonardo Cella,leonardocella@gmail.com
+MetaFun: Meta-Learning with Iterative Functional Updates,Jin Xu,http://proceedings.mlr.press/v119/xu20i/xu20i.pdf,,
+Min-Max Optimization without Gradients: Convergence and Applications to Black-Box Evasion and Poisoning Attacks,Sijia Liu,http://proceedings.mlr.press/v119/liu20j/liu20j.pdf,Sijia Liu,Sijia.Liu@ibm.com
+Minimally distorted Adversarial Examples with a Fast Adaptive Boundary Attack,Francesco Croce,http://proceedings.mlr.press/v119/croce20a/croce20a.pdf,,
+Minimax Pareto Fairness: A Multi Objective Perspective,Natalia Martinez,http://proceedings.mlr.press/v119/martinez20a/martinez20a.pdf,Natalia Martinez,natalia.martinez@duke.edu
+Minimax Rate for Learning From Pairwise Comparisons in the BTL Model,Julien Hendrickx,http://proceedings.mlr.press/v119/hendrickx20a/hendrickx20a.pdf,Alex Olshevsky,alexols@bu.edu
+Minimax Weight and Q-Function Learning for Off-Policy Evaluation,Masatoshi Uehara,http://proceedings.mlr.press/v119/uehara20a/uehara20a.pdf,Masatoshi Uehara,ueharamasatoshi136@gmail.com
+Minimax-Optimal Off-Policy Evaluation with Linear Function Approximation,Yaqi Duan,http://proceedings.mlr.press/v119/duan20b/duan20b.pdf,Mengdi Wang,mengdiw@princeton.edu
+Missing Data Imputation using Optimal Transport,Boris Muzellec,http://proceedings.mlr.press/v119/muzellec20a/muzellec20a.pdf,Boris Muzellec,boris.muzellec@ensae.fr
+Mix-n-Match : Ensemble and Compositional Methods for Uncertainty Calibration in Deep Learning,Jize Zhang,http://proceedings.mlr.press/v119/zhang20k/zhang20k.pdf,Jize Zhang,zhang64@llnl.gov
+MoNet3D: Towards Accurate Monocular 3D Object Localization in Real Time,Xichuan Zhou,http://proceedings.mlr.press/v119/zhou20b/zhou20b.pdf,Xichuan Zhou,zxc@cqu.edu.cn
+Model Fusion with Kullback-Leibler Divergence,Sebastian Claici,http://proceedings.mlr.press/v119/claici20a/claici20a.pdf,Sebastian Claici,sclaici@csail.mit.edu
+Model-Based Reinforcement Learning with Value-Targeted Regression,Alex Ayoub,http://proceedings.mlr.press/v119/ayoub20a/ayoub20a.pdf,Csaba Szepesv ´ari,csaba.szepesvari@gmail.com
+Model-free Reinforcement Learning in Infinite-horizon Average-reward Markov Decision Processes,Chen-Yu Wei,http://proceedings.mlr.press/v119/wei20c/wei20c.pdf,ChenYu Wei,chenyu.wei@usc.edu
+Modulating Surrogates for Bayesian Optimization,Erik Bodin,http://proceedings.mlr.press/v119/bodin20a/bodin20a.pdf,,
+Momentum Improves Normalized SGD,Ashok Cutkosky,http://proceedings.mlr.press/v119/cutkosky20b/cutkosky20b.pdf,Ashok Cutkosky,ashok@cutkosky.com
+Momentum-Based Policy Gradient Methods,Feihu Huang,http://proceedings.mlr.press/v119/huang20a/huang20a.pdf,"Heng
+Huang",heng.huang@pitt.edu
+Moniqua: Modulo Quantized Communication in Decentralized SGD,Yucheng Lu,http://proceedings.mlr.press/v119/lu20a/lu20a.pdf,Yucheng Lu,yl2967@cornell.edu
+Monte-Carlo Tree Search as Regularized Policy Optimization,Jean-Bastien Grill,http://proceedings.mlr.press/v119/grill20a/grill20a.pdf,Jean-Bastien Grill,jbgrill@google.com
+More Data Can Expand The Generalization Gap Between Adversarially Robust and Standard Models,Lin Chen,http://proceedings.mlr.press/v119/chen20q/chen20q.pdf,Lin Chen,lin.chen@yale.edu
+More Information Supervised Probabilistic Deep Face Embedding Learning,Ying Huang,http://proceedings.mlr.press/v119/huang20g/huang20g.pdf,Ying Huang,huanying@huya.com
+Multi-Agent Determinantal Q-Learning,Yaodong Yang,http://proceedings.mlr.press/v119/yang20i/yang20i.pdf,Yaodong Yang,yaodong.yang@huawei.com
+Multi-Agent Routing Value Iteration Network,Quinlan Sykora,http://proceedings.mlr.press/v119/sykora20a/sykora20a.pdf,Quinlan Sykora,quinlan.sykora@uber.com
+Multi-Objective Molecule Generation using Interpretable Substructures,Wengong Jin,http://proceedings.mlr.press/v119/jin20b/jin20b.pdf,Wengong Jin,wengong@casil.mit.edu
+Multi-Precision Policy Enforced Training (MuPPET) : A Precision-Switching Strategy for Quantised Fixed-Point Training of CNNs,Aditya Rajagopal,http://proceedings.mlr.press/v119/rajagopal20a/rajagopal20a.pdf,"Aditya
+Rajagopal",ar4414@ic.ac.uk
+Multi-Task Learning with User Preferences: Gradient Descent with Controlled Ascent in Pareto Optimization,Debabrata Mahapatra,http://proceedings.mlr.press/v119/mahapatra20a/mahapatra20a.pdf,Debabrata Mahapatra,debabrata@u.nus.edu
+Multi-fidelity Bayesian Optimization with Max-value Entropy Search and its Parallelization,Shion Takeno,http://proceedings.mlr.press/v119/takeno20a/takeno20a.pdf,M. Karasuyama,karasuyama@nitech.ac.jp
+Multi-objective Bayesian Optimization using Pareto-frontier Entropy,Shinya Suzuki,http://proceedings.mlr.press/v119/suzuki20a/suzuki20a.pdf,Masayuki Karasuyama,karasuyama@nitech.ac.jp
+Multi-step Greedy Reinforcement Learning Algorithms,Manan Tomar,http://proceedings.mlr.press/v119/tomar20a/tomar20a.pdf,Manan Tomar,manan.tomar@gmail.com
+Multiclass Neural Network Minimization via Tropical Newton Polytope Approximation,Georgios Smyrnis,http://proceedings.mlr.press/v119/smyrnis20a/smyrnis20a.pdf,Georgios Smyrnis,geosmirnis@gmail.com
+Multidimensional Shape Constraints,Maya Gupta,http://proceedings.mlr.press/v119/gupta20b/gupta20b.pdf,Sen Zhao,senzhao@google.com
+Multigrid Neural Memory,Tri Huynh,http://proceedings.mlr.press/v119/huynh20a/huynh20a.pdf,Tri Huynh,trihuynh@uchicago.edu
+Multilinear Latent Conditioning for Generating Unseen Attribute Combinations,Markos Georgopoulos,http://proceedings.mlr.press/v119/georgopoulos20a/georgopoulos20a.pdf,Markos Georgopoulos,m.georgopoulos@imperial.ac.uk
+Multinomial Logit Bandit with Low Switching Cost,Kefan Dong,http://proceedings.mlr.press/v119/dong20b/dong20b.pdf,Yuan Zhou,yuanz@illinois.edu
+Multiresolution Tensor Learning for Efficient and Interpretable Spatial Analysis,Jung Yeon Park,http://proceedings.mlr.press/v119/park20a/park20a.pdf,Rose Yu,park.jungy@northeastern.edu
+Mutual Transfer Learning for Massive Data,Ching-Wei Cheng,http://proceedings.mlr.press/v119/cheng20d/cheng20d.pdf,Xingye Qiao,qiao@math.binghamton.edu
+My Fair Bandit: Distributed Learning of Max-Min Fairness with Multi-player Bandits,Ilai Bistritz,http://proceedings.mlr.press/v119/bistritz20a/bistritz20a.pdf,Ilai Bistritz,bistritz@stanford.edu
+NADS: Neural Architecture Distribution Search for Uncertainty Awareness,Randy Ardywibowo,http://proceedings.mlr.press/v119/ardywibowo20a/ardywibowo20a.pdf,Randy Ardywibowo,randyardywibowo@tamu.edu
+NGBoost: Natural Gradient Boosting for Probabilistic Prediction,Tony Duan,http://proceedings.mlr.press/v119/duan20a/duan20a.pdf,Anand Avati,avati@cs.stanford.edu
+Naive Exploration is Optimal for Online LQR,Max Simchowitz,http://proceedings.mlr.press/v119/simchowitz20a/simchowitz20a.pdf,Max Simchowitz,msimchow@berkeley.edu
+Near Input Sparsity Time Kernel Embeddings via Adaptive Sampling,David Woodruff,http://proceedings.mlr.press/v119/woodruff20a/woodruff20a.pdf,David P. Woodruff,dwoodruf@cs.cmu.edu
+Near-Tight Margin-Based Generalization Bounds for Support Vector Machines,Allan Grønlund,http://proceedings.mlr.press/v119/gronlund20a/gronlund20a.pdf,Allan Grønlund,jallan@cs.au.dk
+Near-linear time Gaussian process optimization with adaptive batching and resparsification,Daniele Calandriello,http://proceedings.mlr.press/v119/calandriello20a/calandriello20a.pdf,Daniele Calandriello,daniele.calandriello@iit.it
+Near-optimal Regret Bounds for Stochastic Shortest Path,Aviv Rosenberg,http://proceedings.mlr.press/v119/rosenberg20a/rosenberg20a.pdf,Alon Cohen,aloncohen@google.com
+Near-optimal sample complexity bounds for learning Latent $k-$polytopes and applications to Ad-Mixtures,Chiranjib Bhattacharyya,http://proceedings.mlr.press/v119/bhattacharyya20b/bhattacharyya20b.pdf,"Chiranjib
+Bhattacharyya",chiru@iisc.ac.in
+Nearly Linear Row Sampling Algorithm for Quantile Regression,Yi Li,http://proceedings.mlr.press/v119/li20o/li20o.pdf,Yi Li,yili@ntu.edu.sg
+Negative Sampling in Semi-Supervised learning,John Chen,http://proceedings.mlr.press/v119/chen20t/chen20t.pdf,John Chen,johnchen@rice.edu
+Nested Subspace Arrangement for Representation of Relational Data,Nozomi Hata,http://proceedings.mlr.press/v119/hata20a/hata20a.pdf,"Nozomi
+Hata",n.hata@kyudai.jp
+NetGAN without GAN: From Random Walks to Low-Rank Approximations,Luca Rendsburg,http://proceedings.mlr.press/v119/rendsburg20a/rendsburg20a.pdf,Luca Rendsburg,luca.rendsburg@uni-tuebingen.de
+Neural Architecture Search in A Proxy Validation Loss Landscape,Yanxi Li,http://proceedings.mlr.press/v119/li20c/li20c.pdf,Yanxi Li,yali0722@uni.sydney.edu.au
+Neural Clustering Processes,Ari Pakman,http://proceedings.mlr.press/v119/pakman20a/pakman20a.pdf,Ari Pakman,aripakman@gmail.com
+Neural Contextual Bandits with UCB-based Exploration,Dongruo Zhou,http://proceedings.mlr.press/v119/zhou20a/zhou20a.pdf,Quanquan Gu,qgu@cs.ucla.edu
+Neural Datalog Through Time: Informed Temporal Modeling via Logical Specification,Hongyuan Mei,http://proceedings.mlr.press/v119/mei20a/mei20a.pdf,Hongyuan Mei,hmei@cs.jhu.edu
+Neural Kernels Without Tangents,Vaishaal Shankar,http://proceedings.mlr.press/v119/shankar20a/shankar20a.pdf,Vaishaal Shankar,vaishaal@berkeley.edu
+Neural Network Control Policy Verification With Persistent Adversarial Perturbation,Yuh-Shyang Wang,http://proceedings.mlr.press/v119/wang20v/wang20v.pdf,Yuh-Shyang Wang,yswang@argo.ai
+Neural Networks are Convex Regularizers: Exact Polynomial-time Convex Optimization Formulations for Two-layer Networks,Mert Pilanci,http://proceedings.mlr.press/v119/pilanci20a/pilanci20a.pdf,Mert Pilanci,pilanci@stanford.edu
+Neural Topic Modeling with Continual Lifelong Learning,Pankaj Gupta,http://proceedings.mlr.press/v119/gupta20a/gupta20a.pdf,Pankaj Gupta,pankaj.gupta@drimco.net
+"Neuro-Symbolic Visual Reasoning: Disentangling ""Visual"" from ""Reasoning""",Saeed Amizadeh,http://proceedings.mlr.press/v119/amizadeh20a/amizadeh20a.pdf,Saeed Amizadeh,saamizad@microsoft.com
+New Oracle-Efficient Algorithms for Private Synthetic Data Release,Giuseppe Vietri,http://proceedings.mlr.press/v119/vietri20b/vietri20b.pdf,Giuseppe Vietri,vietr002@umn.edu
+No-Regret Exploration in Goal-Oriented Reinforcement Learning,Jean Tarbouriech,http://proceedings.mlr.press/v119/tarbouriech20a/tarbouriech20a.pdf,,
+No-Regret and Incentive-Compatible Online Learning,Rupert Freeman,http://proceedings.mlr.press/v119/freeman20a/freeman20a.pdf,Rupert Freeman,freemanr@darden.virginia.edu
+Non-Autoregressive Neural Text-to-Speech,Kainan Peng,http://proceedings.mlr.press/v119/peng20a/peng20a.pdf,Wei Ping,weiping.thu@gmail.com
+Non-Stationary Delayed Bandits with Intermediate Observations,Claire Vernade,http://proceedings.mlr.press/v119/vernade20b/vernade20b.pdf,Claire Vernade,vernade@google.com
+Non-autoregressive Machine Translation with Disentangled Context Transformer,Jungo Kasai,http://proceedings.mlr.press/v119/kasai20a/kasai20a.pdf,Jungo Kasai,jkasai@cs.washington.edu
+Non-convex Learning via Replica Exchange Stochastic Gradient MCMC,Wei Deng,http://proceedings.mlr.press/v119/deng20b/deng20b.pdf,Wei Deng,weideng056@gmail.com
+Non-separable Non-stationary random fields,Kangrui Wang,http://proceedings.mlr.press/v119/wang20g/wang20g.pdf,Kangrui Wang,Kwang@turing.ac.uk
+Nonparametric Score Estimators,Yuhao Zhou,http://proceedings.mlr.press/v119/zhou20c/zhou20c.pdf,J. Zhu,dcszj@tsinghua.edu.cn
+Normalized Flat Minima: Exploring Scale Invariant Definition of Flat Minima for Neural Networks Using PAC-Bayesian Analysis,Yusuke Tsuzuku,http://proceedings.mlr.press/v119/tsuzuku20a/tsuzuku20a.pdf,Yusuke Tsuzuku,tsuzuku@ms.k.utokyo.ac.jp
+Normalized Loss Functions for Deep Learning with Noisy Labels,Xingjun Ma,http://proceedings.mlr.press/v119/ma20c/ma20c.pdf,,
+Normalizing Flows on Tori and Spheres,Danilo Jimenez Rezende,http://proceedings.mlr.press/v119/rezende20a/rezende20a.pdf,"Danilo
+Jimenez Rezende",danilor@google.com
+OPtions as REsponses: Grounding behavioural hierarchies in multi-agent reinforcement learning,Alexander Vezhnevets,http://proceedings.mlr.press/v119/vezhnevets20a/vezhnevets20a.pdf,Alexander Sasha Vezhnevets,vezhnick@google.com
+Obtaining Adjustable Regularization for Free via Iterate Averaging,Jingfeng Wu,http://proceedings.mlr.press/v119/wu20a/wu20a.pdf,"Jingfeng
+Wu",uuujf@jhu.edu
+Off-Policy Actor-Critic with Shared Experience Replay,Simon Schmitt,http://proceedings.mlr.press/v119/schmitt20a/schmitt20a.pdf,Simon Schmitt,suschmitt@google.com
+On Approximate Thompson Sampling with Langevin Algorithms,Eric Mazumdar,http://proceedings.mlr.press/v119/mazumdar20a/mazumdar20a.pdf,Eric Mazumdar,mazumdar@berkeley.edu
+On Breaking Deep Generative Model-based Defenses and Beyond,Yanzhi Chen,http://proceedings.mlr.press/v119/chen20w/chen20w.pdf,Zhanxing Zhu,zhanxing.zhu@pku.edu.cn
+On Conditional Versus Marginal Bias in Multi-Armed Bandits,Jaehyeok Shin,http://proceedings.mlr.press/v119/shin20a/shin20a.pdf,Jaehyeok Shin,shinjaehyeok@cmu.edu
+On Contrastive Learning for Likelihood-free Inference,Conor Durkan,http://proceedings.mlr.press/v119/durkan20a/durkan20a.pdf,Conor Durkan,conor.durkan@ed.ac.uk
+On Convergence-Diagnostic based Step Sizes for Stochastic Gradient Descent,Scott Pesme,http://proceedings.mlr.press/v119/pesme20a/pesme20a.pdf,Scott Pesme,scott.pesme@epﬂ.ch
+On Coresets for Regularized Regression,Rachit Chhaya,http://proceedings.mlr.press/v119/chhaya20b/chhaya20b.pdf,Rachit Chhaya,rachit.chhaya@iitgn.ac.in
+On Differentially Private Stochastic Convex Optimization with Heavy-tailed Data,Di Wang,http://proceedings.mlr.press/v119/wang20y/wang20y.pdf,Di Wang,dwang45@buffalo.edu
+On Efficient Constructions of Checkpoints,Yu Chen,http://proceedings.mlr.press/v119/chen20m/chen20m.pdf,Yu Chen,ychen39@email.wm.edu
+On Efficient Low Distortion Ultrametric Embedding,Vincent Cohen-Addad,http://proceedings.mlr.press/v119/cohen-addad20a/cohen-addad20a.pdf,Vincent Cohen-Addad,vcohenad@gmail.com
+On Gradient Descent Ascent for Nonconvex-Concave Minimax Problems,Tianyi Lin,http://proceedings.mlr.press/v119/lin20a/lin20a.pdf,Tianyi Lin,darren lin@berkeley.edu
+On Implicit Regularization in $β$-VAEs,Abhishek Kumar,http://proceedings.mlr.press/v119/kumar20d/kumar20d.pdf,Abhishek Kumar,abhishk@google.com
+On Layer Normalization in the Transformer Architecture,Ruibin Xiong,http://proceedings.mlr.press/v119/xiong20b/xiong20b.pdf,Shuxin Zheng,shuxin.zheng@microsoft.com
+On Learning Language-Invariant Representations for Universal Machine Translation,Han Zhao,http://proceedings.mlr.press/v119/zhao20b/zhao20b.pdf,Han Zhao,han.zhao@cs.cmu.edu
+On Learning Sets of Symmetric Elements,Haggai Maron,http://proceedings.mlr.press/v119/maron20a/maron20a.pdf,Haggai Maron,hmaron@nvidia.com
+On Leveraging Pretrained GANs for Generation with Limited Data,Miaoyun Zhao,http://proceedings.mlr.press/v119/zhao20a/zhao20a.pdf,Miaoyun Zhao,miaoyun9zhao@gmail.com
+On Lp-norm Robustness of Ensemble Decision Stumps and Trees,Yihan Wang,http://proceedings.mlr.press/v119/wang20aa/wang20aa.pdf,Yihan Wang,wangyihan617@gmail.com
+On Relativistic f-Divergences,Alexia Jolicoeur-Martineau,http://proceedings.mlr.press/v119/jolicoeur-martineau20a/jolicoeur-martineau20a.pdf,Alexia Jolicoeur-Martineau,alexia.jolicoeurmartineau@mail.mcgill.ca
+On Second-Order Group Influence Functions for Black-Box Predictions,Samyadeep Basu,http://proceedings.mlr.press/v119/basu20b/basu20b.pdf,Samyadeep Basu,sbasu12@cs.umd.edu
+On Semi-parametric Inference for BART,Veronika Rockova,http://proceedings.mlr.press/v119/rockova20a/rockova20a.pdf,Veronika Ro ˇckov ´a,Veronika.Rockova@ChicagoBooth.edu
+On Unbalanced Optimal Transport: An Analysis of Sinkhorn Algorithm,Khiem Pham,http://proceedings.mlr.press/v119/pham20a/pham20a.pdf,Nhat Ho,minhnhat@berkeley.edu
+On Validation and Planning of An Optimal Decision Rule with Application in Healthcare Studies,Hengrui Cai,http://proceedings.mlr.press/v119/cai20b/cai20b.pdf,Hengrui Cai,hcai5@ncsu.edu
+On Variational Learning of Controllable Representations for Text without Supervision,Peng Xu,http://proceedings.mlr.press/v119/xu20a/xu20a.pdf,Peng Xu,peng.z.xu@borealisai.com
+On a projective ensemble approach to two sample test for equality of distributions,Zhimei Li,http://proceedings.mlr.press/v119/li20s/li20s.pdf,Yaowu Zhang,zhang.yaowu@mail.shufe.edu.cn
+On hyperparameter tuning in general clustering problemsm,Xinjie Fan,http://proceedings.mlr.press/v119/fan20b/fan20b.pdf,,g@utexas.edu
+On the (In)tractability of Computing Normalizing Constants for the Product of Determinantal Point Processes,Naoto Ohsaka,http://proceedings.mlr.press/v119/ohsaka20a/ohsaka20a.pdf,Naoto Ohsaka,ohsaka@nec.com
+On the Convergence of Nesterov’s Accelerated Gradient Method in Stochastic Settings,Mahmoud Assran,http://proceedings.mlr.press/v119/assran20a/assran20a.pdf,Mahmoud Assran,massran@fb.com
+On the Expressivity of Neural Networks for Deep Reinforcement Learning,Kefan Dong,http://proceedings.mlr.press/v119/dong20d/dong20d.pdf,Tengyu Ma,tengyuma@stanford.edu
+On the Generalization Benefit of Noise in Stochastic Gradient Descent,Samuel Smith,http://proceedings.mlr.press/v119/smith20a/smith20a.pdf,Samuel L. Smith,slsmith@google.com
+On the Generalization Effects of Linear Transformations in Data Augmentation,Sen Wu,http://proceedings.mlr.press/v119/wu20g/wu20g.pdf,all authors,"{senwu, hongyang, gvaliant, chrismre }@cs.stanford.edu"
+On the Global Convergence Rates of Softmax Policy Gradient Methods,Jincheng Mei,http://proceedings.mlr.press/v119/mei20b/mei20b.pdf,Jincheng Mei,jmei2@ualberta.ca
+On the Global Optimality of Model-Agnostic Meta-Learning,Lingxiao Wang,http://proceedings.mlr.press/v119/wang20b/wang20b.pdf,Lingxiao Wang,lingxiaowang2022@u.northwestern.edu
+On the Iteration Complexity of Hypergradient Computation,Riccardo Grazzi,http://proceedings.mlr.press/v119/grazzi20a/grazzi20a.pdf,Riccardo Grazzi,riccardo.grazzi@iit.it
+On the Noisy Gradient Descent that Generalizes as SGD,Jingfeng Wu,http://proceedings.mlr.press/v119/wu20c/wu20c.pdf,,
+On the Number of Linear Regions of Convolutional Neural Networks,Huan Xiong,http://proceedings.mlr.press/v119/xiong20a/xiong20a.pdf,Huan Xiong,huan.xiong@mbzuai.ac.ae
+On the Power of Compressed Sensing with Generative Models,Akshay Kamath,http://proceedings.mlr.press/v119/kamath20a/kamath20a.pdf,Akshay Kamath,kamath@cs.utexas.edu
+On the Relation between Quality-Diversity Evaluation and Distribution-Fitting Goal in Text Generation,Jianing Li,http://proceedings.mlr.press/v119/li20h/li20h.pdf,Yanyan Lan,lanyanyan@ict.ac.cn
+On the Sample Complexity of Adversarial Multi-Source PAC Learning,Nikola Konstantinov,http://proceedings.mlr.press/v119/konstantinov20a/konstantinov20a.pdf,Nikola Konstantinov,nkonstan@ist.ac.at
+On the Theoretical Properties of the Network Jackknife,Qiaohui Lin,http://proceedings.mlr.press/v119/lin20c/lin20c.pdf,,
+On the Unreasonable Effectiveness of the Greedy Algorithm: Greedy Adapts to Sharpness,Sebastian Pokutta,http://proceedings.mlr.press/v119/pokutta20a/pokutta20a.pdf,Alfredo Torrico,alfredo.torricopalacios@polymtl.ca
+On the consistency of top-k surrogate losses,Forest Yang,http://proceedings.mlr.press/v119/yang20f/yang20f.pdf,Forest Yang,forestyang@berkeley.edu
+One Policy to Control Them All: Shared Modular Policies for Agent-Agnostic Control,Wenlong Huang,http://proceedings.mlr.press/v119/huang20d/huang20d.pdf,,
+One Size Fits All: Can We Train One Denoiser for All Noise Levels?,Abhiram Gnanasambandam,http://proceedings.mlr.press/v119/gnanasambandam20a/gnanasambandam20a.pdf,Stanley Chan,stanchan@purdue.edu
+One-shot Distributed Ridge Regression in High Dimensions,Yue Sheng,http://proceedings.mlr.press/v119/sheng20a/sheng20a.pdf,"Edgar
+Dobriban",dobriban@wharton.upenn.edu
+Online Bayesian Moment Matching based SAT Solver Heuristics,Haonan Duan,http://proceedings.mlr.press/v119/duan20c/duan20c.pdf,Pascal Poupart,ppoupart@uwaterloo.ca
+Online Continual Learning from Imbalanced Data,Aristotelis Chrysakis,http://proceedings.mlr.press/v119/chrysakis20a/chrysakis20a.pdf,Aristotelis Chrysakis,"aris­
+totelis.chrysakis@kuleuven.be"
+Online Control of the False Coverage Rate and False Sign Rate,Asaf Weinstein,http://proceedings.mlr.press/v119/weinstein20a/weinstein20a.pdf,Asaf Weinstein,asaf.weinstein@mail.huji.ac.il
+Online Convex Optimization in the Random Order Model,Dan Garber,http://proceedings.mlr.press/v119/garber20a/garber20a.pdf,Dan Garbar,dangar@technion.ac.il
+Online Dense Subgraph Discovery via Blurred-Graph Feedback,Yuko Kuroki,http://proceedings.mlr.press/v119/kuroki20a/kuroki20a.pdf,Yuko Kuroki,ykuroki@ms.k.u-tokyo.ac.jp
+Online Learned Continual Compression with Adaptive Quantization Modules,Lucas Caccia,http://proceedings.mlr.press/v119/caccia20a/caccia20a.pdf,Lucas Caccia,lucas.pagecaccia@mail.mcgill.ca
+Online Learning for Active Cache Synchronization,Andrey Kolobov,http://proceedings.mlr.press/v119/kolobov20a/kolobov20a.pdf,Andrey Kolobov,akolobov@microsoft.com
+Online Learning with Dependent Stochastic Feedback Graphs,Corinna Cortes,http://proceedings.mlr.press/v119/cortes20b/cortes20b.pdf,Giulia DeSalvo,giuliad@google.com
+Online Learning with Imperfect Hints,Aditya Bhaskara,http://proceedings.mlr.press/v119/bhaskara20a/bhaskara20a.pdf,"Aditya
+Bhaskara",bhaskaraaditya@gmail.com
+Online Multi-Kernel Learning with Graph-Structured Feedback,Pouya M Ghari,http://proceedings.mlr.press/v119/ghari20a/ghari20a.pdf,Yanning Shen,yannings@uci.edu
+Online Pricing with Offline Data: Phase Transition and Inverse Square Law,Jinzhi Bu,http://proceedings.mlr.press/v119/bu20a/bu20a.pdf,Jinzhi Bu,jzbu@mit.edu
+Online metric algorithms with untrusted predictions,Antonios Antoniadis,http://proceedings.mlr.press/v119/antoniadis20a/antoniadis20a.pdf,Antonios Antoniadis,aantonia@mpi-inf.mpg.de
+Online mirror descent and dual averaging: keeping pace in the dynamic case,Huang Fang,http://proceedings.mlr.press/v119/fang20a/fang20a.pdf,Huang Fang,hgfang@cs.ubc.ca
+Operation-Aware Soft Channel Pruning using Differentiable Masks,Minsoo Kang,http://proceedings.mlr.press/v119/kang20a/kang20a.pdf,Bohyung Han,bhhan@snu.ac.kr
+Optimal Bounds between f-Divergences and Integral Probability Metrics,Rohit Agrawal,http://proceedings.mlr.press/v119/agrawal20a/agrawal20a.pdf,Rohit Agrawal,rohitagr@seas.harvard.edu
+Optimal Continual Learning has Perfect Memory and is NP-hard,Jeremias Knoblauch,http://proceedings.mlr.press/v119/knoblauch20a/knoblauch20a.pdf,,
+Optimal Differential Privacy Composition for Exponential Mechanisms,Jinshuo Dong,http://proceedings.mlr.press/v119/dong20a/dong20a.pdf,Jinshuo Dong,djs.pku@gmail.com
+Optimal Estimator for Unlabeled Linear Regression,Hang Zhang,http://proceedings.mlr.press/v119/zhang20n/zhang20n.pdf,,
+Optimal Non-parametric Learning in Repeated Contextual Auctions with Strategic Buyer,Alexey Drutsa,http://proceedings.mlr.press/v119/drutsa20a/drutsa20a.pdf,Alexey Drutsa,adrutsa@yandex.ru
+Optimal Randomized First-Order Methods for Least-Squares Problems,Jonathan Lacotte,http://proceedings.mlr.press/v119/lacotte20a/lacotte20a.pdf,Jonathan Lacotte,lacotte@stanford.edu
+Optimal Robust Learning of Discrete Distributions from Batches,Ayush Jain,http://proceedings.mlr.press/v119/jain20a/jain20a.pdf,Ayush Jain,ayjain@eng.ucsd.edu
+Optimal Sequential Maximization: One Interview is Enough!,Moein Falahatgar,http://proceedings.mlr.press/v119/falahatgar20a/falahatgar20a.pdf,Venkatadheeraj Pichapati,dheerajpv7@ucsd.edu
+Optimal approximation for unconstrained non-submodular minimization,Marwa El Halabi,http://proceedings.mlr.press/v119/halabi20a/halabi20a.pdf,Marwa El Halabi,marwash@mit.edu
+Optimal transport mapping via input convex neural networks,Ashok Makkuva,http://proceedings.mlr.press/v119/makkuva20a/makkuva20a.pdf,Ashok,makkuva2@illinois.edu
+Optimally Solving Two-Agent Decentralized POMDPs Under One-Sided Information Sharing,Yuxuan Xie,http://proceedings.mlr.press/v119/xie20a/xie20a.pdf,Jilles S. Dibangoye,jillessteeve.dibangoye@insa-lyon.fr
+Optimistic Bounds for Multi-output Learning,Henry Reeve,http://proceedings.mlr.press/v119/reeve20a/reeve20a.pdf,Henry W.J. Reeve,henrywjreeve@gmail.com
+Optimistic Policy Optimization with Bandit Feedback,Lior Shani,http://proceedings.mlr.press/v119/shani20a/shani20a.pdf,Lior Shani,shanlior@gmail.com
+Optimization Theory for ReLU Neural Networks Trained with Normalization Layers,Yonatan Dukler,http://proceedings.mlr.press/v119/dukler20a/dukler20a.pdf,Yonatan Dukler,ydukler@math.ucla.edu
+Optimization and Analysis of the pAp@k Metric for Recommender Systems,Gaurush Hiranandani,http://proceedings.mlr.press/v119/hiranandani20a/hiranandani20a.pdf,Gaurush Hiranandani,gaurush2@illinois.edu
+Optimization from Structured Samples for Coverage Functions,Wei Chen,http://proceedings.mlr.press/v119/chen20u/chen20u.pdf,Wei Chen,weic@microsoft.com
+Optimizer Benchmarking Needs to Account for Hyperparameter Tuning,Prabhu Teja Sivaprasad,http://proceedings.mlr.press/v119/sivaprasad20a/sivaprasad20a.pdf,,prabhu.teja@idiap.ch
+Optimizing Black-box Metrics with Adaptive Surrogates,Qijia Jiang,http://proceedings.mlr.press/v119/jiang20a/jiang20a.pdf,Harikrishna Narasimhan,hnarasimhan@google.com
+Optimizing Data Usage via Differentiable Rewards,Xinyi Wang,http://proceedings.mlr.press/v119/wang20p/wang20p.pdf,"Xinyi Wang, Hieu Pham","fxinyiw1,hyhieug@cs.cmu.edu"
+Optimizing Dynamic Structures with Bayesian Generative Search,Minh Hoang,http://proceedings.mlr.press/v119/hoang20a/hoang20a.pdf,Minh Hoang,qhoang@andrew.cmu.edu
+Optimizing Long-term Social Welfare in Recommender Systems: A Constrained Matching Approach,Martin Mladenov,http://proceedings.mlr.press/v119/mladenov20a/mladenov20a.pdf,Martin Mladenov,mmladenov@google.com
+Optimizing for the Future in Non-Stationary MDPs,Yash Chandak,http://proceedings.mlr.press/v119/chandak20a/chandak20a.pdf,,
+Option Discovery in the Absence of Rewards with Manifold Analysis,Amitay Bar,http://proceedings.mlr.press/v119/bar20a/bar20a.pdf,Amitay Bar,amitayb@campus.technion.ac.il
+Oracle Efficient Private Non-Convex Optimization,Seth Neel,http://proceedings.mlr.press/v119/neel20a/neel20a.pdf,Seth Neel,sethneel93@gmail.com
+Ordinal Non-negative Matrix Factorization for Recommendation,Olivier Gouvert,http://proceedings.mlr.press/v119/gouvert20a/gouvert20a.pdf,,
+Orthogonalized SGD and Nested Architectures for Anytime Neural Networks,Chengcheng Wan,http://proceedings.mlr.press/v119/wan20a/wan20a.pdf,Chengcheng Wan,cwan@uchicago.edu
+Overfitting in adversarially robust deep learning,Leslie Rice,http://proceedings.mlr.press/v119/rice20a/rice20a.pdf,"larice@cs.cmu.edu >, Eric Wong",ericwong@cs.cmu.edu
+PDO-eConvs: Partial Differential Operator Based Equivariant Convolutions,Zhengyang Shen,http://proceedings.mlr.press/v119/shen20a/shen20a.pdf,Zhouchen Lin,zlin@pku.edu.cn
+PEGASUS: Pre-training with Extracted Gap-sentences for Abstractive Summarization,Jingqing Zhang,http://proceedings.mlr.press/v119/zhang20ae/zhang20ae.pdf,Jingqing Zhang,jingqing.zhang15@imperial.ac.uk
+PENNI: Pruned Kernel Sharing for Efficient CNN Inference,Shiyu Li,http://proceedings.mlr.press/v119/li20d/li20d.pdf,"Shiyu
+Li",shiyu.li@duke.edu
+PackIt: A Virtual Environment for Geometric Planning,Ankit Goyal,http://proceedings.mlr.press/v119/goyal20b/goyal20b.pdf,Ankit Goyal,agoyal@princeton.edu
+Parallel Algorithm for Non-Monotone DR-Submodular Maximization,Alina Ene,http://proceedings.mlr.press/v119/ene20a/ene20a.pdf,Alina Ene,aene@bu.edu
+"Parameter-free, Dynamic, and Strongly-Adaptive Online Learning",Ashok Cutkosky,http://proceedings.mlr.press/v119/cutkosky20a/cutkosky20a.pdf,Ashok Cutkosky,ashok@cutkosky.com
+Parameterized Rate-Distortion Stochastic Encoder,Quan Hoang,http://proceedings.mlr.press/v119/hoang20c/hoang20c.pdf,Quan Hoang,qhoang.ai@gmail.com
+Parametric Gaussian Process Regressors,Martin Jankowiak,http://proceedings.mlr.press/v119/jankowiak20a/jankowiak20a.pdf,Martin Jankowiak,jankowiak@gmail.com
+Partial Trace Regression and Low-Rank Kraus Decomposition,Hachem Kadri,http://proceedings.mlr.press/v119/kadri20a/kadri20a.pdf,Hachem Kadri,hachem.kadri@univamu.fr
+Peer Loss Functions: Learning from Noisy Labels without Knowing Noise Rates,Yang Liu,http://proceedings.mlr.press/v119/liu20e/liu20e.pdf,Yang Liu,yangliu@ucsc.edu
+Perceptual Generative Autoencoders,Zijun Zhang,http://proceedings.mlr.press/v119/zhang20ab/zhang20ab.pdf,Zijun Zhang,zijun.zhang@ucalgary.ca
+Performative Prediction,Juan Perdomo,http://proceedings.mlr.press/v119/perdomo20a/perdomo20a.pdf,"jcperdomo@berkeley.edu >, Tijana Zrnic",tijana.zrnic@berkeley.edu
+Piecewise Linear Regression via a Difference of Convex Functions,Ali Siahkamari,http://proceedings.mlr.press/v119/siahkamari20a/siahkamari20a.pdf,,
+Planning to Explore via Self-Supervised World Models,Ramanan Sekar,http://proceedings.mlr.press/v119/sekar20a/sekar20a.pdf,Oleh Rybkin,oleh@seas.upenn.edu
+PoWER-BERT: Accelerating BERT Inference via Progressive Word-vector Elimination,Saurabh Goyal,http://proceedings.mlr.press/v119/goyal20a/goyal20a.pdf,Saurabh Goyal,"saurago1@in.ibm.com, saurabhiit2007@gmail.com"
+Poisson Learning: Graph Based Semi-Supervised Learning At Very Low Label Rates,Jeff Calder,http://proceedings.mlr.press/v119/calder20a/calder20a.pdf,"Jeff
+Calder",jwcalder@umn.edu
+Policy Teaching via Environment Poisoning: Training-time Adversarial Attacks against Reinforcement Learning,Amin Rakhsha,http://proceedings.mlr.press/v119/rakhsha20a/rakhsha20a.pdf,"Adish
+Singla",adishs@mpi-sws.org
+PolyGen: An Autoregressive Generative Model of 3D Meshes,Charlie Nash,http://proceedings.mlr.press/v119/nash20a/nash20a.pdf,Charlie Nash,charlienash@google.com
+Polynomial Tensor Sketch for Element-wise Function of Low-Rank Matrix,Insu Han,http://proceedings.mlr.press/v119/han20a/han20a.pdf,Jinwoo Shin,jinwoos@kaist.ac.kr
+Population-Based Black-Box Optimization for Biological Sequence Design,Christof Angermueller,http://proceedings.mlr.press/v119/angermueller20a/angermueller20a.pdf,Christof Angermueller,christofa@google.com
+PowerNorm: Rethinking Batch Normalization in Transformers,Sheng Shen,http://proceedings.mlr.press/v119/shen20e/shen20e.pdf,"Amir
+Gholami",amirgh@berkeley.edu
+Predicting Choice with Set-Dependent Aggregation,Nir Rosenfeld,http://proceedings.mlr.press/v119/rosenfeld20a/rosenfeld20a.pdf,Nir Rosenfeld,nirr@seas.harvard.edu
+Predicting deliberative outcomes,Vikas Garg,http://proceedings.mlr.press/v119/garg20b/garg20b.pdf,Garg,vgarg@csail.mit.edu
+Prediction-Guided Multi-Objective Reinforcement Learning for Continuous Robot Control,Jie Xu,http://proceedings.mlr.press/v119/xu20h/xu20h.pdf,Jie Xu,jiex@csail.mit.edu
+Predictive Coding for Locally-Linear Control,Rui Shu,http://proceedings.mlr.press/v119/shu20a/shu20a.pdf,Rui Shu,ruishu@stanford.edu
+Predictive Multiplicity in Classification,Charles Marx,http://proceedings.mlr.press/v119/marx20a/marx20a.pdf,Charles T. Marx,cmarx@haverford.edu
+Predictive Sampling with Forecasting Autoregressive Models,Auke Wiggers,http://proceedings.mlr.press/v119/wiggers20a/wiggers20a.pdf,Auke Wiggers,auke@qti.qualcomm.com
+Preference Modeling with Context-Dependent Salient Features,Amanda Bower,http://proceedings.mlr.press/v119/bower20a/bower20a.pdf,Amanda Bower,amandarg@umich.edu
+Preselection Bandits,Viktor Bengs,http://proceedings.mlr.press/v119/bengs20a/bengs20a.pdf,Viktor Bengs,viktor.bengs@upb.de
+Pretrained Generalized Autoregressive Model with Adaptive Probabilistic Label Clusters for Extreme Multi-label Text Classification,Hui Ye,http://proceedings.mlr.press/v119/ye20a/ye20a.pdf,Hui Ye,yehui20080414@gmail.com
+Principled learning method for Wasserstein distributionally robust optimization with local perturbations,Yongchan Kwon,http://proceedings.mlr.press/v119/kwon20a/kwon20a.pdf,Myunghee Cho Paik,myungheechopaik@snu.ac.kr
+Private Counting from Anonymous Messages: Near-Optimal Accuracy with Vanishing Communication Overhead,Badih Ghazi,http://proceedings.mlr.press/v119/ghazi20a/ghazi20a.pdf,Badih Ghazi,badihghazi@gmail.com
+Private Outsourced Bayesian Optimization,Dmitrii Kharkovskii,http://proceedings.mlr.press/v119/kharkovskii20a/kharkovskii20a.pdf,"Bryan Kian
+Hsiang Low",lowkh@comp.nus.edu.sg
+Private Query Release Assisted by Public Data,Raef Bassily,http://proceedings.mlr.press/v119/bassily20a/bassily20a.pdf,Raef Bassily,rbbassily@gmail.com
+Private Reinforcement Learning with PAC and Regret Guarantees,Giuseppe Vietri,http://proceedings.mlr.press/v119/vietri20a/vietri20a.pdf,Giuseppe Vietri,vietr002@umn.edu
+Privately Learning Markov Random Fields,Huanyu Zhang,http://proceedings.mlr.press/v119/zhang20l/zhang20l.pdf,Huanyu Zhang,hz388@cornell.edu
+Privately detecting changes in unknown distributions,Rachel Cummings,http://proceedings.mlr.press/v119/cummings20a/cummings20a.pdf,Rachel Cummings,rachelc@gatech.edu
+Probing Emergent Semantics in Predictive Agents via Question Answering,Abhishek Das,http://proceedings.mlr.press/v119/das20a/das20a.pdf,<felixhil,l@google.com
+Problems with Shapley-value-based explanations as feature importance measures,I. Elizabeth Kumar,http://proceedings.mlr.press/v119/kumar20e/kumar20e.pdf,"Elizabeth
+Kumar",kumari@cs.utah.edu
+Progressive Graph Learning for Open-Set Domain Adaptation,Yadan Luo,http://proceedings.mlr.press/v119/luo20b/luo20b.pdf,Yadan Luo,lyadanluol@gmail.com
+Progressive Identification of True Labels for Partial-Label Learning,Jiaqi Lv,http://proceedings.mlr.press/v119/lv20a/lv20a.pdf,Xin Geng,xgeng@seu.edu.cn
+Projection-free Distributed Online Convex Optimization with $O(\sqrtT)$ Communication Complexity,Yuanyu Wan,http://proceedings.mlr.press/v119/wan20b/wan20b.pdf,Lijun Zhang,zhanglj@lamda.nju.edu.cn
+Projective Preferential Bayesian Optimization,Petrus Mikkola,http://proceedings.mlr.press/v119/mikkola20a/mikkola20a.pdf,Petrus Mikkola,petrus.mikkola@aalto.f
+Proper Network Interpretability Helps Adversarial Robustness in Classification,Akhilan Boopathy,http://proceedings.mlr.press/v119/boopathy20a/boopathy20a.pdf,"Sijia
+Liu",akhilan@mit.edu
+Provable Representation Learning for Imitation Learning via Bi-level Optimization,Sanjeev Arora,http://proceedings.mlr.press/v119/arora20a/arora20a.pdf,Nikunj Saunshi,nsaunshi@cs.princeton.edu
+Provable Self-Play Algorithms for Competitive Reinforcement Learning,Yu Bai,http://proceedings.mlr.press/v119/bai20a/bai20a.pdf,Yu Bai,yu.bai@salesforce.com
+Provable Smoothness Guarantees for Black-Box Variational Inference,Justin Domke,http://proceedings.mlr.press/v119/domke20a/domke20a.pdf,Justin Domke,domke@cs.umass.edu
+Provable guarantees for decision tree induction: the agnostic setting,Guy Blanc,http://proceedings.mlr.press/v119/blanc20a/blanc20a.pdf,Guy Blanc,gblanc@stanford.edu
+Provably Convergent Two-Timescale Off-Policy Actor-Critic with Function Approximation,Shangtong Zhang,http://proceedings.mlr.press/v119/zhang20s/zhang20s.pdf,Shangtong Zhang,shangtong.zhang@cs.ox.ac.uk
+Provably Efficient Exploration in Policy Optimization,Qi Cai,http://proceedings.mlr.press/v119/cai20d/cai20d.pdf,Qi Cai,qicai2022@u.northwestern.edu
+Provably Efficient Model-based Policy Adaptation,Yuda Song,http://proceedings.mlr.press/v119/song20b/song20b.pdf,Yuda Song,yus167@ucsd.edu
+Proving the Lottery Ticket Hypothesis: Pruning is All You Need,Eran Malach,http://proceedings.mlr.press/v119/malach20a/malach20a.pdf,Eran Malach,eran.malach@mail.huji.ac.il
+Puzzle Mix: Exploiting Saliency and Local Statistics for Optimal Mixup,Jang-Hyun Kim,http://proceedings.mlr.press/v119/kim20b/kim20b.pdf,Hyun Oh Song,hyunoh@snu.ac.kr
+Q-value Path Decomposition for Deep Multiagent Reinforcement Learning,Yaodong Yang,http://proceedings.mlr.press/v119/yang20d/yang20d.pdf,Jianye Hao,jianye.hao@tju.edu.cn
+Quadratically Regularized Subgradient Methods for Weakly Convex Optimization with Weakly Convex Constraints,Runchao Ma,http://proceedings.mlr.press/v119/ma20d/ma20d.pdf,Qihang Lin,qihanglin@uiowa.edu
+Quantized Decentralized Stochastic Learning over Directed Graphs,Hossein Taheri,http://proceedings.mlr.press/v119/taheri20a/taheri20a.pdf,Hossein Taheri,hossein@ucsb.edu
+Quantum Boosting,Srinivasan Arunachalam,http://proceedings.mlr.press/v119/arunachalam20a/arunachalam20a.pdf,<Srinivasan.Arunachala,m@ibm.com
+Quantum Expectation-Maximization for Gaussian mixture models,Iordanis Kerenidis,http://proceedings.mlr.press/v119/kerenidis20a/kerenidis20a.pdf,Alessandro Luongo,aluongo@irif.fr
+R2-B2: Recursive Reasoning-Based Bayesian Optimization for No-Regret Learning in Games,Zhongxiang Dai,http://proceedings.mlr.press/v119/dai20a/dai20a.pdf,"Bryan Kian Hsiang
+Low",lowkh@comp.nus.edu.sg
+RIFLE: Backpropagation in Depth for Deep Transfer Learning through Re-Initializing the Fully-connected LayEr,Xingjian Li,http://proceedings.mlr.press/v119/li20r/li20r.pdf,"Xingjian Li, Haoyi Xiong","{lixingjian,xionghaoyi }@baidu.com"
+ROMA: Multi-Agent Reinforcement Learning with Emergent Roles,Tonghan Wang,http://proceedings.mlr.press/v119/wang20f/wang20f.pdf,Tonghan Wang,tonghanwang1996@gmail.com
+Radioactive data: tracing through training,Alexandre Sablayrolles,http://proceedings.mlr.press/v119/sablayrolles20a/sablayrolles20a.pdf,Alexandre Sablayrolles,alexandre.sablayrolles@gmail.com
+Random Hypervolume Scalarizations for Provable Multi-Objective Black Box Optimization,Richard Zhang,http://proceedings.mlr.press/v119/zhang20i/zhang20i.pdf,Richard Zhang,qiuyiz@google.com
+Random Matrix Theory Proves that Deep Learning Representations of GAN-data Behave as Gaussian Mixtures,Mohamed El Amine Seddik,http://proceedings.mlr.press/v119/seddik20a/seddik20a.pdf,MEA.Seddik,mohamedelamine.seddik@cea.fr
+Random extrapolation for primal-dual coordinate descent,Ahmet Alacaoglu,http://proceedings.mlr.press/v119/alacaoglu20a/alacaoglu20a.pdf,Ahmet Alacaoglu,ahmet.alacaoglu@epﬂ.ch
+Randomization matters How to defend against strong adversarial attacks,Rafael Pinot,http://proceedings.mlr.press/v119/pinot20a/pinot20a.pdf,Rafael Pinot,rafael.pinot@dauphine.fr
+Randomized Block-Diagonal Preconditioning for Parallel Learning,Celestine Mendler-Dünner,http://proceedings.mlr.press/v119/mendler-dunner20a/mendler-dunner20a.pdf,,
+Randomized Smoothing of All Shapes and Sizes,Greg Yang,http://proceedings.mlr.press/v119/yang20c/yang20c.pdf,Greg Yang,gregyang@microsoft.com
+Randomly Projected Additive Gaussian Processes for Regression,Ian Delbridge,http://proceedings.mlr.press/v119/delbridge20a/delbridge20a.pdf,"Ian
+Delbridge",iad35@cornell.edu
+Rank Aggregation from Pairwise Comparisons in the Presence of Adversarial Corruptions,Arpit Agarwal,http://proceedings.mlr.press/v119/agarwal20a/agarwal20a.pdf,Prathamesh Patil,pprath@seas.upenn.edu
+Rate-distortion optimization guided autoencoder for isometric embedding in Euclidean latent space,Keizo Kato,http://proceedings.mlr.press/v119/kato20a/kato20a.pdf,"kato.keizo, anaka",@fujitsu.com
+Ready Policy One: World Building Through Active Learning,Philip Ball,http://proceedings.mlr.press/v119/ball20a/ball20a.pdf,Philip Ball,ball@robots.ox.ac.uk
+Real-Time Optimisation for Online Learning in Auctions,Lorenzo Croissant,http://proceedings.mlr.press/v119/croissant20a/croissant20a.pdf,,
+Recht-Re Noncommutative Arithmetic-Geometric Mean Conjecture is False,Zehua Lai,http://proceedings.mlr.press/v119/lai20a/lai20a.pdf,Zehua Lai,laizehua@uchicago.edu
+Recovery of Sparse Signals from a Mixture of Linear Samples,Soumyabrata Pal,http://proceedings.mlr.press/v119/pal20a/pal20a.pdf,,
+Recurrent Hierarchical Topic-Guided RNN for Language Generation,Dandan Guo,http://proceedings.mlr.press/v119/guo20a/guo20a.pdf,Bo Chen,bchen@mail.xidian.edu.cn
+Reducing Sampling Error in Batch Temporal Difference Learning,Brahma Pavse,http://proceedings.mlr.press/v119/pavse20a/pavse20a.pdf,Brahma S. Pavse,brahmasp@cs.utexas.edu
+Refined bounds for algorithm configuration: The knife-edge of dual class approximability,Maria-Florina Balcan,http://proceedings.mlr.press/v119/balcan20a/balcan20a.pdf,"Florina
+Balcan",ninamf@cs.cmu.edu
+Regularized Optimal Transport is Ground Cost Adversarial,François-Pierre Paty,http://proceedings.mlr.press/v119/paty20a/paty20a.pdf,François-Pierre Paty,francois.pierre.paty@ensae.fr
+Reinforcement Learning for Integer Programming: Learning to Cut,Yunhao Tang,http://proceedings.mlr.press/v119/tang20a/tang20a.pdf,yt254,1@coluymbia.edu
+Reinforcement Learning for Molecular Design Guided by Quantum Mechanics,Gregor Simm,http://proceedings.mlr.press/v119/simm20b/simm20b.pdf,Simm,gncs2@cam.ac.uk
+Reinforcement Learning for Non-Stationary Markov Decision Processes: The Blessing of (More) Optimism,Wang Chi Cheung,http://proceedings.mlr.press/v119/cheung20a/cheung20a.pdf,,
+"Reinforcement Learning in Feature Space: Matrix Bandit, Kernels, and Regret Bound",Lin Yang,http://proceedings.mlr.press/v119/yang20h/yang20h.pdf,Lin F. Yang,linyang@ee.ucla.edu
+Relaxing Bijectivity Constraints with Continuously Indexed Normalising Flows,Rob Cornish,http://proceedings.mlr.press/v119/cornish20a/cornish20a.pdf,Rob Cornish,rcornish@robots.ox.ac.uk
+Reliable Fidelity and Diversity Metrics for Generative Models,Muhammad Ferjad Naeem,http://proceedings.mlr.press/v119/naeem20a/naeem20a.pdf,Jaejun Yoo,jaejun.yoo88@gmail.com
+Reliable evaluation of adversarial robustness with an ensemble of diverse parameter-free attacks,Francesco Croce,http://proceedings.mlr.press/v119/croce20b/croce20b.pdf,Croce,francesco.croce@uni-tuebingen.de
+Representation Learning via Adversarially-Contrastive Optimal Transport,Anoop Cherian,http://proceedings.mlr.press/v119/cherian20a/cherian20a.pdf,,
+Representations for Stable Off-Policy Reinforcement Learning,Dibya Ghosh,http://proceedings.mlr.press/v119/ghosh20b/ghosh20b.pdf,Dibya Ghosh,dibya.ghosh@berkeley.edu
+Representing Unordered Data Using Complex-Weighted Multiset Automata,Justin DeBenedetto,http://proceedings.mlr.press/v119/debenedetto20a/debenedetto20a.pdf,Justin DeBenedetto,jdebened@nd.edu
+Reserve Pricing in Repeated Second-Price Auctions with Strategic Bidders,Alexey Drutsa,http://proceedings.mlr.press/v119/drutsa20b/drutsa20b.pdf,Alexey Drutsa,adrutsa@yandex.ru
+Responsive Safety in Reinforcement Learning by PID Lagrangian Methods,Adam Stooke,http://proceedings.mlr.press/v119/stooke20a/stooke20a.pdf,Adam Stooke,adam.stooke@berkeley.edu
+Restarted Bayesian Online Change-point Detector achieves Optimal Detection Delay,Reda Alami,http://proceedings.mlr.press/v119/alami20a/alami20a.pdf,<reda.alam,i@total.com
+Rethinking Bias-Variance Trade-off for Generalization of Neural Networks,Zitong Yang,http://proceedings.mlr.press/v119/yang20j/yang20j.pdf,Zitong Yang,zitong@berkeley.edu
+Retrieval Augmented Language Model Pre-Training,Kelvin Guu,http://proceedings.mlr.press/v119/guu20a/guu20a.pdf,Kelvin Guu,kguu@google.com
+Retro*: Learning Retrosynthetic Planning with Neural Guided A* Search,Binghong Chen,http://proceedings.mlr.press/v119/chen20k/chen20k.pdf,Binghong Chen,binghong@gatech.edu
+Reverse-engineering deep ReLU networks,David Rolnick,http://proceedings.mlr.press/v119/rolnick20a/rolnick20a.pdf,David Rolnick,drolnick@seas.upenn.edu
+Revisiting Fundamentals of Experience Replay,William Fedus,http://proceedings.mlr.press/v119/fedus20a/fedus20a.pdf,William Fedus,liamfedus@google.com
+Revisiting Spatial Invariance with Low-Rank Local Connectivity,Gamaleldin Elsayed,http://proceedings.mlr.press/v119/elsayed20a/elsayed20a.pdf,Gamaleldin F. Elsayed,gamaleldin@google.com
+Revisiting Training Strategies and Generalization Performance in Deep Metric Learning,Karsten Roth,http://proceedings.mlr.press/v119/roth20a/roth20a.pdf,,
+Reward-Free Exploration for Reinforcement Learning,Chi Jin,http://proceedings.mlr.press/v119/jin20d/jin20d.pdf,Chi Jin,chij@princeton.edu
+Rigging the Lottery: Making All Tickets Winners,Utku Evci,http://proceedings.mlr.press/v119/evci20a/evci20a.pdf,Utku Evci,evcu@google.com
+Robust Bayesian Classification Using An Optimistic Score Ratio,Viet Anh Nguyen,http://proceedings.mlr.press/v119/nguyen20e/nguyen20e.pdf,Viet Anh Nguyen,vietanh.nguyen@stanford.edu
+Robust Graph Representation Learning via Neural Sparsification,Cheng Zheng,http://proceedings.mlr.press/v119/zheng20d/zheng20d.pdf,"Cheng
+Zheng",chengzheng@cs.ucla.edu
+Robust Learning with the Hilbert-Schmidt Independence Criterion,Daniel Greenfeld,http://proceedings.mlr.press/v119/greenfeld20a/greenfeld20a.pdf,Daniel Greenfeld,danielgreenfeld3@gmail.com
+Robust One-Bit Recovery via ReLU Generative Networks: Near-Optimal Statistical Rate and Global Landscape Analysis,Shuang Qiu,http://proceedings.mlr.press/v119/qiu20a/qiu20a.pdf,Shuang Qiu,qiush@umich.edu
+Robust Outlier Arm Identification,Yinglun Zhu,http://proceedings.mlr.press/v119/zhu20a/zhu20a.pdf,Yinglun Zhu,yinglun@cs.wisc.edu
+Robust Pricing in Dynamic Mechanism Design,Yuan Deng,http://proceedings.mlr.press/v119/deng20d/deng20d.pdf,Yuan Deng,ericdy@cs.duke.edu
+Robust and Stable Black Box Explanations,Himabindu Lakkaraju,http://proceedings.mlr.press/v119/lakkaraju20a/lakkaraju20a.pdf,"Himabindu
+Lakkaraju",hlakkaraju@hbs.edu
+Robustifying Sequential Neural Processes,Jaesik Yoon,http://proceedings.mlr.press/v119/yoon20c/yoon20c.pdf,Jaesik Yoon,jaesik.yoon.kr@gmail.com
+Robustness to Programmable String Transformations via Augmented Abstract Training,Yuhao Zhang,http://proceedings.mlr.press/v119/zhang20b/zhang20b.pdf,Yuhao Zhang,yuhaoz@cs.wisc.edu
+Robustness to Spurious Correlations via Human Annotations,Megha Srivastava,http://proceedings.mlr.press/v119/srivastava20a/srivastava20a.pdf,,
+SCAFFOLD: Stochastic Controlled Averaging for Federated Learning,Sai Praneeth Karimireddy,http://proceedings.mlr.press/v119/karimireddy20a/karimireddy20a.pdf,Sai Praneeth Karimireddy,sai.karimireddy@epﬂ.ch
+SDE-Net: Equipping Deep Neural Networks with Uncertainty Estimates,Lingkai Kong,http://proceedings.mlr.press/v119/kong20b/kong20b.pdf,Chao Zhang,chaozhang@gatech.edu
+SGD Learns One-Layer Networks in WGANs,Qi Lei,http://proceedings.mlr.press/v119/lei20b/lei20b.pdf,,
+SIGUA: Forgetting May Make Learning with Noisy Labels More Robust,Bo Han,http://proceedings.mlr.press/v119/han20c/han20c.pdf,"Bo
+Han",bhanml@comp.hkbu.edu.hk
+Safe Deep Semi-Supervised Learning for Unseen-Class Unlabeled Data,Lan-Zhe Guo,http://proceedings.mlr.press/v119/guo20i/guo20i.pdf,,
+Safe Imitation Learning via Fast Bayesian Reward Inference from Preferences,Daniel Brown,http://proceedings.mlr.press/v119/brown20a/brown20a.pdf,Daniel Brown,dsbrown@cs.utexas.edu
+Safe Reinforcement Learning in Constrained Markov Decision Processes,Akifumi Wachi,http://proceedings.mlr.press/v119/wachi20a/wachi20a.pdf,Akifumi Wachi,akifumi.wachi@ibm.com
+Safe screening rules for L0-regression from Perspective Relaxations,Alper Atamturk,http://proceedings.mlr.press/v119/atamturk20a/atamturk20a.pdf,,
+Sample Amplification: Increasing Dataset Size even when Learning is Impossible,Brian Axelrod,http://proceedings.mlr.press/v119/axelrod20a/axelrod20a.pdf,Brian Axelrod,baxelrod@stanford.edu
+Sample Complexity Bounds for 1-bit Compressive Sensing and Binary Stable Embeddings with Generative Priors,Zhaoqiang Liu,http://proceedings.mlr.press/v119/liu20d/liu20d.pdf,Jonathan Scarlett,scarlett@comp.nus.edu.sg
+Sample Factory: Egocentric 3D Control from Pixels at 100000 FPS with Asynchronous Reinforcement Learning,Aleksei Petrenko,http://proceedings.mlr.press/v119/petrenko20a/petrenko20a.pdf,Aleksei Petrenko,petrenko@usc.edu
+Scalable Deep Generative Modeling for Sparse Graphs,Hanjun Dai,http://proceedings.mlr.press/v119/dai20b/dai20b.pdf,Hanjun Dai,hadai@google.com
+Scalable Differentiable Physics for Learning and Control,Yi-Ling Qiao,http://proceedings.mlr.press/v119/qiao20a/qiao20a.pdf,,
+Scalable Differential Privacy with Certified Robustness in Adversarial Learning,Hai Phan,http://proceedings.mlr.press/v119/phan20a/phan20a.pdf,NhatHai Phan,phan@njit.edu
+Scalable Exact Inference in Multi-Output Gaussian Processes,Wessel Bruinsma,http://proceedings.mlr.press/v119/bruinsma20a/bruinsma20a.pdf,Wessel P. Bruinsma,wpb23@cam.ac.uk
+Scalable Gaussian Process Separation for Kernels with a Non-Stationary Phase,Jan Graßhoff,http://proceedings.mlr.press/v119/grasshoff20a/grasshoff20a.pdf,Jan Graßhoff,j.grasshoff@uni-luebeck.de
+Scalable Identification of Partially Observed Systems with Certainty-Equivalent EM,Kunal Menda,http://proceedings.mlr.press/v119/menda20a/menda20a.pdf,Kunal Menda,kmenda@stanford.edu
+Scalable Nearest Neighbor Search for Optimal Transport,Arturs Backurs,http://proceedings.mlr.press/v119/backurs20a/backurs20a.pdf,Tal Wagner,talw@mit.edu
+Scalable and Efficient Comparison-based Search without Features,Daniyar Chumbalov,http://proceedings.mlr.press/v119/chumbalov20a/chumbalov20a.pdf,Daniyar Chumbalov,daniyar.chumbalov@epﬂ.ch
+Scaling up Hybrid Probabilistic Inference with Logical and Arithmetic Constraints via Message Passing,Zhe Zeng,http://proceedings.mlr.press/v119/zeng20a/zeng20a.pdf,Zhe Zeng,zhezeng@cs.ucla.edu
+"Schatten Norms in Matrix Streams: Hello Sparsity, Goodbye Dimension",Vladimir Braverman,http://proceedings.mlr.press/v119/braverman20b/braverman20b.pdf,Vladimir Braverman,vova@cs.jhu.edu
+Searching to Exploit Memorization Effect in Learning with Noisy Labels,Quanming Yao,http://proceedings.mlr.press/v119/yao20b/yao20b.pdf,Quanming Yao,yaoquanming@4paradigm.com
+Second-Order Provable Defenses against Adversarial Attacks,Sahil Singla,http://proceedings.mlr.press/v119/singla20a/singla20a.pdf,Sahil Singla,ssingla@cs.umd.edu
+Selective Dyna-Style Planning Under Limited Model Capacity,Zaheer Abbas,http://proceedings.mlr.press/v119/abbas20a/abbas20a.pdf,,
+Self-Attentive Associative Memory,Hung Le,http://proceedings.mlr.press/v119/le20b/le20b.pdf,Hung Le,thai.le@deakin.edu.au
+Self-Attentive Hawkes Process,Qiang Zhang,http://proceedings.mlr.press/v119/zhang20q/zhang20q.pdf,Zhang,qiang.zhang.16@ucl.ac.uk
+Self-Concordant Analysis of Frank-Wolfe Algorithms,Pavel Dvurechensky,http://proceedings.mlr.press/v119/dvurechensky20a/dvurechensky20a.pdf,Staudigl,mathias.staudigl@gmail.com
+Self-Modulating Nonparametric Event-Tensor Factorization,Zheng Wang,http://proceedings.mlr.press/v119/wang20d/wang20d.pdf,Shandian Zhe,zhe@cs.utah.edu
+Self-PU: Self Boosted and Calibrated Positive-Unlabeled Training,Xuxi Chen,http://proceedings.mlr.press/v119/chen20b/chen20b.pdf,Zhangyang Wang,atlaswang@tamu.edu
+Self-supervised Label Augmentation via Input Transformations,Hankook Lee,http://proceedings.mlr.press/v119/lee20c/lee20c.pdf,,
+Semi-Supervised Learning with Normalizing Flows,Pavel Izmailov,http://proceedings.mlr.press/v119/izmailov20a/izmailov20a.pdf,Pavel Izmailov,pi390@nyu.edu
+Semi-Supervised StyleGAN for Disentanglement Learning,Weili Nie,http://proceedings.mlr.press/v119/nie20a/nie20a.pdf,Weili Nie,wn8@rice.edu
+Semiparametric Nonlinear Bipartite Graph Representation Learning with Provable Guarantees,Sen Na,http://proceedings.mlr.press/v119/na20a/na20a.pdf,Sen Na,senna@uchicago.edu
+"Semismooth Newton Algorithm for Efficient Projections onto $\ell_1, ∞$-norm Ball",Dejun Chu,http://proceedings.mlr.press/v119/chu20b/chu20b.pdf,Changshui Zhang,zcs@mail.tsinghua.edu.cn
+Sequence Generation with Mixed Representations,Lijun Wu,http://proceedings.mlr.press/v119/wu20e/wu20e.pdf,Lijun Wu,Lijun.Wu@microsoft.com
+Sequential Cooperative Bayesian Inference,Junqi Wang,http://proceedings.mlr.press/v119/wang20u/wang20u.pdf,Junqi Wang,junqi.wang@rutgers.edu
+Sequential Transfer in Reinforcement Learning with a Generative Model,Andrea Tirinzoni,http://proceedings.mlr.press/v119/tirinzoni20a/tirinzoni20a.pdf,Andrea Tirinzoni,andrea.tirinzoni@polimi.it
+Set Functions for Time Series,Max Horn,http://proceedings.mlr.press/v119/horn20a/horn20a.pdf,,
+Sets Clustering,Ibrahim Jubran,http://proceedings.mlr.press/v119/jubran20a/jubran20a.pdf,,
+Sharp Composition Bounds for Gaussian Differential Privacy via Edgeworth Expansion,Qinqing Zheng,http://proceedings.mlr.press/v119/zheng20a/zheng20a.pdf,"Qinqing
+Zheng",zhengqinqing@gmail.com
+Sharp Statistical Guaratees for Adversarially Robust Gaussian Classification,Chen Dan,http://proceedings.mlr.press/v119/dan20b/dan20b.pdf,Chen Dan,cdan@cs.cmu.edu
+SimGANs: Simulator-Based Generative Adversarial Networks for ECG Synthesis to Improve Deep ECG Classification,Tomer Golany,http://proceedings.mlr.press/v119/golany20a/golany20a.pdf,Tomer Golany,tomer.golany@cs.technion.ac.il
+Simple and Deep Graph Convolutional Networks,Ming Chen,http://proceedings.mlr.press/v119/chen20v/chen20v.pdf,Zhewei Wei,zhewei@ruc.edu.cn
+Simple and sharp analysis of k-means||,Václav Rozhoň,http://proceedings.mlr.press/v119/rozhon20a/rozhon20a.pdf,V ´aclav Rozho ˇn,rozhonv@ethz.ch
+Simultaneous Inference for Massive Data: Distributed Bootstrap,Yang Yu,http://proceedings.mlr.press/v119/yu20a/yu20a.pdf,Guang Cheng,chengg@purdue.edu
+Single Point Transductive Prediction,Nilesh Tripuraneni,http://proceedings.mlr.press/v119/tripuraneni20a/tripuraneni20a.pdf,Tripuraneni,nilesh_tripuraneni@berkeley.edu
+Skew-Fit: State-Covering Self-Supervised Reinforcement Learning,Vitchyr Pong,http://proceedings.mlr.press/v119/pong20a/pong20a.pdf,Vitchyr H. Pong,vitchyr@eecs.berkeley.edu
+"Small Data, Big Decisions: Model Selection in the Small-Data Regime",Jorg Bornschein,http://proceedings.mlr.press/v119/bornschein20a/bornschein20a.pdf,J¨org Bornschein,bornschein@google.com
+Small-GAN: Speeding up GAN Training using Core-Sets,Samarth Sinha,http://proceedings.mlr.press/v119/sinha20b/sinha20b.pdf,Samarth Sinha,samarth.sinha@mail.utoronto.ca
+"Smaller, more accurate regression forests using tree alternating optimization",Arman Zharmagambetov,http://proceedings.mlr.press/v119/zharmagambetov20a/zharmagambetov20a.pdf,Arman Zharmagambetov,azharmagambetov@ucmerced.edu
+Soft Threshold Weight Reparameterization for Learnable Sparsity,Aditya Kusupati,http://proceedings.mlr.press/v119/kusupati20a/kusupati20a.pdf,Aditya Kusupati,kusupati@cs.washington.edu
+SoftSort: A Continuous Relaxation for the argsort Operator,Sebastian Prillo,http://proceedings.mlr.press/v119/prillo20a/prillo20a.pdf,Sebastian Prillo,sprillo@berkeley.edu
+Source Separation with Deep Generative Priors,Vivek Jayaram,http://proceedings.mlr.press/v119/jayaram20a/jayaram20a.pdf,Vivek Jayaram,vjayaram@cs.washington.edu
+Sparse Convex Optimization via Adaptively Regularized Hard Thresholding,Kyriakos Axiotis,http://proceedings.mlr.press/v119/axiotis20a/axiotis20a.pdf,Kyriakos Axiotis,kaxiotis@mit.edu
+Sparse Gaussian Processes with Spherical Harmonic Features,Vincent Dutordoir,http://proceedings.mlr.press/v119/dutordoir20a/dutordoir20a.pdf,Vincent Dutordoir,vincent@prowler.io
+Sparse Shrunk Additive Models,Guodong Liu,http://proceedings.mlr.press/v119/liu20b/liu20b.pdf,Hong Chen,chenh@mail.hzau.edu.cn
+Sparse Sinkhorn Attention,Yi Tay,http://proceedings.mlr.press/v119/tay20a/tay20a.pdf,Yi Tay,"yitay@
+google.com"
+Sparse Subspace Clustering with Entropy-Norm,Liang Bai,http://proceedings.mlr.press/v119/bai20b/bai20b.pdf,Jiye Liang,ljy@sxu.edu.cn
+Sparsified Linear Programming for Zero-Sum Equilibrium Finding,Brian Zhang,http://proceedings.mlr.press/v119/zhang20x/zhang20x.pdf,"Brian
+Hu Zhang",bhzhang@cs.cmu.edu
+Spectral Clustering with Graph Neural Networks for Graph Pooling,Filippo Maria Bianchi,http://proceedings.mlr.press/v119/bianchi20a/bianchi20a.pdf,Filippo Maria Bianchi,ﬁlippombianchi@gmail.com
+Spectral Frank-Wolfe Algorithm: Strict Complementarity and Linear Convergence,Lijun Ding,http://proceedings.mlr.press/v119/ding20a/ding20a.pdf,Lijun Ding,ld446@cornell.edu
+Spectral Graph Matching and Regularized Quadratic Relaxations: Algorithm and Theory,Zhou Fan,http://proceedings.mlr.press/v119/fan20a/fan20a.pdf,Cheng Mao,cheng.mao@math.gatech.edu
+Spectral Subsampling MCMC for Stationary Time Series,Robert Salomone,http://proceedings.mlr.press/v119/salomone20a/salomone20a.pdf,,
+Spectrum Dependent Learning Curves in Kernel Regression and Wide Neural Networks,Blake Bordelon,http://proceedings.mlr.press/v119/bordelon20a/bordelon20a.pdf,Cengiz Pehlevan,cpehlevan@seas.harvard.edu
+Spread Divergence,Mingtian Zhang,http://proceedings.mlr.press/v119/zhang20j/zhang20j.pdf,Mingtian Zhang,mingtian.zhang.17@ucl.ac.uk
+Stabilizing Differentiable Architecture Search via Perturbation-based Regularization,Xiangning Chen,http://proceedings.mlr.press/v119/chen20f/chen20f.pdf,Xiangning Chen,xiangning@cs.ucla.edu
+Stabilizing Transformers for Reinforcement Learning,Emilio Parisotto,http://proceedings.mlr.press/v119/parisotto20a/parisotto20a.pdf,,
+State Space Expectation Propagation: Efficient Inference Schemes for Temporal Gaussian Processes,William Wilkinson,http://proceedings.mlr.press/v119/wilkinson20a/wilkinson20a.pdf,William J. Wilkinson,william.wilkinson@aalto.ﬁ
+Statistically Efficient Off-Policy Policy Gradients,Nathan Kallus,http://proceedings.mlr.press/v119/kallus20c/kallus20c.pdf,Masatoshi Uehara,ueharamasatoshi136@gmail.com
+Statistically Preconditioned Accelerated Gradient Method for Distributed Optimization,Hadrien Hendrikx,http://proceedings.mlr.press/v119/hendrikx20a/hendrikx20a.pdf,Hadrien Hendrikx,hadrien.hendrikx@inria.fr
+Stochastic Coordinate Minimization with Progressive Precision for Stochastic Convex Optimization,Sudeep Salgia,http://proceedings.mlr.press/v119/salgia20a/salgia20a.pdf,Sudeep Salgia,ss3827@cornell.edu
+Stochastic Differential Equations with Variational Wishart Diffusions,Martin Jørgensen,http://proceedings.mlr.press/v119/jorgensen20a/jorgensen20a.pdf,Jørgensen,marjor@dtu.dk
+Stochastic Flows and Geometric Optimization on the Orthogonal Group,Krzysztof Choromanski,http://proceedings.mlr.press/v119/choromanski20a/choromanski20a.pdf,Krzysztof Choromanski,kchoro@google.com
+Stochastic Frank-Wolfe for Constrained Finite-Sum Minimization,Geoffrey Negiar,http://proceedings.mlr.press/v119/negiar20a/negiar20a.pdf,Geoffrey N ´egiar,geoffrey negiar@berkeley.edu
+Stochastic Gauss-Newton Algorithms for Nonconvex Compositional Optimization,Quoc Tran-Dinh,http://proceedings.mlr.press/v119/tran-dinh20a/tran-dinh20a.pdf,Quoc Tran-Dinh,quoctd@email.unc.edu
+Stochastic Gradient and Langevin Processes,Xiang Cheng,http://proceedings.mlr.press/v119/cheng20e/cheng20e.pdf,Cheng,x.cheng@berkeley.edu
+Stochastic Hamiltonian Gradient Methods for Smooth Games,Nicolas Loizou,http://proceedings.mlr.press/v119/loizou20a/loizou20a.pdf,Nicolas Loizou,loizouni@mila.quebec
+Stochastic Latent Residual Video Prediction,Jean-Yves Franceschi,http://proceedings.mlr.press/v119/franceschi20a/franceschi20a.pdf,Jean-Yves Franceschi,jeanyves.franceschi@lip6.fr
+Stochastic Optimization for Non-convex Inf-Projection Problems,Yan Yan,http://proceedings.mlr.press/v119/yan20a/yan20a.pdf,Yan Yan,yanyan-2@uiowa.edu
+Stochastic Optimization for Regularized Wasserstein Estimators,Marin Ballu,http://proceedings.mlr.press/v119/ballu20a/ballu20a.pdf,Marin Ballu,mb2193@cam.ac.uk
+Stochastic Regret Minimization in Extensive-Form Games,Gabriele Farina,http://proceedings.mlr.press/v119/farina20a/farina20a.pdf,Gabriele Farina,gfarina@cs.cmu.edu
+Stochastic Subspace Cubic Newton Method,Filip Hanzely,http://proceedings.mlr.press/v119/hanzely20a/hanzely20a.pdf,,
+Stochastic bandits with arm-dependent delays,Manegueu Anne Gael,http://proceedings.mlr.press/v119/gael20a/gael20a.pdf,Anne Manegueu,anne.manegueu@ovgu.de
+StochasticRank: Global Optimization of Scale-Free Discrete Functions,Aleksei Ustimenko,http://proceedings.mlr.press/v119/ustimenko20a/ustimenko20a.pdf,Aleksei Ustimenko,austimenko@yandex-team.ru
+Stochastically Dominant Distributional Reinforcement Learning,John Martin,http://proceedings.mlr.press/v119/martin20a/martin20a.pdf,John D. Martin,jmarti3@stevens.edu
+Strategic Classification is Causal Modeling in Disguise,John Miller,http://proceedings.mlr.press/v119/miller20b/miller20b.pdf,,john@berkeley.edu
+Strategyproof Mean Estimation from Multiple-Choice Questions,Anson Kahng,http://proceedings.mlr.press/v119/kahng20a/kahng20a.pdf,Anson Kahng,akahng@cs.cmu.edu
+Streaming Coresets for Symmetric Tensor Factorization,Rachit Chhaya,http://proceedings.mlr.press/v119/chhaya20a/chhaya20a.pdf,Supratim Shit,supratim.shit@iitgn.ac.in
+Streaming Submodular Maximization under a k-Set System Constraint,Ran Haba,http://proceedings.mlr.press/v119/haba20a/haba20a.pdf,,
+Streaming k-Submodular Maximization under Noise subject to Size Constraint,Lan Nguyen,http://proceedings.mlr.press/v119/nguyen20f/nguyen20f.pdf,Lan N. Nguyen,lan.nguyen@uﬂ.edu
+Strength from Weakness: Fast Learning Using Weak Supervision,Joshua Robinson,http://proceedings.mlr.press/v119/robinson20a/robinson20a.pdf,Joshua Robinson,joshrob@mit.edu
+Striving for Simplicity and Performance in Off-Policy DRL: Output Normalization and Non-Uniform Sampling,Che Wang,http://proceedings.mlr.press/v119/wang20x/wang20x.pdf,Keith Ross,keithwross@nyu.edu
+Stronger and Faster Wasserstein Adversarial Attacks,Kaiwen Wu,http://proceedings.mlr.press/v119/wu20d/wu20d.pdf,,
+Structural Language Models of Code,Uri Alon,http://proceedings.mlr.press/v119/alon20a/alon20a.pdf,"Uri
+Alon",urialon@cs.technion.ac.il
+Structure Adaptive Algorithms for Stochastic Bandits,Rémy Degenne,http://proceedings.mlr.press/v119/degenne20b/degenne20b.pdf,R ´emy Degenne,remydegenne@gmail.com
+Structured Linear Contextual Bandits: A Sharp and Geometric Smoothed Analysis,Vidyashankar Sivakumar,http://proceedings.mlr.press/v119/sivakumar20a/sivakumar20a.pdf,Vidyashankar Sivakumar,sivak017@umn.edu
+Structured Policy Iteration for Linear Quadratic Regulator,Youngsuk Park,http://proceedings.mlr.press/v119/park20c/park20c.pdf,Youngsuk Park,youngsuk@stanford.edu
+Structured Prediction with Partial Labelling through the Infimum Loss,Vivien Cabannnes,http://proceedings.mlr.press/v119/cabannnes20a/cabannnes20a.pdf,Vivien Cabannes,vivien.cabannes@gmail.com
+Student Specialization in Deep Rectified Networks With Finite Width and Input Dimension,Yuandong Tian,http://proceedings.mlr.press/v119/tian20a/tian20a.pdf,,
+Student-Teacher Curriculum Learning via Reinforcement Learning: Predicting Hospital Inpatient Admission Location,Rasheed El-Bouri,http://proceedings.mlr.press/v119/el-bouri20a/el-bouri20a.pdf,Rasheed el-Bouri,rasheed.elbouri@eng.ox.ac.uk
+Sub-Goal Trees a Framework for Goal-Based Reinforcement Learning,Tom Jurgenson,http://proceedings.mlr.press/v119/jurgenson20a/jurgenson20a.pdf,Tom Jurgenson,tomj@campus.technion.ac.il
+Sub-linear Memory Sketches for Near Neighbor Search on Streaming Data,Benjamin Coleman,http://proceedings.mlr.press/v119/coleman20a/coleman20a.pdf,Benjamin Coleman,ben.coleman@rice.edu
+Subspace Fitting Meets Regression: The Effects of Supervision and Orthonormality Constraints on Double Descent of Generalization Errors,Yehuda Dar,http://proceedings.mlr.press/v119/dar20a/dar20a.pdf,Yehuda Dar,ydar@rice.edu
+Super-efficiency of automatic differentiation for functions defined as a minimum,Pierre Ablin,http://proceedings.mlr.press/v119/ablin20a/ablin20a.pdf,,
+Superpolynomial Lower Bounds for Learning One-Layer Neural Networks using Gradient Descent,Surbhi Goel,http://proceedings.mlr.press/v119/goel20a/goel20a.pdf,Aravind Gollakota,aravindg@cs.utexas.edu
+Supervised Quantile Normalization for Low Rank Matrix Factorization,Marco Cuturi,http://proceedings.mlr.press/v119/cuturi20a/cuturi20a.pdf,Marco Cuturi,cuturi@google.com
+Supervised learning: no loss no cry,Richard Nock,http://proceedings.mlr.press/v119/nock20a/nock20a.pdf,<richard.nock@data61.csiro.au,adityakmenon@google.com
+Symbolic Network: Generalized Neural Policies for Relational MDPs,Sankalp Garg,http://proceedings.mlr.press/v119/garg20a/garg20a.pdf,,
+T-Basis: a Compact Representation for Neural Networks,Anton Obukhov,http://proceedings.mlr.press/v119/obukhov20a/obukhov20a.pdf,Anton Obukhov,anton.obukhov@vision.ee.ethz.ch
+T-GD: Transferable GAN-generated Images Detection Framework,Hyeonseong Jeon,http://proceedings.mlr.press/v119/jeon20a/jeon20a.pdf,Simon S. Woo,swoo@g.skku.edu
+Tails of Lipschitz Triangular Flows,Priyank Jaini,http://proceedings.mlr.press/v119/jaini20a/jaini20a.pdf,Priyank Jaini,p.jaini@uwaterloo.ca
+Task Understanding from Confusing Multi-task Data,Xin Su,http://proceedings.mlr.press/v119/su20b/su20b.pdf,Feng Chen,chenfeng@mail.tsinghua.edu.cn
+Task-Oriented Active Perception and Planning in Environments with Partially Known Semantics,Mahsa Ghasemi,http://proceedings.mlr.press/v119/ghasemi20a/ghasemi20a.pdf,Mahsa Ghasemi,mahsa.ghasemi@utexas.edu
+TaskNorm: Rethinking Batch Normalization for Meta-Learning,John Bronskill,http://proceedings.mlr.press/v119/bronskill20a/bronskill20a.pdf,John Bronskill,jfb54@cam.ac.uk
+Taylor Expansion Policy Optimization,Yunhao Tang,http://proceedings.mlr.press/v119/tang20d/tang20d.pdf,yt254,1@coluymbia.edu
+Teaching with Limited Information on the Learner’s Behaviour,Ferdinando Cicalese,http://proceedings.mlr.press/v119/cicalese20a/cicalese20a.pdf,Eduardo Laber,eduardo.laber1@gmail.com
+Temporal Logic Point Processes,Shuang Li,http://proceedings.mlr.press/v119/li20p/li20p.pdf,Shuang Li,shuangli@fas.harvard.edu
+Temporal Phenotyping using Deep Predictive Clustering of Disease Progression,Changhee Lee,http://proceedings.mlr.press/v119/lee20h/lee20h.pdf,Changhee Lee,chl8856@ucla.edu
+Tensor denoising and completion based on ordinal observations,Chanwoo Lee,http://proceedings.mlr.press/v119/lee20i/lee20i.pdf,Miaoyan Wang,miaoyan.wang@wisc.edu
+Test-Time Training with Self-Supervision for Generalization under Distribution Shifts,Yu Sun,http://proceedings.mlr.press/v119/sun20b/sun20b.pdf,Yu Sun,yusun@berkeley.edu
+The Boomerang Sampler,Joris Bierkens,http://proceedings.mlr.press/v119/bierkens20a/bierkens20a.pdf,,
+The Buckley-Osthus model and the block preferential attachment model: statistical analysis and application,Wenpin Tang,http://proceedings.mlr.press/v119/tang20b/tang20b.pdf,Wenpin Tang,wt2319@columbia.edu
+The Complexity of Finding Stationary Points with Stochastic Gradient Descent,Yoel Drori,http://proceedings.mlr.press/v119/drori20a/drori20a.pdf,Yoel Drori,dyoel@google.com
+The Cost-free Nature of Optimally Tuning Tikhonov Regularizers and Other Ordered Smoothers,Pierre Bellec,http://proceedings.mlr.press/v119/bellec20a/bellec20a.pdf,Pierre C. Bellec,pierre.bellec@rutgers.edu
+The Differentiable Cross-Entropy Method,Brandon Amos,http://proceedings.mlr.press/v119/amos20a/amos20a.pdf,,
+The Effect of Natural Distribution Shift on Question Answering Models,John Miller,http://proceedings.mlr.press/v119/miller20a/miller20a.pdf,,john@berkeley.edu
+The FAST Algorithm for Submodular Maximization,Adam Breuer,http://proceedings.mlr.press/v119/breuer20a/breuer20a.pdf,Adam Breuer,breuer@g.harvard.edu
+The Impact of Neural Network Overparameterization on Gradient Confusion and Stochastic Gradient Descent,Karthik Abinav Sankararaman,http://proceedings.mlr.press/v119/sankararaman20a/sankararaman20a.pdf,A. Sankararaman,karthikabinavs@gmail.com
+The Implicit Regularization of Stochastic Gradient Flow for Least Squares,Alnur Ali,http://proceedings.mlr.press/v119/ali20a/ali20a.pdf,Alnur Ali,alnurali@stanford.edu
+The Implicit and Explicit Regularization Effects of Dropout,Colin Wei,http://proceedings.mlr.press/v119/wei20d/wei20d.pdf,Colin Wei,colinwei@stanford.edu
+The Intrinsic Robustness of Stochastic Bandits to Strategic Manipulation,Zhe Feng,http://proceedings.mlr.press/v119/feng20c/feng20c.pdf,Zhe Feng,zhe_feng@harvard.edu
+The Many Shapley Values for Model Explanation,Mukund Sundararajan,http://proceedings.mlr.press/v119/sundararajan20b/sundararajan20b.pdf,Mukund Sundararajan,mukunds@google.com
+The Neural Tangent Kernel in High Dimensions: Triple Descent and a Multi-Scale Theory of Generalization,Ben Adlam,http://proceedings.mlr.press/v119/adlam20a/adlam20a.pdf,"Jeffrey
+Pennington",jpennin@google.com
+The Non-IID Data Quagmire of Decentralized Machine Learning,Kevin Hsieh,http://proceedings.mlr.press/v119/hsieh20a/hsieh20a.pdf,Kevin Hsieh,kevin.hsieh@microsoft.com
+The Performance Analysis of Generalized Margin Maximizers on Separable Data,Fariborz Salehi,http://proceedings.mlr.press/v119/salehi20a/salehi20a.pdf,Fariborz Salehi,fsalehi@caltech.com
+The Role of Regularization in Classification of High-dimensional Noisy Gaussian Mixture,Francesca Mignacco,http://proceedings.mlr.press/v119/mignacco20a/mignacco20a.pdf,Francesca Mignacco,francesca.mignacco@ipht.fr
+The Sample Complexity of Best-$k$ Items Selection from Pairwise Comparisons,Wenbo Ren,http://proceedings.mlr.press/v119/ren20a/ren20a.pdf,Wenbo Ren,ren.453@osu.edu
+The Shapley Taylor Interaction Index,Mukund Sundararajan,http://proceedings.mlr.press/v119/sundararajan20a/sundararajan20a.pdf,Mukund Sundararajan,mukunds@google.com
+The Tree Ensemble Layer: Differentiability meets Conditional Computation,Hussein Hazimeh,http://proceedings.mlr.press/v119/hazimeh20a/hazimeh20a.pdf,Hussein Hazimeh,hazimeh@mit.edu
+The Usual Suspects? Reassessing Blame for VAE Posterior Collapse,Bin Dai,http://proceedings.mlr.press/v119/dai20c/dai20c.pdf,Bin Dai,bin2.dai@samsung.com
+The continuous categorical: a novel simplex-valued exponential family,Elliott Gordon-Rodriguez,http://proceedings.mlr.press/v119/gordon-rodriguez20a/gordon-rodriguez20a.pdf,Elliott GordonRodriguez,eg2912@columbia.edu
+The k-tied Normal Distribution: A Compact Parameterization of Gaussian Mean Field Posteriors in Bayesian Neural Networks,Jakub Swiatkowski,http://proceedings.mlr.press/v119/swiatkowski20a/swiatkowski20a.pdf,Jakub Swiatkowski,jakub.swiatkowski@mimuw.edu.pl
+Thompson Sampling Algorithms for Mean-Variance Bandits,Qiuyu Zhu,http://proceedings.mlr.press/v119/zhu20d/zhu20d.pdf,Qiuyu Zhu,qiuyuzhu@u.nus.edu
+Thompson Sampling via Local Uncertainty,Zhendong Wang,http://proceedings.mlr.press/v119/wang20ab/wang20ab.pdf,"Mingyuan
+Zhou",mingyuan.zhou@mccombs.utexas.edu
+Tight Bounds on Minimax Regret under Logarithmic Loss via Self-Concordance,Blair Bilodeau,http://proceedings.mlr.press/v119/bilodeau20a/bilodeau20a.pdf,Blair Bilodeau,blair.bilodeau@mail.utoronto.ca
+Tightening Exploration in Upper Confidence Reinforcement Learning,Hippolyte Bourel,http://proceedings.mlr.press/v119/bourel20a/bourel20a.pdf,"Hippolyte
+Bourel",hippolyte.bourel@ens-rennes.fr
+Time Series Deconfounder: Estimating Treatment Effects over Time in the Presence of Hidden Confounders,Ioana Bica,http://proceedings.mlr.press/v119/bica20a/bica20a.pdf,Ioana Bica,ioana.bica@eng.ox.ac.uk
+Time-Consistent Self-Supervision for Semi-Supervised Learning,Tianyi Zhou,http://proceedings.mlr.press/v119/zhou20d/zhou20d.pdf,Tianyi Zhou,tianyizh@uw.edu
+Time-aware Large Kernel Convolutions,Vasileios Lioutas,http://proceedings.mlr.press/v119/lioutas20a/lioutas20a.pdf,Vasileios Lioutas,contact@vlioutas.com
+Too Relaxed to Be Fair,Michael Lohaus,http://proceedings.mlr.press/v119/lohaus20a/lohaus20a.pdf,Michael Lohaus,michael.lohaus@uni-tuebingen.de
+Topic Modeling via Full Dependence Mixtures,Dan Fisher,http://proceedings.mlr.press/v119/fisher20a/fisher20a.pdf,<dan.ﬁsher.tec,h@gmail.com
+Topological Autoencoders,Michael Moor,http://proceedings.mlr.press/v119/moor20a/moor20a.pdf,,
+Topologically Densified Distributions,Christoph Hofer,http://proceedings.mlr.press/v119/hofer20a/hofer20a.pdf,Christoph D. Hofer,chr.dav.hofer@gmail.com
+Towards Accurate Post-training Network Quantization via Bit-Split and Stitching,Peisong Wang,http://proceedings.mlr.press/v119/wang20c/wang20c.pdf,Jian Cheng,jcheng@nlpr.ia.ac.cn
+Towards Adaptive Residual Network Training: A Neural-ODE Perspective,Chengyu Dong,http://proceedings.mlr.press/v119/dong20c/dong20c.pdf,Jingbo Shang,jshang@eng.ucsd.edu
+Towards Non-Parametric Drift Detection via Dynamic Adapting Window Independence Drift Detection (DAWIDD),Fabian Hinder,http://proceedings.mlr.press/v119/hinder20a/hinder20a.pdf,Fabian Hinder,fhinder@techfak.uni-bielefeld.de
+Towards Understanding the Dynamics of the First-Order Adversaries,Zhun Deng,http://proceedings.mlr.press/v119/deng20c/deng20c.pdf,,
+Towards Understanding the Regularization of Adversarial Robustness on Neural Networks,Yuxin Wen,http://proceedings.mlr.press/v119/wen20c/wen20c.pdf,Shuai Li,lishuai918@gmail.com
+Towards a General Theory of Infinite-Width Limits of Neural Classifiers,Eugene Golikov,http://proceedings.mlr.press/v119/golikov20a/golikov20a.pdf,Eugene A. Golikov,golikov.ea@mipt.ru
+"Train Big, Then Compress: Rethinking Model Size for Efficient Training and Inference of Transformers",Zhuohan Li,http://proceedings.mlr.press/v119/li20m/li20m.pdf,Zhuohan Li,zhuohan@cs.berkeley.edu
+Training Binary Neural Networks through Learning with Noisy Supervision,Kai Han,http://proceedings.mlr.press/v119/han20d/han20d.pdf,Yunhe Wang,yunhe.wang@huawei.com
+Training Binary Neural Networks using the Bayesian Learning Rule,Xiangming Meng,http://proceedings.mlr.press/v119/meng20a/meng20a.pdf,"Mohammad Emtiyaz
+Khan",emtiyaz.khan@riken.jp
+Training Deep Energy-Based Models with f-Divergence Minimization,Lantao Yu,http://proceedings.mlr.press/v119/yu20g/yu20g.pdf,Lantao Yu,lantaoyu@cs.stanford.edu
+Training Linear Neural Networks: Non-Local Convergence and Complexity Results,Armin Eftekhari,http://proceedings.mlr.press/v119/eftekhari20a/eftekhari20a.pdf,Armin Eftekhari,armin.eftekhari@umu.se
+Training Neural Networks for and by Interpolation,Leonard Berrada,http://proceedings.mlr.press/v119/berrada20a/berrada20a.pdf,Leonard Berrada,lberrada@google.com
+TrajectoryNet: A Dynamic Optimal Transport Network for Modeling Cellular Dynamics,Alexander Tong,http://proceedings.mlr.press/v119/tong20a/tong20a.pdf,Smita Krishnaswamy,smita.krishnaswamy@yale.edu
+Transfer Learning without Knowing: Reprogramming Black-box Machine Learning Models with Scarce Data and Limited Resources,Yun-Yun Tsai,http://proceedings.mlr.press/v119/tsai20a/tsai20a.pdf,,
+Transformation of ReLU-based recurrent neural networks from discrete-time to continuous-time,Zahra Monfared,http://proceedings.mlr.press/v119/monfared20a/monfared20a.pdf,Zahra Monfared,zahra.monfared@zi-mannheim.de
+Transformer Hawkes Process,Simiao Zuo,http://proceedings.mlr.press/v119/zuo20a/zuo20a.pdf,Simiao Zuo,simiaozuo@gatech.edu
+Transformers are RNNs: Fast Autoregressive Transformers with Linear Attention,Angelos Katharopoulos,http://proceedings.mlr.press/v119/katharopoulos20a/katharopoulos20a.pdf,,rstname.lastname@idiap.ch
+Transparency Promotion with Model-Agnostic Linear Competitors,Hassan Rafique,http://proceedings.mlr.press/v119/rafique20a/rafique20a.pdf,Tong Wang,tongwang@uiowa.edu
+Tuning-free Plug-and-Play Proximal Algorithm for Inverse Imaging Problems,Kaixuan Wei,http://proceedings.mlr.press/v119/wei20b/wei20b.pdf,Ying Fu,fuying@bit.edu.cn
+Two Routes to Scalable Credit Assignment without Weight Symmetry,Daniel Kunin,http://proceedings.mlr.press/v119/kunin20a/kunin20a.pdf,Aran Nayebi,anayebi@stanford.edu
+Two Simple Ways to Learn Individual Fairness Metrics from Data,Debarghya Mukherjee,http://proceedings.mlr.press/v119/mukherjee20a/mukherjee20a.pdf,Debarghya Mukherjee,mdeb@umich.edu
+Unbiased Risk Estimators Can Mislead: A Case Study of Learning with Complementary Labels,Yu-Ting Chou,http://proceedings.mlr.press/v119/chou20a/chou20a.pdf,Yu-Ting Chou,r07922042@csie.ntu.edu.tw
+Uncertainty Estimation Using a Single Deep Deterministic Neural Network,Joost Van Amersfoort,http://proceedings.mlr.press/v119/van-amersfoort20a/van-amersfoort20a.pdf,Joost van Amersfoort,joost.van.amersfoort@cs.ox.ac.uk
+"Uncertainty quantification for nonconvex tensor completion: Confidence intervals, heteroscedasticity and optimality",Changxiao Cai,http://proceedings.mlr.press/v119/cai20c/cai20c.pdf,Yuxin Chen,yuxin.chen@princeton.edu
+Uncertainty-Aware Lookahead Factor Models for Quantitative Investing,Lakshay Chauhan,http://proceedings.mlr.press/v119/chauhan20a/chauhan20a.pdf,Lakshay Chauhan,lakshay.chauhan@euclidean.com
+Understanding Contrastive Representation Learning through Alignment and Uniformity on the Hypersphere,Tongzhou Wang,http://proceedings.mlr.press/v119/wang20k/wang20k.pdf,Tongzhou Wang,tongzhou@mit.edu
+Understanding Self-Training for Gradual Domain Adaptation,Ananya Kumar,http://proceedings.mlr.press/v119/kumar20c/kumar20c.pdf,Ananya Kumar,ananya@cs.stanford.edu
+Understanding and Mitigating the Tradeoff between Robustness and Accuracy,Aditi Raghunathan,http://proceedings.mlr.press/v119/raghunathan20a/raghunathan20a.pdf,Aditi Raghunathan,aditir@stanford.edu
+Understanding and Stabilizing GANs’ Training Dynamics Using Control Theory,Kun Xu,http://proceedings.mlr.press/v119/xu20d/xu20d.pdf,Jun Zhu,dcszj@mail.tsinghua.edu.cn
+Understanding the Curse of Horizon in Off-Policy Evaluation via Conditional Importance Sampling,Yao Liu,http://proceedings.mlr.press/v119/liu20a/liu20a.pdf,"Yao
+Liu",yaoliu@stanford.edu
+Understanding the Impact of Model Incoherence on Convergence of Incremental SGD with Random Reshuffle,Shaocong Ma,http://proceedings.mlr.press/v119/ma20e/ma20e.pdf,,
+Undirected Graphical Models as Approximate Posteriors,Arash Vahdat,http://proceedings.mlr.press/v119/vahdat20a/vahdat20a.pdf,Arash Vahdat,avahdat@nvidia.com
+UniLMv2: Pseudo-Masked Language Models for Unified Language Model Pre-Training,Hangbo Bao,http://proceedings.mlr.press/v119/bao20a/bao20a.pdf,Li Dong,lidong1@microsoft.com
+Uniform Convergence of Rank-weighted Learning,Justin Khim,http://proceedings.mlr.press/v119/khim20a/khim20a.pdf,Justin Khim,jkhim@cs.cmu.edu
+Unique Properties of Flat Minima in Deep Networks,Rotem Mulayoff,http://proceedings.mlr.press/v119/mulayoff20a/mulayoff20a.pdf,Mulayoff,rotem.mulayof@gmail.com
+Universal Average-Case Optimality of Polyak Momentum,Damien Scieur,http://proceedings.mlr.press/v119/scieur20a/scieur20a.pdf,Damien Scieur,damien.scieur@gmail.com
+Universal Equivariant Multilayer Perceptrons,Siamak Ravanbakhsh,http://proceedings.mlr.press/v119/ravanbakhsh20a/ravanbakhsh20a.pdf,"Siamak
+Ravanbakhsh",siamak@cs.mcgill.ca
+Unlabelled Data Improves Bayesian Uncertainty Calibration under Covariate Shift,Alex Chan,http://proceedings.mlr.press/v119/chan20a/chan20a.pdf,Alex J. Chan,ajc340@cam.ac.uk
+Unraveling Meta-Learning: Understanding Feature Representations for Few-Shot Tasks,Micah Goldblum,http://proceedings.mlr.press/v119/goldblum20a/goldblum20a.pdf,Micah Goldblum,goldblum@umd.edu
+Unsupervised Discovery of Interpretable Directions in the GAN Latent Space,Andrey Voynov,http://proceedings.mlr.press/v119/voynov20a/voynov20a.pdf,,an.voynov@yandex.ru
+Unsupervised Speech Decomposition via Triple Information Bottleneck,Kaizhi Qian,http://proceedings.mlr.press/v119/qian20a/qian20a.pdf,Yang Zhang,yang.zhang2@ibm.com
+Unsupervised Transfer Learning for Spatiotemporal Predictive Networks,Zhiyu Yao,http://proceedings.mlr.press/v119/yao20a/yao20a.pdf,Mingsheng Long,mingsheng@tsinghua.edu.cn
+Up or Down? Adaptive Rounding for Post-Training Quantization,Markus Nagel,http://proceedings.mlr.press/v119/nagel20a/nagel20a.pdf,Markus Nagel,markusn@qti.qualcomm.com
+Upper bounds for Model-Free Row-Sparse Principal Component Analysis,Guanyi Wang,http://proceedings.mlr.press/v119/wang20e/wang20e.pdf,GuanyiWang,gwang93@gatech.edu
+VFlow: More Expressive Generative Flows with Variational Data Augmentation,Jianfei Chen,http://proceedings.mlr.press/v119/chen20p/chen20p.pdf,Jun Zhu,dcszj@mail.tsinghua.edu.cn
+Variable Skipping for Autoregressive Range Density Estimation,Eric Liang,http://proceedings.mlr.press/v119/liang20b/liang20b.pdf,Eric Liang,ericliang@berkeley.edu
+Variance Reduced Coordinate Descent with Acceleration: New Method With a Surprising Application to Finite-Sum Problems,Filip Hanzely,http://proceedings.mlr.press/v119/hanzely20b/hanzely20b.pdf,Filip Hanzely,ﬁlip.hanzely@kaust.edu.sa
+Variance Reduction and Quasi-Newton for Particle-Based Variational Inference,Michael Zhu,http://proceedings.mlr.press/v119/zhu20b/zhu20b.pdf,J. Zhu,dcszj@tsinghua.edu.cn
+Variance Reduction in Stochastic Particle-Optimization Sampling,Jianyi Zhang,http://proceedings.mlr.press/v119/zhang20ac/zhang20ac.pdf,,
+Variational Autoencoders with Riemannian Brownian Motion Priors,Dimitrios Kalatzis,http://proceedings.mlr.press/v119/kalatzis20a/kalatzis20a.pdf,Dimitris Kalatzis,dika@dtu.dk
+Variational Bayesian Quantization,Yibo Yang,http://proceedings.mlr.press/v119/yang20a/yang20a.pdf,Yibo Yang,yibo.yang@uci.edu
+Variational Imitation Learning with Diverse-quality Demonstrations,Voot Tangkaratt,http://proceedings.mlr.press/v119/tangkaratt20a/tangkaratt20a.pdf,,
+Variational Inference for Sequential Data with Future Likelihood Estimates,Geon-Hyeong Kim,http://proceedings.mlr.press/v119/kim20d/kim20d.pdf,Geon-Hyeong Kim,ghkim@ai.kaist.ac.kr
+Variational Label Enhancement,Ning Xu,http://proceedings.mlr.press/v119/xu20g/xu20g.pdf,,
+Video Prediction via Example Guidance,Jingwei Xu,http://proceedings.mlr.press/v119/xu20j/xu20j.pdf,,
+VideoOneNet: Bidirectional Convolutional Recurrent OneNet with Trainable Data Steps for Video Processing,Zoltán Milacski,http://proceedings.mlr.press/v119/milacski20a/milacski20a.pdf,Zolt´an´A. Milacski,srph25@gmail.com
+Visual Grounding of Learned Physical Models,Yunzhu Li,http://proceedings.mlr.press/v119/li20j/li20j.pdf,Yunzhu Li,liyunzhu@mit.edu
+Voice Separation with an Unknown Number of Multiple Speakers,Eliya Nachmani,http://proceedings.mlr.press/v119/nachmani20a/nachmani20a.pdf,Eliya Nachmani,enk100@gmail.com
+WaveFlow: A Compact Flow-based Model for Raw Audio,Wei Ping,http://proceedings.mlr.press/v119/ping20a/ping20a.pdf,Wei Ping,weiping.thu@gmail.com
+Weakly-Supervised Disentanglement Without Compromises,Francesco Locatello,http://proceedings.mlr.press/v119/locatello20a/locatello20a.pdf,<francesco.locatell,o@inf.ethz.ch
+What Can Learned Intrinsic Rewards Capture?,Zeyu Zheng,http://proceedings.mlr.press/v119/zheng20b/zheng20b.pdf,Zeyu Zheng,zeyu@umich.edu
+What can I do here? A Theory of Affordances in Reinforcement Learning,Khimya Khetarpal,http://proceedings.mlr.press/v119/khetarpal20a/khetarpal20a.pdf,Khimya Khetarpal,khimya.khetarpal@mail.mcgill.ca
+What is Local Optimality in Nonconvex-Nonconcave Minimax Optimization?,Chi Jin,http://proceedings.mlr.press/v119/jin20e/jin20e.pdf,Chi Jin,chij@princeton.edu
+When Demands Evolve Larger and Noisier: Learning and Earning in a Growing Environment,Feng Zhu,http://proceedings.mlr.press/v119/zhu20g/zhu20g.pdf,Feng Zhu,lingxiyuan@pku.edu.cn
+When Does Self-Supervision Help Graph Convolutional Networks?,Yuning You,http://proceedings.mlr.press/v119/you20a/you20a.pdf,Yang Shen,yshen@tamu.edu
+When Explanations Lie: Why Many Modified BP Attributions Fail,Leon Sixt,http://proceedings.mlr.press/v119/sixt20a/sixt20a.pdf,Leon Sixt,leon.sixt@fu-berlin.de
+When are Non-Parametric Methods Robust?,Robi Bhattacharjee,http://proceedings.mlr.press/v119/bhattacharjee20a/bhattacharjee20a.pdf,Robi,rcbhatta@eng.ucsd.edu
+When deep denoising meets iterative phase retrieval,Yaotian Wang,http://proceedings.mlr.press/v119/wang20r/wang20r.pdf,Jason W. Fleischer,jasonf@princeton.edu
+Which Tasks Should Be Learned Together in Multi-task Learning?,Trevor Standley,http://proceedings.mlr.press/v119/standley20a/standley20a.pdf,Trevor Standley,tstand@cs.stanford.edu
+Why Are Learned Indexes So Effective?,Paolo Ferragina,http://proceedings.mlr.press/v119/ferragina20a/ferragina20a.pdf,Giorgio Vinciguerra,giorgio.vinciguerra@phd.unipi.it
+Why bigger is not always better: on finite and infinite neural networks,Laurence Aitchison,http://proceedings.mlr.press/v119/aitchison20a/aitchison20a.pdf,Laurence Aitchison,laurence.aitchison@gmail.com
+Word-Level Speech Recognition With a Letter to Word Encoder,Ronan Collobert,http://proceedings.mlr.press/v119/collobert20a/collobert20a.pdf,Ronan Collobert,locronan@fb.com
+Working Memory Graphs,Ricky Loynd,http://proceedings.mlr.press/v119/loynd20a/loynd20a.pdf,Ricky Loynd,riloynd@microsoft.com
+XTREME: A Massively Multilingual Multi-task Benchmark for Evaluating Cross-lingual Generalisation,Junjie Hu,http://proceedings.mlr.press/v119/hu20b/hu20b.pdf,Junjie Hu,junjieh@cs.cmu.edu
+XtarNet: Learning to Extract Task-Adaptive Representation for Incremental Few-Shot Learning,Sung Whan Yoon,http://proceedings.mlr.press/v119/yoon20b/yoon20b.pdf,Sung Whan Yoon,shyoon8@unist.ac.kr
+Zeno++: Robust Fully Asynchronous SGD,Cong Xie,http://proceedings.mlr.press/v119/xie20c/xie20c.pdf,Cong Xie,cx2@illinois.edu
+k-means++: few more steps yield constant approximation,Davin Choo,http://proceedings.mlr.press/v119/choo20a/choo20a.pdf,Davin Choo,chood@ethz.ch
+p-Norm Flow Diffusion for Local Graph Clustering,Kimon Fountoulakis,http://proceedings.mlr.press/v119/fountoulakis20a/fountoulakis20a.pdf,Kimon Fountoulakis,kimon.fountoulakis@uwaterloo.ca
+“Other-Play” for Zero-Shot Coordination,Hengyuan Hu,http://proceedings.mlr.press/v119/hu20a/hu20a.pdf,Hengyuan Hu,hengyuan@fb.com
