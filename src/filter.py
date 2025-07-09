@@ -66,7 +66,7 @@ def is_chinese_email(email):
     
     return False
 
-def filter_csv_by_chinese_names(input_file, output_file=None, filter_chinese_email=True):
+def filter_csv_by_chinese_names(input_file, output_file=None, filter_chinese_email=False):
     """
     Filter CSV file to remove rows where correspondence_author has a Chinese name.
     
@@ -111,14 +111,14 @@ def filter_csv_by_chinese_names(input_file, output_file=None, filter_chinese_ema
         if filter_chinese_email:
             filtered_df = df[~df['correspondence_author'].apply(is_chinese_name)][~df['correspondence_email'].apply(is_chinese_email)]
         else:
-            filtered_df = df[df['correspondence_email'].apply(is_chinese_email)]
+            filtered_df = df[~df['correspondence_email'].apply(is_chinese_email)][df['correspondence_author'].apply(is_chinese_name)]
         
         print(f"Filtered dataset shape: {filtered_df.shape}")
         print(f"Rows removed: {len(df) - len(filtered_df)}")
         
         # Save filtered data to new CSV if output file is specified
         if output_file:
-            output_file = output_file.replace('.csv', f'{"_chinese" if not filter_chinese_email else ""}.csv')
+            output_file = output_file.replace('.csv', f'{"overseas_chinese" if not filter_chinese_email else ""}.csv')
             filtered_df.to_csv(output_file, index=False)
             print(f"\nFiltered data saved to: {output_file}")
         
@@ -134,7 +134,7 @@ def filter_csv_by_chinese_names(input_file, output_file=None, filter_chinese_ema
 # Example usage
 if __name__ == "__main__":
     # Replace 'your_file.csv' with your actual file path
-    input_csv = './icml2020_papers.csv'
+    input_csv = '../data/icml2025_papers.csv'
     output_csv = input_csv.replace('.csv', '_filtered_by_email.csv')
     
     # Filter the CSV file

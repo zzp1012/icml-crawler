@@ -1,0 +1,744 @@
+title,correspondence_author,correspondence_email
+One Meta-tuned Transformer is What You Need for Few-shot Learning,Xu Yang,xyang337-c@my.cityu.edu.hk
+ProtoGate: Prototype-based Neural Networks with Global-to-local Feature Selection for Tabular Biomedical Data,Xiangjian Jiang,xj265@cam.ac.uk
+Long Is More for Alignment: A Simple but Tough-to-Beat Baseline for Instruction Fine-Tuning,Hao Zhao,hao.zhao@epfl.ch
+Boosting Reinforcement Learning with Strongly Delayed Feedback Through Auxiliary Short Delays,Chao Huang,chao.huang@soton.ac.uk
+PointMC: Multi-instance Point Cloud Registration based on Maximal Cliques,Maoguo Gong,gong@ieee.org
+See More Details: Efficient Image Super-Resolution by Experts Mining,Zongwei Wu,zongwei.wu@uni-wuerzburg.de
+Purify Unlearnable Examples via Rate-Constrained Variational Autoencoders,Yi Yu,yuyi0010@e.ntu.edu.sg
+Enhancing Size Generalization in Graph Neural Networks through Disentangled Representation Learning,Yujun Yan,yujun.yan@darmouth.edu
+End-to-End Neuro-Symbolic Reinforcement Learning with Textual Explanations,Qing Li,dylan.liqing@gmail.com
+SLOG: An Inductive Spectral Graph Neural Network Beyond Polynomial Filter,Yuchen Yan,yucheny5@illinois.edu
+On the Calibration of Human Pose Estimation,Kerui Gu,keruigu@comp.nus.edu.sg
+TVE: Learning Meta-attribution for Transferable Vision Explainer,Xia Hu,xia.hu@rice.edu
+KernelWarehouse: Rethinking the Design of Dynamic Convolution,Anbang Yao,anbang.yao@intel.com
+DAG-Based Column Generation for Adversarial Team Games,Youzhi Zhang,youzhi.zhang@cair-cas.org.hk
+ED-Copilot: Reduce Emergency Department Wait Time with Language Model Diagnostic Assistance,Chenyan Xiong,cx@cs.cmu.edu
+Adversarial Attacks on Combinatorial Multi-Armed Bandits,Huazheng Wang,huazheng.wang@oregonstate.edu
+Complexity Matters: Feature Learning in the Presence of Spurious Correlations,GuanWen Qiu,guanwenq@seas.upenn.edu
+DiJiang: Efficient Large Language Models through Compact Kernelization,Yunhe Wang,yunhe.wang@huawei.com
+PEARL: Zero-shot Cross-task Preference Alignment and Robust Reward Learning for Robotic Manipulation,Yali Du,yali.du@kcl.ac.uk
+Efficient Contextual Bandits with Uninformed Feedback Graphs,Mengxiao Zhang,mengxiao.zhang@usc.edu
+Tuning-free Estimation and Inference of Cumulative Distribution Function under Local Differential Privacy,Linglong Kong,lkong@ualberta.ca
+PlanDQ: Hierarchical Plan Orchestration via D-Conductor and Q-Performer,Chen,chang.chen@rutgers.edu
+NeWRF: A Deep Learning Framework for Wireless Radiation Field Reconstruction and Channel Prediction,Haofan Lu,haofan@cs.ucla.edu
+Finite-Time Convergence and Sample Complexity of Actor-Critic Multi-Objective Reinforcement Learning,Tianchen Zhou,tiancz@amazon.com
+Decoupling Learning and Decision-Making: Breaking the $\mathcal{O}(\sqrt{T})$ Barrier in Online Resource Allocation with First-Order Methods,Wenzhi Gao,gwz@stanford.edu
+MLAgentBench: Evaluating Language Agents on Machine Learning Experimentation,Qian Huang,qhwang@cs.stanford.edu
+EAGLE: Speculative Sampling Requires Rethinking Feature Uncertainty,Hongyang Zhang,hongyang.zhang@uwaterloo.ca
+Promoting External and Internal Equities Under Ex-Ante/Ex-Post Metrics in Online Resource Allocation,Pan Xu,pxu@njit.edu
+Privacy Preserving Adaptive Experiment Design,Jiachun Li,jiach334@mit.edu
+Token-level Direct Preference Optimization,Jun Wang,jun.wang@cs.ucl.ac.uk
+Defense against Backdoor Attack on Pre-trained Language Models via Head Pruning and Attention Normalization,Xingyi Zhao,xingyi.zhao@usu.edu
+OpenMoE: An Early Effort on Open Mixture-of-Experts Language Models,Fuzhao Xue,f.xue@u.nus.edu
+"Antibody Design Using a Score-based Diffusion Model Guided by Evolutionary, Physical and Geometric Constraints",Haicang Zhang,zhanghaicang@ict.ac.cn
+Towards Interpretable Deep Local Learning with Successive Gradient Reconciliation,Yibo Yang,yibo.yang93@gmail.com
+Lie Neurons: Adjoint-Equivariant Neural Networks for Semisimple Lie Algebras,Tzu-Yuan Lin,tzuyuan@umich.edu
+CATS: Enhancing Multivariate Time Series Forecasting by Constructing Auxiliary Time Series as Exogenous Variables,Shihao Yang,shihao.yang@isye.gatech.edu
+Towards Certified Unlearning for Deep Neural Networks,Jundong Li,jundong@virginia.edu
+Not all distributional shifts are equal: Fine-grained robust conformal inference,Zhimei Ren,zren@wharton.upenn.edu
+Non-convex Stochastic Composite Optimization with Polyak Momentum,Yuan Gao,yuan.gao@cispa.de
+Risk-Sensitive Policy Optimization via Predictive CVaR Policy Gradient,Seungki Min,skmin@kaist.ac.kr
+HarmoDT: Harmony Multi-Task Decision Transformer for Offline Reinforcement Learning,Li Shen,mathshenli@gmail.com
+A Differentiable Partially Observable Generalized Linear Model with Forward-Backward Message Passing,Chengrui Li,cnlichengrui@gatech.edu
+Diffusion Models Demand Contrastive Guidance for Adversarial Purification to Advance,Qibin Zhao,qibin.zhao@riken.jp
+Efficient PAC Learnability of Dynamical Systems Over Multilayer Networks,Zirou Qiu,zq5au@virginia.edu
+Towards Efficient Training and Evaluation of Robust Models against $l_0$ Bounded Adversarial Perturbations,Chen Liu,chen.liu@cityu.edu.hk
+New Sample Complexity Bounds for Sample Average Approximation in Heavy-Tailed Stochastic Programming,Hongcheng Liu,liu.h@ufl.edu
+Stochastic Bandits with ReLU Neural Networks,Kan Xu,kanxu1@asu.edu
+The Surprising Effectiveness of Skip-Tuning in Diffusion Sampling,Tianyang Hu,hutianyang.up@outlook.com
+The Pitfalls and Promise of Conformal Inference Under Adversarial Attacks,Ziquan Liu,ziquan.liu@qmul.ac.uk
+Offline Training of Language Model Agents with Functions as Learnable Weights,Qingyun Wu,qingyun.wu@psu.edu
+Beyond the Federation: Topology-aware Federated Learning for Generalization to Unseen Clients,Mengmeng Ma,mengma@udel.edu
+A Nearly Optimal Single Loop Algorithm for Stochastic Bilevel Optimization under Unbounded Smoothness,Mingrui Liu,mingruil@gmu.edu
+When Do Skills Help Reinforcement Learning? A Theoretical Analysis of Temporal Abstractions,Zhening Li,zli11010@csail.mit.edu
+Single-Trajectory Distributionally Robust Reinforcement Learning,Zhengyuan Zhou,zhengyuanzhou24@gmail.com
+Rethinking Generative Large Language Model Evaluation for Semantic Comprehension,Fangyun Wei,fawe@microsoft.com
+Multimodal Prototyping for cancer survival prediction,Song,asong@bwh.harvard.edu
+Differentiable Combinatorial Scheduling at Scale,Yingjie Li,yingjiel@umd.edu
+MALIBO: Meta-learning for Likelihood-free Bayesian Optimization,Jiarong Pan,fixedterm.jiarong.pan@de.bosch.com
+PrE-Text: Training Language Models on Private Federated Data in the Age of LLMs,Charlie Hou,hou.charlie2@gmail.com
+Auto-Linear Phenomenon in Subsurface Imaging,Youzuo Lin,yzlin@unc.edu
+DoRA: Weight-Decomposed Low-Rank Adaptation,Shih-Yang Liu,"shihyangl@nvidia.com, sliuau@connect.ust.hk"
+Lyapunov-stable Neural Control for State and Output Feedback: A Novel Formulation,Lujie Yang,lujie@mit.edu
+InfoNet: Neural Estimation of Mutual Information without Test-Time Optimization,Yanchao Yang,yanchaoy@hku.hk
+Accelerating Look-ahead in Bayesian Optimization: Multilevel Monte Carlo is All you Need,Shangda Yang,shangda.yang@manchester.ac.uk
+Size-invariance Matters: Rethinking Metrics and Losses for Imbalanced Multi-object Salient Object Detection,Qianqian Xu,xuqianqian@ict.ac.cn
+SpikeLM: Towards General Spike-Driven Language Modeling via Elastic Bi-Spiking Mechanisms,Zheng Zhang,zhangz.goal@gmail.com
+Self-Attention through Kernel-Eigen Pair Sparse Variational Gaussian Processes,Yingyi Chen,"yingyi.chen@esat.kuleuven.be, chenyingyi076@gmail.com"
+"Position: Beyond Personhood: Agency, Accountability, and the Limits of Anthropomorphic Ethical Analysis",Jessica Dai,jessicadai@berkeley.edu
+Detecting Any instruction-to-answer interaction relationship:Universal Instruction-to-Answer Navigator for Med-VQA,Xiu Su,xisu5992@uni.sydney.edu.au
+Offline Imitation from Observation via Primal Wasserstein State Occupancy Matching,Kai Yan,kaiyan3@illinois.edu
+Certifiably Byzantine-Robust Federated Conformal Prediction,Mintong Kang,mintong2@illinois.edu
+High-dimensional Linear Bandits with Knapsacks,Jiashuo Jiang,jsjiang@ust.hk
+Mean-field Underdamped Langevin Dynamics and its Spacetime Discretization,Qiang Fu,qiang.fu@yale.edu
+Sample-specific Masks for Visual Reprogramming-based Prompting,Feng Liu,fengliu.ml@gmail.com
+Model-Based RL for Mean-Field Games is not Statistically Harder than Single-Agent RL,Jiawei Huang,jiawei.huang@inf.ethz.ch
+Premise Order Matters in Reasoning with Large Language Models,Xinyun Chen,xinyunchen@google.com
+Pricing with Contextual Elasticity and Heteroscedastic Valuation,Jianyu Xu,xu_jy15@ucsb.edu
+Contrastive Preference Optimization: Pushing the Boundaries of LLM Performance in Machine Translation,Haoran Xu,hxu64@jhu.edu
+Discovering Symmetry Breaking in Physical Systems with Relaxed Group Convolution,Rui Wang,rayruw@mit.edu
+Regression with Multi-Expert Deferral,Anqi Mao,aqmao@cims.nyu.edu
+Iterative Search Attribution for Deep Neural Networks,Zhiyu Zhu,nevertough@outlook.com
+Partial Multi-View Multi-Label Classification via Semantic Invariance Learning and Prototype Modeling,Jie Wen,jiewen pr@126.com
+Unveiling the Dynamics of Information Interplay in Supervised Learning,Weiran Huang,weiran.huang@outlook.com
+Recurrent Distance Filtering for Graph Representation Learning,Yuhui Ding,yuhui.ding@inf.ethz.ch
+Doubly Robust Causal Effect Estimation under Networked Interference via Targeted Learning,Ruichu Cai,cairuichu@gmail.com
+Compress Clean Signal from Noisy Raw Image: A Self-Supervised Approach,Bihan Wen,bihan.wen@ntu.edu.sg
+MaSS: Multi-attribute Selective Suppression for Utility-preserving Data Transformation from an Information-theoretic Perspective,Yizhuo Chen,yizhuoc@illinois.edu
+Towards Efficient Exact Optimization of Language Model Alignment,Haozhe Ji,jihaozhe@gmail.com
+How do Large Language Models Navigate Conflicts between Honesty and Helpfulness?,Ryan Liu,ryanliu@princeton.edu
+Fair Risk Control: A Generalized Framework for Calibrating Multi-group Fairness Risks,Linjun Zhang,linjun.zhang@rutgers.edu
+Is DPO Superior to PPO for LLM Alignment? A Comprehensive Study,Shusheng Xu,xssstory@gmail.com
+ViP: A Differentially Private Foundation Model for Computer Vision,Yaodong Yu,yyu@eecs.berkeley.edu
+Is Inverse Reinforcement Learning Harder than Standard Reinforcement Learning? A Theoretical Perspective,Lei Zhao,zl20021031@gmail.com
+"Tackling Prevalent Conditions in Unsupervised Combinatorial Optimization: Cardinality, Minimum, Covering, and More",Kijung Shin,kijungs@kaist.ac.kr
+Characterizing Truthfulness in Large Language Model Generations with Local Intrinsic Dimension,Fan Yin,fanyin20@cs.ucla.edu
+DiffFPR: Diffusion Prior for Oversampled Fourier Phase Retrieval,Ji Li,matliji@163.com
+Convergence and Complexity Guarantee for Inexact First-order Riemannian Optimization Algorithms,Hanbaek Lyu,hlyu@math.wisc.edu
+Double Momentum Method for Lower-Level Constrained Bilevel Optimization,Bin Gu,jsgubin@gmail.com
+Structured Chemistry Reasoning with Large Language Models,Lianhui Qin,lianhui@ucsd.edu
+AttNS: Attention-Inspired Numerical Solving For Limited Data Scenarios,Liang Lin,linliang@ieee.org
+Temporal Logic Specification-Conditioned Decision Transformer for Offline Safe Reinforcement Learning,Zijian Guo,zjguo@bu.edu
+Learning to Model the World With Language,Jessy Lin,jessy_lin@berkeley.edu
+Adaptive Text Watermark for Large Language Models,Yepeng Liu,yepeng.liu@ufl.edu
+Faster Sampling via Stochastic Gradient Proximal Sampler,Xunpeng Huang,xhuangck@connect.ust.hk
+Adaptive Stabilization Based on Machine Learning for Column Generation,Yunzhuang Shen,shenyunzhuang@outlook.com
+Predicting and Interpreting Energy Barriers of Metallic Glasses with Graph Neural Networks,Haoyu Li,haoyuli02@ucla.edu
+DOGE: Domain Reweighting with Generalization Estimation,Simin Fan,simin.fan@epfl.ch
+Neural Collapse meets Differential Privacy: Curious behaviors of NoisyGD with Near-Perfect Representation Learning,Yu-Xiang Wang,yuxiangw@ucsd.edu
+A General Framework for Learning from Weak Supervision,Hao Chen,haoc3@andrew.cmu.edu
+Synergistic Integration of Coordinate Network and Tensorial Feature for Improving Neural Radiance Fields from Sparse Inputs,Jin-Hwa Kim and Se-Young Yun,j1nhwa.kim@navercorp.com; yunseyoung@kaist.ac.kr
+Boximator: Generating Rich and Controllable Motions for Video Synthesis,"Jiawei Wang, Yuchen Zhang","{wangjiawei.424,
+zhangyuchen.zyc }@bytedance.com"
+Compositional Image Decomposition with Diffusion Models,Jocelin Su,jocelin@mit.edu
+Revitalizing Multivariate Time Series Forecasting: Learnable Decomposition with Inter-Series Dependencies and Intra-Series Variations Modeling,Shujun Wang,shujun.wang@polyu.edu.hk
+Unlocking the Power of Spatial and Temporal Information in Medical Multimodal Pre-training,Bing Su,subingats@gmail.com
+Understanding Forgetting in Continual Learning with Linear Regression,Kaiyi Ji,kaiyiji@buffalo.edu
+An Infinite-Width Analysis on the Jacobian-Regularised Training of a Neural Network,Hongseok Yang,hongseok.yang@kaist.ac.kr
+Attack-free Evaluating and Enhancing Adversarial Robustness on Categorical Data,Xiangliang Zhang,xzhang33@nd.edu
+Emergent Representations of Program Semantics in Language Models Trained on Programs,Charles Jin,ccj@csail.mit.edu
+On the Error-Propagation of Inexact Hotelling's Deflation for Principal Component Analysis,Fangshuo Liao,Fangshuo.Liao@rice.edu
+Wukong: Towards a Scaling Law for Large-Scale Recommendation,Zhang,buyunz@meta.com
+Make-A-Shape: a Ten-Million-scale 3D Shape Model,Wing Fu,cwfu@cse.cuhk.edu.hk
+Optimal Exact Recovery in Semi-Supervised Learning: A Study of Spectral Methods and Graph Convolutional Networks,Haixiao Wang,h9wang@ucsd.edu
+HGCN2SP: Hierarchical Graph Convolutional Network for Two-Stage Stochastic Programming,Yifan Zhang,yfzhang@nlpr.ia.ac.cn
+AquaLoRA: Toward White-box Protection for Customized Stable Diffusion Models via Watermark LoRA,Jie Zhang,jiezhang@ntu.edu.sg
+Knowledge Distillation with Auxiliary Variable,Zhen Fang,Zhen.Fang@uts.edu.au
+How Does Goal Relabeling Improve Sample Efficiency?,Sirui Zheng,siruizheng2025@u.northwestern.edu
+Do Models Explain Themselves? Counterfactual Simulatability of Natural Language Explanations,Yanda Chen,yanda.chen@cs.columbia.edu
+HexGen: Generative Inference of Large Language Model over Heterogeneous Environment,Binhang Yuan,biyuan@ust.hk
+A Contextual Combinatorial Bandit Approach to Negotiation,Siyuan Qi,syqi@bigai.ai
+In-context Convergence of Transformers,Yingbin Liang,liang.889@osu.edu
+Open-Domain Text Evaluation via Contrastive Distribution Methods,Sidi Lu,sidilu@cs.ucla.edu
+SPP: Sparsity-Preserved Parameter-Efficient Fine-Tuning for Large Language Models,Hongsheng Li,hsli@ee.cuhk.edu.hk
+Pi-DUAL: Using privileged information to distinguish clean from noisy labels,Ke Wang,k.wang@epﬂ.ch
+Chain-of-Thought Predictive Control,Zhiwei Jia,zjia@ucsd.edu
+Quality Diversity through Human Feedback: Towards Open-Ended Diversity-Driven Optimization,Li Ding,liding@umass.edu
+Learning Exceptional Subgroups by End-to-End Maximizing KL-Divergence,Sascha Xu,sascha.xu@cispa.de
+COALA: A Practical and Vision-Centric Federated Learning Platform,Lingjuan Lyu,lingjuan.lv@sony.com
+Generative Enzyme Design Guided by Functionally Important Sites and Small-Molecule Substrates,Lei Li,leili@cs.cmu.edu
+Robustly Learning Single-Index Models via Alignment Sharpness,Puqian Wang,pwang333@wisc.edu
+Revisiting Character-level Adversarial Attacks for Language Models,Yongtao Wu,yongtao.wu@epfl.ch
+Two-timescale Derivative Free Optimization for Performative Prediction with Markovian Data,Hoi-To Wai,htwai@se.cuhk.edu.hk
+Knowledge Graphs Can be Learned with Just Intersection Features,Zhaozhuo Xu,zxu79@stevens.edu
+Token-Specific Watermarking with Enhanced Detectability and Semantic Coherence for Large Language Models,Pengtao Xie,p1xie@ucsd.edu
+Profile Reconstruction from Private Sketches,Hao WU,hawu@di.ku.dk
+Trustless Audits without Revealing Data or Models,Daniel Kang,ddkang@illinois.edu
+Principled Gradient-Based MCMC for Conditional Sampling of Text,Li Du,leodu@cs.jhu.edu
+TimeMIL: Advancing Multivariate Time Series Classification via a Time-aware Multiple Instance Learning,Xiwen Chen,xiwenc@g.clemson.edu
+NExT: Teaching Large Language Models to Reason about Code Execution,Ansong Ni,ansong.ni@yale.edu
+LLaGA: Large Language and Graph Assistant,Zhangyang Wang,atlaswang@utexas.edu
+Automated Statistical Model Discovery with Language Models,Michael Y . Li,michaelyli@stanford.edu
+Scaling Tractable Probabilistic Circuits: A Systems Perspective,Anji Liu,liuanji@cs.ucla.edu
+A Space Group Symmetry Informed Network for O(3) Equivariant Crystal Tensor Prediction,Shuiwang Ji,sji@tamu.edu
+Online Speculative Decoding,"Hao, Zhang",haozhang@ucsd.edu
+Promises and Pitfalls of Generative Masked Language Modeling: Theoretical Framework and Practical Guidelines,Yuchen Li,yuchenl4@cs.cmu.edu
+Two-sided Competing Matching Recommendation Markets With Quota and Complementary Preferences Constraints,Yuantong Li,yuantongli@ucla.edu
+Causal Inference out of Control: Estimating Performativity without Treatment Randomization,Gary Cheng,chenggar@stanford.edu
+FuRL: Visual-Language Models as Fuzzy Rewards for Reinforcement Learning,Yuwei Fu,yuwei.fu@mail.mcgill.ca
+Uncertainty-Aware Reward-Free Exploration with General Function Approximation,Quanquan Gu,qgu@cs.ucla.edu
+Evolution of Heuristics: Towards Efficient Automatic Algorithm Design Using Large Language Model,Qingfu Zhang,qingfu.zhang@cityu.edu.hk
+Toward Availability Attacks in 3D Point Clouds,Xiao-Shan Gao,xgao@mmrc.iss.ac.cn
+Parameter-Efficient Fine-Tuning with Controls,Qianxiao Li,Qianxiao@nus.edu.sg
+Accelerating Iterative Retrieval-augmented Language Model Serving with Speculation,Zhihao Zhang,zhihaoz3@cs.cmu.edu
+Purifying Quantization-conditioned Backdoors via Layer-wise Activation Correction with Distribution Approximation,Yiming Li,liyiming.tech@gmail.com
+Self-cognitive Denoising in the Presence of Multiple Noisy Label Sources,Jun Zhou,jun.zhoujun@antgroup.com
+TSLANet: Rethinking Transformers for Time Series Representation Learning,Min Wu,wumin@i2r.a-star.edu.sg
+Interacting Diffusion Processes for Event Sequence Forecasting,Mai Zeng,mai.zeng@mail.mcgill.ca
+Understanding Unimodal Bias in Multimodal Deep Linear Networks,Yedi Zhang,yedi@gatsby.ucl.ac.uk
+Learning Iterative Reasoning through Energy Diffusion,Yilun Du,yilundu@mit.edu
+How Well Can LLMs Negotiate? NegotiationArena Platform and Analysis,James Zou,jamesz@stanford.edu
+Implicit Bias of AdamW: $\ell_\infty$-Norm Constrained Optimization,Shuo Xie,shuox@ttic.edu
+Beyond Point Prediction: Score Matching-based Pseudolikelihood Estimation of Neural Marked Spatio-Temporal Point Process,Zichong Li,zichongli@gatech.edu
+Implicit Compressibility of Overparametrized Neural Networks Trained with Heavy-Tailed SGD,Yijun Wan,yijun.wan@hotmail.com
+Meta Evidential Transformer for Few-Shot Open-Set Recognition,Qi Yu,qi.yu@rit.edu
+Probabilistic Conceptual Explainers: Trustworthy Conceptual Explanations for Vision Foundation Models,Hengyi Wang,hengyi.wang@rutgers.edu
+A Fine-grained Analysis of Fitted Q-evaluation: Beyond Parametric Models,Zhengling Qi,qizhengling@email.gwu.edu
+Generalized Neural Collapse for a Large Number of Classes,Chong You and Zhihui Zhu,cyou@google.com and zhu.3440@osu.edu
+Reprompting: Automated Chain-of-Thought Prompt Inference Through Gibbs Sampling,Weijia Xu,weijiaxu@microsoft.com
+Mollification Effects of Policy Gradient Methods,Tao Wang,taw003@ucsd.edu
+StyDeSty: Min-Max Stylization and Destylization for Single Domain Generalization,Xinchao Wang,xinchao@nus.edu.sg
+TroVE: Inducing Verifiable and Efficient Toolboxes for Solving Programmatic Tasks,Zora Zhiruo Wang,zhiruow@cs.cmu.edu
+Constrained Exploration via Reflected Replica Exchange Stochastic Gradient Langevin Dynamics,Wei Deng,weideng056@gmail.com
+Evaluating Quantized Large Language Models,Xuefei Ning,foxdoraame@gmail.com
+Unveiling and Harnessing Hidden Attention Sinks: Enhancing Large Language Models without Training through Attention Calibration,Yingyan (Celine) Lin,celine.lin@gatech.edu
+Enhancing Sufficient Dimension Reduction via Hellinger Correlation,Jun Song,junsong@korea.ac.kr
+Characterizing Overfitting in Kernel Ridgeless Regression Through the Eigenspectrum,Tin Sum Cheng,tinsum.cheng@unibas.ch
+Sparsest Models Elude Pruning: An Exposé of Pruning’s Current Capabilities,Stephen Zhang,stephenn.zhang@mail.utoronto.ca
+Optimal Kernel Choice for Score Function-based Causal Discovery,Mingming Gong,mingming.gong@unimelb.edu.au
+"Mastering Text-to-Image Diffusion: Recaptioning, Planning, and Generating with Multimodal LLMs",Ling Yang,yangling0818@163.com
+Collective Certified Robustness against Graph Injection Attacks,Kai Zhou,kaizhou@polyu.edu.hk
+Stability and Generalization for Stochastic Recursive Momentum-based Algorithms for (Strongly-)Convex One to $K$-Level Stochastic Optimizations,X. Li,xli82@tulane.edu
+Dynamic Evaluation of Large Language Models by Meta Probing Agents,Kaijie Zhu,kaijiezhu11@gmail.com
+Faster Adaptive Decentralized Learning Algorithms,Feihu Huang,huangfeihu2018@gmail.com
+Benign Overfitting in Adversarial Training of Neural Networks,Yunjuan Wang,ywang509@jhu.edu
+Recovering Labels from Local Updates in Federated Learning,Huancheng Chen,huanchengch@utexas.edu
+Modeling Language Tokens as Functionals of Semantic Fields,Shuhui Wang,wangshuhui@ict.ac.cn
+Defense against Model Extraction Attack by Bayesian Active Watermarking,Zhenyi Wang,zwang169@umd.edu
+MobileLLM: Optimizing Sub-billion Parameter Language Models for On-Device Use Cases,Zechun Liu,zechunliu@meta.com
+Accelerated Algorithms for Constrained Nonconvex-Nonconcave Min-Max Optimization and Comonotone Inclusion,Yang Cai,"yang,cai@yale.edu"
+Exploring the Enigma of Neural Dynamics Through A Scattering-Transform Mixer Landscape for Riemannian Manifold,Guorong Wu,grwu@med.unc.edu
+HALC: Object Hallucination Reduction via Adaptive Focal-Contrast Decoding,"Zhaorun Chen, Zhuokai Zhao, Bo Li","{zhaorun, zhuokai,
+bol}@uchicago.edu"
+Position: Video as the New Language for Real-World Decision Making,Sherry Yang,sherryy@ {google.com }{berkeley.edu }
+Position: Graph Foundation Models Are Already Here,Haitao Mao,haitaoma@msu.edu
+Benign Overfitting in Two-Layer ReLU Convolutional Neural Networks for XOR Data,Yuan Cao,yuancao@hku.hk
+Differentially Private Worst-group Risk Minimization,Xinyu Zhou,zhou.3542@buckeyemail.osu.edu
+KnowFormer: Revisiting Transformers for Knowledge Graph Reasoning,Junnan Liu,to.liujn@outlook.com
+Practical Hamiltonian Monte Carlo on Riemannian Manifolds via Relativity Theory,Kai Xu,xuk@ibm.com
+Feedback Loops With Language Models Drive In-Context Reward Hacking,Alexander Pan,aypan.17@berkeley.edu
+Compute Better Spent: Replacing Dense Layers with Structured Matrices,Shikai Qiu,sq2129@nyu.edu
+Libra: Building Decoupled Vision System on Large Language Models,Changsheng Xu,csxu@nlpr.ia.ac.cn
+Entropy-Reinforced Planning with Large Language Models for Drug Discovery,Xuefeng Liu,xuefeng@uchicago.edu
+How Interpretable Are Interpretable Graph Neural Networks?,Yatao Bian,yatao.bian@gmail.com
+An Image is Worth Multiple Words: Discovering Object Level Concepts using Multi-Concept Prompt Learning,Chen Jin,chen.jin@astrazeneca.com
+Ranking-based Client Imitation Selection for Efficient Federated Learning,Li Li,llili@um.edu.mo
+Towards General Neural Surrogate Solvers with Specialized Neural Accelerators,Jonathan Fan,jonfan@Stanford.edu
+How Language Model Hallucinations Can Snowball,Muru Zhang,nanami17@cs.washington.edu
+FightLadder: A Benchmark for Competitive Multi-Agent Reinforcement Learning,Wenzhe Li,wenzhe.li@princeton.edu
+"CRUXEval: A Benchmark for Code Reasoning, Understanding and Execution",Alex Gu,gua@mit.edu
+Intersectional Unfairness Discovery,Boyu Wang,bwang@csd.uwo.ca
+On Discrete Prompt Optimization for Diffusion Models,Boqing Gong,bgong@google.com
+Retrieval Across Any Domains via Large-scale Pre-trained Model,Cheng Deng,chdeng.xd@gmail.com
+Can Implicit Bias Imply Adversarial Robustness?,Hancheng Min,hanchmin@seas.upenn.edu
+Constrained Reinforcement Learning Under Model Mismatch,Shaofeng Zou,szou3@buffalo.edu
+LangCell: Language-Cell Pre-training for Cell Identity Understanding,Suyuan Zhao,sxdtzsy@gmail.com
+A Doubly Recursive Stochastic Compositional Gradient Descent Method for Federated Multi-Level Compositional Optimization,Hongchang Gao,hongchang.gao@temple.edu
+Iterative Regularized Policy Optimization with Imperfect Demonstrations,Dawei Feng,davyfeng.c@qq.com
+Rich-Observation Reinforcement Learning with Continuous Latent Dynamics,Yuda Song,yudas@cs.cmu.edu
+Fast Co-Training under Weak Dependence via Stream-Based Active Learning,Mingchen Ma,mingchen@cs.wisc.edu
+Stealthy Imitation: Reward-guided Environment-free Policy Stealing,Zhixiong Zhuang,zhixiong.zhuang@bosch.com
+Position: Towards Implicit Prompt For Text-To-Image Models,Kaipeng Zhang,zhangkaipeng@pjlab.org.cn
+Receptive Fields As Experts in Convolutional Neural Architectures,Xinchao Wang,xinchao@nus.edu.sg
+EiG-Search: Generating Edge-Induced Subgraphs for GNN Explanation in Linear Time,Shengyao Lu,shengyao@ualberta.ca
+LCA-on-the-Line: Benchmarking Out of Distribution Generalization with Class Taxonomies,Jia Shi,jiashi@alumni.cmu.edu
+A Field Guide for Pacing Budget and ROS Constraints,Di Wang,wadi@google.com
+Towards Unified Multi-granularity Text Detection with Interactive Attention,Chengquan Zhang,zhangchengquan@baidu.com
+Deep Regression Representation Learning with Topology,Shihao Zhang,zhang.shihao@u.nus.edu
+The Emergence of Reproducibility and Consistency in Diffusion Models,Huijie Zhang,huijiezh@umich.edu
+Out-of-Distribution Detection via Deep Multi-Comprehension Ensemble,Xiang Chen,xchen26@gmu.edu
+How Do Nonlinear Transformers Learn and Generalize in In-Context Learning?,Hongkang Li,lih35@rpi.edu
+Activation-Descent Regularization for Input Optimization of ReLU Networks,Hongzhan Yu,hoy021@ucsd.edu
+Graph Adversarial Diffusion Convolution,Songtao Liu,skl5761@psu.edu
+Deeper or Wider: A Perspective from Optimal Generalization Error with Sobolev Loss,Yahong Yang,yxy5498@psu.edu
+A General Framework for Sequential Decision-Making under Adaptivity Constraints,Nuoya Xiong,nuoyaxiong@gmail.com
+A Neural-Guided Dynamic Symbolic Network for Exploring Mathematical Expressions from Data,Weijun Li,wjli@semi.ac.cn
+Pessimism Meets Risk: Risk-Sensitive Offline Reinforcement Learning,Shuang Qiu,masqiu@ust.hk
+Reducing Fine-Tuning Memory Overhead by Approximate and Memory-Sharing Backpropagation,Jun Xu,nankaimathxujun@gmail.com
+Riemannian Preconditioned LoRA for Fine-Tuning Foundation Models,Fangzhao Zhang,zfzhao@stanford.edu
+Effects of Exponential Gaussian Distribution on (Double Sampling) Randomized Smoothing,Shu,shuyw21@mails.tsinghua.edu.com
+Total Variation Floodgate for Variable Importance Inference in Classification,Wenshuo Wang,wenshuowang1997@gmail.com
+Provable Privacy with Non-Private Pre-Processing,Yaxi Hu,yaxi.hu@tuebingen.mpg.de
+Accelerated Policy Gradient for s-rectangular Robust MDPs with Large State Spaces,Ziyi Chen,zc286@umd.edu
+Revisiting the Role of Language Priors in Vision-Language Models,Zhiqiu Lin,zhiqiul@andrew.cmu.edu
+Improving Sharpness-Aware Minimization by Lookahead,Runsheng Yu,runshengyu@gmail.com
+MFTN: A Multi-scale Feature Transfer Network Based on IMatchFormer for Hyperspectral Image Super-Resolution,Yong Yang,greatyangy@126.com
+Prototypical Transformer As Unified Motion Learners,Zhiqiang Tao,zxtics@rit.edu
+Image Clustering with External Guidance,Xi Peng,pengx.gm@gmail.com
+Identifiability Matters: Revealing the Hidden Recoverable Condition in Unbiased Learning to Rank,Chenghao Liu,chenghao.liu@salesforce.com
+Towards AutoAI: Optimizing a Machine Learning System with Black-box and Differentiable Components,Zhiliang Chen,chenzhiliang@u.nus.edu
+From Coarse to Fine: Enable Comprehensive Graph Self-supervised Learning with Multi-granular Semantic Ensemble,Qianlong Wen,qwen@nd.edu
+Prometheus: Out-of-distribution Fluid Dynamics Modeling with Disentangled Graph ODE,Xiao Luo,xiaoluo@cs.ucla.edu
+Position: Building Guardrails for Large Language Models Requires Systematic Design,Xiaowei Huang,xiaowei.huang@liverpool.ac.uk
+Robust Multi-Task Learning with Excess Risks,Yifei He,yifeihe3@illinois.edu
+Neighboring Perturbations of Knowledge Editing on Large Language Models,Jia-Chen Gu,gujc@ucla.edu
+"Accelerating Convergence of Score-Based Diffusion Models, Provably",Yuxin Chen,yuxinc@wharton.upenn.edu
+Leverage Class-Specific Accuracy to Guide Data Generation for Improving Image Classification,Pengtao Xie,p1xie@ucsd.edu
+Premier-TACO is a Few-Shot Policy Learner: Pretraining Multitask Representation via Temporal Action-Driven Contrastive Loss,Ruijie Zheng,rzheng12@umd.edu
+UPAM: Unified Prompt Attack in Text-to-Image Generation Models Against Both Textual Filters and Visual Checkers,Jun Liu,ljchangyu@hotmail.com
+A Tale of Tails: Model Collapse as a Change of Scaling Laws,Yunzhen Feng,yf2231@nyu.edu
+Inferring Dynamic Networks from Marginals with Iterative Proportional Fitting,Serina Chang,serinac@stanford.edu
+Causally Motivated Personalized Federated Invariant Learning with Shortcut-Averse Information-Theoretic Regularization,Song Guo,songguo@cse.ust.hk
+CKGConv: General Graph Convolution with Continuous Kernels,Liheng Ma,liheng.ma@mail.mcgill.ca
+MathScale: Scaling Instruction Tuning for Mathematical Reasoning,Xingxing Zhang,xingxing.zhang@microsoft.com
+Path-Guided Particle-based Sampling,Mingzhou Fan,mzfan@tamu.edu
+Improving Group Robustness on Spurious Correlation Requires Preciser Group Inference,Difan Zou,dzou@cs.hku.hk
+QUEST: Query-Aware Sparsity for Efficient Long-Context LLM Inference,Song Han,songhan@mit.edu
+KIVI: A Tuning-Free Asymmetric 2bit Quantization for KV Cache,Zirui Liu,zl105@rice.edu
+Debiased Distribution Compression,Lingxiao Li,lingxiao@mit.edu
+LSEnet: Lorentz Structural Entropy Neural Network for Deep Graph Clustering,Li Sun,ccesunli@ncepu.edu
+Switchable Decision: Dynamic Neural Generation Networks,Shujian Zhang,szhang19@utexas.edu
+Federated Representation Learning in the Under-Parameterized Regime,Jing Yang,yangjing@psu.edu
+Collaborative Heterogeneous Causal Inference Beyond Meta-analysis,Tianyu Guo,tianyu_guo@berkeley.edu
+Successor Features for Efficient Multi-Subject Controlled Text Generation,Meng Cao,meng.cao@mail.mcgill.ca
+VideoPoet: A Large Language Model for Zero-Shot Video Generation,Lijun Yu,lijuny@google.com
+Differentially Private Synthetic Data via Foundation Model APIs 2: Text,Chulin Xie,chulinx2@illinois.edu
+"eCeLLM: Generalizing Large Language Models for E-commerce from Large-scale, High-quality Instruction Data",Xia Ning,ning.104@osu.edu
+Adaptive Feature Selection for No-Reference Image Quality Assessment by Mitigating Semantic Noise Sensitivity,Yan Zhang,bzhy986@gmail.com
+Stacking Deep Set Networks and Pooling by Quantiles,Zhuojun Chen,georgechen@astri.org
+Hierarchical Neural Operator Transformer with Learnable Frequency-aware Loss Prior for Arbitrary-scale Super-resolution,Xihaier Luo,xluo@bnl.gov
+FAFE: Immune Complex Modeling with Geodesic Distance Loss on Noisy Group Frames,Ruidong Wu,ruidong@helixon.com
+Tag-LLM: Repurposing General-Purpose LLMs for Specialized Domains,Junhong Shen,junhongs@andrew.cmu.edu
+DFA-RAG: Conversational Semantic Router for Large Language Model with Definite Finite Automaton,Yiyou Sun,sunyiyou@nec-labs.com
+Learning Causal Domain-Invariant Temporal Dynamics for Few-Shot Action Recognition,Donglai Wei,weidf@bc.edu
+Machine Vision Therapy: Multimodal Large Language Models Can Enhance Visual Robustness via Denoising In-Context Learning,Tongliang Liu,tongliang.liu@sydney.edu.au
+"Various Lengths, Constant Speed: Efficient Language Modeling with Lightning Attention",Yiran Zhong,zhongyiran@gmail.com
+$\texttt{MoE-RBench}$: Towards Building Reliable Language Models with Sparse Mixture-of-Experts,Yu Cheng,chengyu@cse.cuhk.edu.hk
+Theoretical insights for diffusion guidance: A case study for Gaussian mixture models,Yuchen Wu,wuyc14@wharton.upenn.edu
+Sequential Asynchronous Action Coordination in Multi-Agent Systems: A Stackelberg Decision Transformer Approach,Li,lijuan.li@ia.ac.cn
+Bottleneck-Minimal Indexing for Generative Document Retrieval,Xin Du,duxin@aoni.waseda.jp
+"Reason for Future, Act for Now: A Principled Architecture for Autonomous LLM Agents",Zhihan Liu,ZhihanLiu2027@u.northwestern.edu
+A Sparsity Principle for Partially Observable Causal Representation Learning,Danru Xu,d.xu3@uva.nl
+Unifying Image Processing as Visual Prompting Question Answering,Chao Dong,chao.dong@siat.ac.cn
+Optimistic Multi-Agent Policy Gradient,Wenshuai Zhao,wenshuai.zhao@aalto.fi
+"I/O Complexity of Attention, or How Optimal is FlashAttention?",Christopher Ye,czye@ucsd.edu
+Instruction Tuning for Secure Code Generation,Jingxuan He,jingxuan.he@inf.ethz.ch
+LaMAGIC: Language-Model-based Topology Generation for Analog Integrated Circuits,Chen-Chia Chang,chenchia.chang@duke.edu
+"Improving Prototypical Visual Explanations with Reward Reweighing, Reselection, and Retraining",Aaron J. Li,jiaxun li@g.harvard.edu
+Balancing Feature Similarity and Label Variability for Optimal Size-Aware One-shot Subset Selection,Xumin Liu,xumin.liu@rit.edu
+Unraveling the Impact of Heterophilic Structures on Graph Positive-Unlabeled Learning,Tongliang Liu,tongliang.liu@sydney.edu.au
+Random Scaling and Momentum for Non-smooth Non-convex Optimization,Qinzi Zhang,qinziz@bu.edu
+LoCoCo: Dropping In Convolutions for Long Context Compression,Ruisi Cai,ruisi.cai@utexas.edu
+Enhancing Vision Transformer: Amplifying Non-Linearity in Feedforward Network Module,Yixing Xu,yixing.xu@amd.com
+Geometry-Calibrated DRO: Combating Over-Pessimism with Free Energy Implications,Jiashuo Liu,liujiashuo77@gmail.com
+A Federated Stochastic Multi-level Compositional Minimax Algorithm for Deep AUC Maximization,Hongchang Gao,hongchang.gao@temple.edu
+Provable Representation with Efficient Planning for Partially Observable Reinforcement Learning,Bo Dai,bodai@google.com
+ReDiffuser: Reliable Decision-Making Using a Diffuser with Confidence Estimation,Yu Liu,liuyu77360132@126.com
+Liouville Flow Importance Sampler,Yifeng Tian,yifengtian@lanl.gov
+LongRoPE: Extending LLM Context Window Beyond 2 Million Tokens,Li Lyna Zhang,lzhani@microsoft.com
+Counterfactual Image Editing,Yushu Pan,yushupan@cs.columbia.edu
+Compact Optimality Verification for Optimization Proxies,Wenbo Chen,wenbo.chen@gatech.edu
+Pragmatic Feature Preferences: Learning Reward-Relevant Preferences from Human Input,Andi Peng,andipeng@mit.edu
+Diffusion Model-Augmented Behavioral Cloning,Shang-Fu Chen,f07942144@ntu.edu.tw
+Sparse Cocktail: Every Sparse Pattern Every Sparse Ratio All At Once,Zhangheng Li,zoharli@utexas.edu
+In-Context Principle Learning from Mistakes,Tianjun Zhang,tianjunz@berkeley.edu
+Bootstrapping Fisher Market Equilibrium and First-Price Pacing Equilibrium,Luofeng Liao,ll3530@columbia.edu
+Medusa: Simple LLM Inference Acceleration Framework with Multiple Decoding Heads,Tianle Cai,tianle.cai@princeton.edu
+InstructRetro: Instruction Tuning post Retrieval-Augmented Pretraining,Boxin Wang,boxinw@nvidia.com
+Extending Test-Time Augmentation with Metamorphic Relations for Combinatorial Problems,Yan Cai,yancai@ios.ac.cn
+Prompt-based Visual Alignment for Zero-shot Policy Transfer,Yunji Chen,cyj@ict.ac.cn
+Think Before You Act: Decision Transformers with Working Memory,Jikun Kang,jikun.kang@mail.mcgill.ca
+Robust Universal Adversarial Perturbations,Changming Xu,cxu23@illinois.edu
+Bridging Data Gaps in Diffusion Models with Adversarial Noise-Based Transfer Learning,Chang Xu,c.xu@sydney.edu.au
+Building Socially-Equitable Public Models,Shaolei Ren,sren@ece.ucr.edu
+Diagnosing the Compositional Knowledge of Vision Language Models from a Game-Theoretic View,Ping Luo,pluo@cs.hku.hk
+RigorLLM: Resilient Guardrails for Large Language Models against Undesired Content,Zhuowen Yuan,zhuowen3@illinois.edu
+Lightweight Image Super-Resolution via Flexible Meta Pruning,BYulun Zhang,yulun100@gmail.com
+Diffusive Gibbs Sampling,Wenlin Chen,wc337@cam.ac.uk
+DPZero: Private Fine-Tuning of Language Models without Backpropagation,Liang Zhang,liang.zhang@inf.ethz.ch
+Bayesian Power Steering: An Effective Approach for Domain Adaptation of Diffusion Models,Ting Li,tingeric.li@polyu.edu.hk
+Rewards-in-Context: Multi-objective Alignment of Foundation Models with Dynamic Preference Adjustment,Rui Yang,yangrui.thu2015@gmail.com
+Multi-Fidelity Residual Neural Processes for Scalable Surrogate Modeling,Rose Yu,roseyu@ucsd.edu
+Potential Based Diffusion Motion Planning,Yunhao Luo,yluo73@cs.brown.edu
+Exploring the Complexity of Deep Neural Networks through Functional Equivalence,Guohao Shen,guohao.shen@polyu.edu.hk
+Unleashing the Power of Meta-tuning for Few-shot Generalization Through Sparse Interpolated Experts,Shengzhuang Chen,szchen9-c@my.cityu.edu.hk
+Naive Bayes Classifiers over Missing Data: Decision and Poisoning,Song Bian,sbian8@wisc.edu
+Score identity Distillation: Exponentially Fast Distillation of Pretrained Diffusion Models for One-Step Generation,Mingyuan Zhou,mingyuan.zhou@mccombs.utexas.edu
+Efficient Online Set-valued Classification with Bandit Feedback,Zhou Wang,zwang198@binghamton.edu
+Use Your INSTINCT: INSTruction optimization for LLMs usIng Neural bandits Coupled with Transformers,Zhongxiang Dai,daizx@mit.edu
+Learning and Forgetting Unsafe Examples in Large Language Models,Jiachen Zhao,jiachenzhao@umass.edu
+Open Ad Hoc Teamwork with Cooperative Game Theory,Jianhong Wang,jianhong.wang@manchester.ac.uk
+AutoOS: Make Your OS More Powerful by Exploiting Large Language Models,Ling Li,liling@iscas.ac.cn
+Online Resource Allocation with Non-Stationary Customers,Hanzhang Qin,hzqin@nus.edu.sg
+Locally Differentially Private Decentralized Stochastic Bilevel Optimization with Guaranteed Convergence Accuracy,Yongqiang Wang,yongqiw@clemson.edu
+Finite Smoothing Algorithm for High-Dimensional Support Vector Machines and Quantile Regression,Boxiang Wang,boxiangwang@uiowa.edu
+Be Your Own Neighborhood: Detecting Adversarial Examples by the Neighborhood Relations Built on Self-Supervised Learning,Zhiyuan He,zyhe@cse.cuhk.edu.hk
+Position: Social Environment Design Should be Further Developed for AI-based Policy-Making,Edwin Zhang,ezhang@g.harvard.edu
+A Primal-Dual Algorithm for Offline Constrained Reinforcement Learning with Linear MDPs,Kihyuk Hong,kihyukh@umich.edu
+Adaptive-Gradient Policy Optimization: Enhancing Policy Learning in Non-Smooth Differentiable Simulations,Feng Gao,feng.gao220@gmail.com
+DetKDS: Knowledge Distillation Search for Object Detectors,Qifeng Liu,liuqifeng@ust.hk
+Benchmarking Deletion Metrics with the Principled Explanations,Xiaoqian Wang,joywang@purdue.edu
+Time-Series Forecasting for Out-of-Distribution Generalization Using Invariant Learning,Haoxin Liu,hliu763@gatech.edu
+A Provable Decision Rule for Out-of-Distribution Detection,Weiwei Liu,liuweiwei863@gmail.com
+RoboGen: Towards Unleashing Infinite Data for Automated Robot Learning via Generative Simulation,Yufei Wang,yufeiw2@andrew.cmu.edu
+UniAudio: Towards Universal Audio Generation with Large Language Models,Dongchao Yang,dcyang@se.cuhk.edu.hk
+An Explicit Frame Construction for Normalizing 3D Point Clouds,Bao Wang,wangbaonj@gmail.com
+An Information Theoretic Approach to Interaction-Grounded Learning,Xiaoyan Hu,xyhu21@cse.cuhk.edu.hk
+Absolute Policy Optimization: Enhancing Lower Probability Bound of Performance with High Confidence,Zhao,weiyezha@andrew.cmu.edu
+Revisiting Zeroth-Order Optimization for Memory-Efficient LLM Fine-Tuning: A Benchmark,Sijia Liu,liusiji5@msu.edu
+OSN: Infinite Representations of Dynamic 3D Scenes from Monocular Videos,Bo Yang,bo.yang@polyu.edu.hk
+Data Engineering for Scaling Language Models to 128K Context,Yao Fu,yao.fu@ed.ac.uk
+Harnessing the Power of Neural Operators with Automatically Encoded Conservation Laws,Yue Yu,yuy214@lehigh.edu
+PinNet: Pinpoint Instructive Information for Retrieval Augmented Code-to-Text Generation,Han Fu,fuhan.fh@alibaba-inc.com
+Rethinking DP-SGD in Discrete Domain: Exploring Logistic Distribution in the Realm of signSGD,Hyun Jong Yang,hyunyang@postech.ac.kr
+How to Trace Latent Generative Model Generated Images without Artificial Watermark?,Lingjuan Lyu,Lingjuan.Lv@sony.com
+"Causal Bandits: The Pareto Optimal Frontier of Adaptivity, a Reduction to Linear Bandits, and Limitations around Unknown Marginals",Ziyi Liu,kevind.liu@mail.utoronto.ca
+Configurable Mirror Descent: Towards a Unification of Decision Making,Xinrun Wang,xrwang@smu.edu.sg
+Collaborative Learning with Different Labeling Functions,Yuyang Deng,yzd82@psu.edu
+Convergence of Online Learning Algorithm for a Mixture of Multiple Linear Regressions,Zhixin Liu,lzx@amss.ac.cn
+Irregular Multivariate Time Series Forecasting: A Transformable Patching Graph Neural Networks Approach,Hao Liu,liuh@ust.hk
+ELF: Encoding Speaker-Specific Latent Speech Feature for Speech Synthesis,Jungil Kong,jik876@sktelecom.com
+Explain Temporal Black-Box Models via Functional Decomposition,Linxiao Yang,linxiao.ylx@alibaba-inc.com
+Do Transformer World Models Give Better Policy Gradients?,Michel Ma,michel.ma@mila.quebec
+Connect Later: Improving Fine-tuning for Robustness with Targeted Augmentations,Helen Qu,helenqu@sas.upenn.edu
+On the Convergence of Projected Bures-Wasserstein Gradient Descent under Euclidean Strong Convexity,Zhengyuan Zhou,zhengyuanzhou24@gmail.com
+Latent Optimal Paths by Gumbel Propagation for Variational Bayesian Dynamic Programming,Xinlei Niu,xinlei.niu@anu.edu.au
+Non-parametric Online Change Point Detection on Riemannian Manifolds,Xiuheng Wang,xiuheng.wang@unice.fr
+Towards Neural Architecture Search through Hierarchical Generative Modeling,Hongkai Wen,hongkai.wen@warwick.ac.uk
+Improved Bounds for Pure Private Agnostic Learning: Item-Level and User-Level Privacy,Peng Ye,pyeac@connect.ust.hk
+Auctionformer: A Unified Deep Learning Algorithm for Solving Equilibrium Strategies in Auction Games,Ziqian Chen,eric.czq@alibaba-inc.com
+Towards Realistic Model Selection for Semi-supervised Learning,Liu,tongliang.liu@sydney.edu.au
+Self-Consistency Training for Density-Functional-Theory Hamiltonian Prediction,Chang Liu,changliu@microsoft.com
+Agnostic Interactive Imitation Learning: New Theory and Practical Algorithms,Yichen Li,yichenl@arizona.edu
+Two Heads Are Better Than One: Boosting Graph Sparse Training via Semantic and Topological Awareness,Kun Wang,wk520529@mail.ustc.edu.cu
+Breaking the Barrier: Enhanced Utility and Robustness in Smoothed DRL Agents,Chung-En Sun,cesun@ucsd.edu
+Why Larger Language Models Do In-context Learning Differently?,"Zhenmei Shi, Yingyu Liang","zhmeishi,
+yliang@cs.wisc.edu, yingyul@hku.hk"
+Gradient-based Visual Explanation for Transformer-based CLIP,Chenyang Zhao,chenyzhao9-c@my.cityu.edu.hk
+GeoReasoner: Geo-localization with Reasoning in Street Views using a Large Vision-Language Model,Bingchuan Jiang,jbc021@163.com
+Iterative Data Smoothing: Mitigating Reward Overfitting and Overoptimization in RLHF,Banghua Zhu,banghua@berkeley.edu
+Audio Flamingo: A Novel Audio Language Model with Few-Shot Learning and Dialogue Abilities,Zhifeng Kong,zkong@nvidia.com
+FedREDefense: Defending against Model Poisoning Attacks for Federated Learning using Model Update Reconstruction Error,Yueqi Xie,yxieay@connect.ust.hk
+Distilling Morphology-Conditioned Hypernetworks for Efficient Universal Morphology Control,Zheng Xiong,zheng.xiong@cs.ox.ac.uk
+Conditional Common Entropy for Instrumental Variable Testing and Partial Identification,Ziwei Jiang,jiang622@purdue.edu
+Exploring the LLM Journey from Cognition to Expression with Linear Representations,Dong Yan,sproblvem@gmail.com
+"Finite Volume Features, Global Geometry Representations, and Residual Training for Deep Learning-based CFD Simulation",Adams Wai Kin Kong,adamskong@ntu.edu.sg
+Enhancing Implicit Shape Generators Using Topological Regularizations,Liyan Chen,liyanc@cs.utexas.edu
+Enforcing Constraints in RNA Secondary Structure Predictions: A Post-Processing Framework Based on the Assignment Problem,Mingeun Kang,minkang@spidercore.io
+Risk-Sensitive Reward-Free Reinforcement Learning with CVaR,Xinyi Ni,xni@ucdavis.edu
+"Bounding the Excess Risk for Linear Models Trained on Marginal-Preserving, Differentially-Private, Synthetic Data",Yvonne Zhou,skyzhou@umd.edu
+Stability Evaluation through Distributional Perturbation Analysis,Jiajin Li,jiajinli@stanford.edu
+Network Tight Community Detection,Huimin Cheng,huimin23@bu.edu
+Parameter-Efficient Fine-Tuning with Discrete Fourier Transform,Jia Li,jialee@ust.hk
+Magicoder: Empowering Code Generation with OSS-Instruct,Yuxiang Wei,ywei40@illinois.edu
+CW Complex Hypothesis for Image Data,Yi Wang,ywang261@jhu.edu
+Principled Penalty-based Methods for Bilevel Reinforcement Learning and RLHF,Han Shen,shenh5@rpi.edu
+On the Last-Iterate Convergence of Shuffling Gradient Methods,Zijian Liu,zl3067@stern.nyu.edu
+FedCal: Achieving Local and Global Calibration in Federated Learning via Aggregated Parameterized Scaler,Han Yu,han.yu@ntu.edu.sg
+LeaPformer: Enabling Linear Transformers for Autoregressive and Simultaneous Tasks via Learned Proportions,Lizhong Chen,chenliz@oregonstate.edu
+Generative Marginalization Models,Sulin Liu,sulinl@princeton.edu
+Pseudo-Calibration: Improving Predictive Uncertainty Estimation in Unsupervised Domain Adaptation,Dapeng Hu,lhxxhb15@gmail.com
+Probability Distribution of Hypervolume Improvement in Bi-objective Bayesian Optimization,Kaifeng Yang,kaifeng.yang@fh-hagenberg.at
+Realistic Unsupervised CLIP Fine-tuning with Universal Entropy Optimization,Jian Liang,liangjian92@gmail.com
+Structured Inverse-Free Natural Gradient Descent: Memory-Efficient & Numerically-Stable KFAC,Wu Lin,yorker.lin@gmail.com
+Linear Alignment: A Closed-form Solution for Aligning Human Preferences without Tuning and Feedback,Songyang Gao,gaosongyang@pjlab.org.cn
+On Gradient-like Explanation under a Black-box Setting: When Black-box Explanations Become as Good as White-box,Yi Cai,yi.cai@fu-berlin.de
+RL-VLM-F: Reinforcement Learning from Vision Language Foundation Model Feedback,Yufei Wang,yufeiw2@andrew.cmu.edu
+Supervised Matrix Factorization: Local Landscape Analysis and Applications,Hanbaek Lyu,hlyu@math.wisc.edu
+Unveiling the Cycloid Trajectory of EM Iterations in Mixed Linear Regression,Zhankun Luo,luo333@purdue.edu
+Principled Preferential Bayesian Optimization,Yuning Jiang,yuning.jiang@ieee.org
+Sample Average Approximation for Conditional Stochastic Optimization with Dependent Data,Linglong Kong,lkong@ualberta.ca
+CasCast: Skillful High-resolution Precipitation Nowcasting via Cascaded Modelling,Lei Bai,baisanshi@gmail.com
+"How Universal Polynomial Bases Enhance Spectral Graph Neural Networks: Heterophily, Over-smoothing, and Over-squashing",Keke Huang,kkhuang@nus.edu.sg
+Identification and Estimation for Nonignorable Missing Data: A Data Fusion Approach,Zixiao Wang,zwang383@jh.edu
+"NExT-Chat: An LMM for Chat, Detection and Segmentation",Ao Zhang,aozhang@u.nus.edu
+Sampling is as easy as keeping the consistency: convergence guarantee for Consistency Models,Junlong Lyu,lyujunlong@huawei.com
+MorphGrower: A Synchronized Layer-by-layer Growing Approach for Plausible Neuronal Morphology Generation,Yimin Wang,ywang@gdiist.cn
+Improving Sample Efficiency of Model-Free Algorithms for Zero-Sum Markov Games,Songtao Feng,sfeng1@ufl.edu
+Few-Shot Character Understanding in Movies as an Assessment to Meta-Learning of Theory-of-Mind,Mo Yu,moyumyu@global.tencent.com
+MagicLens: Self-Supervised Image Retrieval with Open-Ended Instructions,Kai Zhang,zhang.13253@osu.edu
+OSSCAR: One-Shot Structured Pruning in Vision and Language Models with Combinatorial Optimization,Xiang Meng,mengx@mit.edu
+Probabilistic Constrained Reinforcement Learning with Formal Interpretability,Yanran Wang,yanran.wang.20@imperial.ac.uk
+Discounted Adaptive Online Learning: Towards Better Regularization,Zhiyu Zhang,zhiyuz@seas.harvard.edu
+Smoothing Proximal Gradient Methods for Nonsmooth Sparsity Constrained Optimization: Optimality Conditions and Global Convergence,Ganzhao Yuan,yuangzh@pcl.ac.cn
+Minimally Modifying a Markov Game to Achieve Any Nash Equilibrium and Value,Young Wu,yw@cs.wisc.edu
+Zero-Shot ECG Classification with Multimodal Learning and Test-time Clinical Knowledge Enhancement,Che Liu,che.liu21@imperial.ac.uk
+MC-GTA: Metric-Constrained Model-Based Clustering using Goodness-of-fit Tests with Autocorrelations,Zhangyu Wang,zhangyuwang@ucsb.edu
+Ditto: Quantization-aware Secure Inference of Transformers upon MPC,Haoqi Wu,haoqi.whq@antgroup.com
+Efficient Pareto Manifold Learning with Low-Rank Structure,Weiyu Chen,wchenbx@cse.ust.hk
+Reward Shaping for Reinforcement Learning with An Assistant Reward Agent,Haozhe Ma,haozhe.ma@u.nus.edu
+SurfPro: Functional Protein Design Based on Continuous Surface,Zhenqiao Song,zhenqiaosong@cmu.edu
+Critical windows: non-asymptotic theory for feature emergence in diffusion models,Marvin Li,marvinli@college.harvard.edu
+BayOTIDE: Bayesian Online Multivariate Time Series Imputation with Functional Decomposition,Wen,qingsongedu@gmail.com
+SLAB: Efficient Transformers with Simplified Linear Attention and Progressive Re-parameterized Batch Normalization,Xinghao Chen,xinghao.chen@huawei.com
+Accelerated Policy Gradient: On the Convergence Rates of the Nesterov Momentum for Reinforcement Learning,Yen-Ju Chen,mru.11@nycu.edu.tw
+Transformers Implement Functional Gradient Descent to Learn Non-Linear Functions In Context,Xiang Cheng,x.cheng@berkeley.edu
+Outlier Weighed Layerwise Sparsity (OWL): A Missing Secret Sauce for Pruning LLMs to High Sparsity,Shiwei Liu,shiwei.liu@maths.ox.ac.uk
+Exploiting Human-AI Dependence for Learning to Defer,Lei Feng,feng lei@sutd.edu.sg
+EvoluNet: Advancing Dynamic Non-IID Transfer Learning on Graphs,Dawei Zhou,zhoud@vt.edu
+Toward Adaptive Reasoning in Large Language Models with Thought Rollback,Sijia Chen,sjia.chen@mail.utoronto.ca
+DPN: Decoupling Partition and Navigation for Neural Solvers of Min-max Vehicle Routing Problems,Zhenkun Wang,wangzhenkun90@gmail.com
+Language-guided Skill Learning with Temporal Variational Inference,Haotian Fu,hfu7@cs.brown.edu
+Category-Aware Active Domain Adaptation,Wenxiao Xiao,wenxiaoxiao@brandeis.edu
+ILILT: Implicit Learning of Inverse Lithography Technologies,Haoyu Yang,haoyuy@nvidia.com
+IM-Unpack: Training and Inference with Arbitrarily Low Precision Integers,Zhanpeng Zeng,zzeng38@wisc.edu
+Probabilistic Subgoal Representations for Hierarchical Reinforcement Learning,Vivienne Huiling Wang,vivienne.wang@aalto.fi
+ArCHer: Training Language Model Agents via Hierarchical Multi-Turn RL,Yifei Zhou,yifei zhou@berkeley.edu
+High-Dimensional Kernel Methods under Covariate Shift: Data-Dependent Implicit Regularization,Fanghui Liu,fanghui.liu@warwick.ac.uk
+Watermarks in the Sand: Impossibility of Strong Watermarking for Language Models,Hanlin Zhang,hanlinzhang@g.harvard.edu
+Differentiable Model Scaling using Differentiable Topk,Kai Liu,liukai@pjlab.org.cn
+Self-Infilling Code Generation,Lin Zheng,lzheng2@cs.hku.hk
+Position: TrustLLM: Trustworthiness in Large Language Models,Yue Huang,yhuang37@nd.edu
+Monitoring AI-Modified Content at Scale: A Case Study on the Impact of ChatGPT on AI Conference Peer Reviews,Weixin Liang,wxliang@stanford.edu
+On the Recoverability of Causal Relations from Temporally Aggregated I.I.D. Data,Kun Zhang,kunz1@cmu.edu
+State-Constrained Zero-Sum Differential Games with One-Sided Information,Yi Ren,yiren@asu.edu
+Riemannian coordinate descent algorithms on matrix manifolds,Andi Han,andi.han@riken.jp
+High-Dimensional Bayesian Optimization via Semi-Supervised Learning with Optimized Unlabeled Data Sampling,Peng Li,lip@ucsb.edu
+Batch and match: black-box variational inference with a score-based divergence,Diana Cai,dcai@flatironinstitute.org
+SciBench: Evaluating College-Level Scientific Problem-Solving Abilities of Large Language Models,Xiaoxuan Wang,xw27@cs.ucla.edu
+Decomposing Uncertainty for Large Language Models through Input Clarification Ensembling,Bairu Hou,bairu@ucsb.edu
+What Will My Model Forget? Forecasting Forgotten Examples in Language Model Refinement,Xisen Jin,xisenjin@usc.edu
+A3S: A General Active Clustering Method with Pairwise Constraints,Zheng Wang,wz388779@alibaba-inc.com
+Iterative Preference Learning from Human Feedback: Bridging Theory and Practice for RLHF under KL-constraint,Wei Xiong,wx13@illinois.edu
+Deep Neural Room Acoustics Primitive,Yuhang He,yuhang.he@cs.ox.ac.uk
+A Resilient and Accessible Distribution-Preserving Watermark for Large Language Models,Yihan Wu,ywu42@umd.edu
+Bayesian Adaptation of Network Depth and Width for Continual Learning,Rui Li,rxlics@rit.edu
+Transforming and Combining Rewards for Aligning Large Language Models,Zihao Wang,wangzh@uchicago.edu
+AST-T5: Structure-Aware Pretraining for Code Generation and Understanding,Linyuan Gong,gly@berkeley.edu
+Position: Rethinking Post-Hoc Search-Based Neural Approaches for Solving Large-Scale Traveling Salesman Problems,Jiang Bian,jiang.bian@microsoft.com
+Towards Causal Foundation Model: on Duality between Optimal Balancing and Attention,Jiaqi Zhang,viczhang@mit.edu
+Continuous Treatment Effects with Surrogate Outcomes,Zhenghao Zeng,zhenghaz@andrew.cmu.edu
+Taylor Videos for Action Recognition,Lei Wang,lei.w@anu.edu.au
+Federated Full-Parameter Tuning of Billion-Sized Language Models with Communication Cost under 18 Kilobytes,Yaliang Li,yaliang.li@alibaba-inc.com
+Mean Estimation in the Add-Remove Model of Differential Privacy,Yuyan Wang,wangyy@google.com
+Neural Jump-Diffusion Temporal Point Processes,Chuan Zhou,zhouchuan@amss.ac.cn
+GRATH: Gradual Self-Truthifying for Large Language Models,Weixin Chen,weixinc2@illinois.edu
+Sign is Not a Remedy: Multiset-to-Multiset Message Passing for Learning on Heterophilic Graphs,Langzhang Liang,lazylzliang@gmail.com
+In-context Vectors: Making In Context Learning More Effective and Controllable Through Latent Space Steering,Sheng Liu,shengl@stanford.edu
+Scalable Wasserstein Gradient Flow for Generative Modeling through Unbalanced Optimal Transport,Myungjoo Kang,mkang@snu.ac.kr
+Human vs. Generative AI in Content Creation Competition: Symbiosis or Conflict?,Fan Yao,fy4bc@virginia.edu
+NaturalSpeech 3: Zero-Shot Speech Synthesis with Factorized Codec and Diffusion Models,Xu Tan,xuta@microsoft.com
+Denoising Autoregressive Representation Learning,Yazhe Li,yazhe@google.com
+Generalist Equivariant Transformer Towards 3D Molecular Interaction Learning,Wenbing Huang,hwenbing@126.com
+Understanding Reasoning Ability of Language Models From the Perspective of Reasoning Paths Aggregation,Xinyi Wang,xinyi wang@ucsb.edu
+Equivariant Graph Neural Operator for Modeling 3D Dynamics,Minkai Xu,minkai@cs.stanford.edu
+On Which Nodes Does GCN Fail? Enhancing GCN From the Node Perspective,X. Zhu,seanzhuxf@gmail.com
+Efficient Adaptation in Mixed-Motive Environments via Hierarchical Opponent Modeling and Planning,Xue Feng,fengxue@bigai.ai
+Does Label Smoothing Help Deep Partial Label Learning?,Guandong Xu,Gdxu@eduhk.hk
+Community-Invariant Graph Contrastive Learning,Renhe Jiang,jiangrh@csis.u-tokyo.ac.jp
+Decoding Compressed Trust: Scrutinizing the Trustworthiness of Efficient LLMs Under Compression,Bo Li,bol@uchicago.edu
+Adaptively Learning to Select-Rank in Online Platforms,Ruohan Zhan,rhzhan@ust.hk
+Characteristic Guidance: Non-linear Correction for Diffusion Model at Large Guidance Scale,Candi Zheng,czhengac@connect.ust.hk
+Few-shot Adaptation to Distribution Shifts By Mixing Source and Target Embeddings,Yihao Xue,yihaoxue@g.ucla.edu
+Fast Decision Boundary based Out-of-Distribution Detector,Litian Liu,litianl@mit.edu
+Graph-enhanced Large Language Models in Asynchronous Plan Reasoning,Fangru Lin,fangru.lin@ling-phil.ox.ac.uk
+StrokeNUWA—Tokenizing Strokes for Vector Graphic Synthesis,Nan Duan,nanduan@microsoft.com
+Position: Leverage Foundational Models for Black-Box Optimization,Xingyou Song,xingyousong@google.com
+Learning Adaptive and View-Invariant Vision Transformer for Real-Time UAV Tracking,Shuiwang Li,lishuiwang0721@163.com
+Leveraging Attractor Dynamics in Spatial Navigation for Better Language Parsing,Bo Hong,hongbo@qiyuanlab.com
+MF-CLR: Multi-Frequency Contrastive Learning Representation for Time Series,Jufang Duan,duanjf2@lenovo.com
+Speech Self-Supervised Learning Using Diffusion Model Synthetic Data,Heting Gao,hgao17@illinois.edu
+Interaction-based Retrieval-augmented Diffusion Models for Protein-specific 3D Molecule Generation,Yu Wang,wangy20@pcl.ac.cn
+Conformal Predictions under Markovian Data,Zheng,fzheng@kth.se
+Contrastive Learning for Clinical Outcome Prediction with Partial Data Sources,Meng Xia,mx41@duke.edu
+NDOT: Neuronal Dynamics-based Online Training for Spiking Neural Networks,Huan Xiong,Huan.Xiong@mbzuai.ac.ae
+Image Fusion via Vision-Language Model,Yulun Zhang,yulun100@gmail.com
+Reshape and Adapt for Output Quantization (RAOQ): Quantization-aware Training for In-memory Computing Systems,Bonan Zhang,bonanz@princeton.edu
+Learning Low-dimensional Latent Dynamics from High-dimensional Observations: Non-asymptotics and Lower Bounds,Yuyang Zhang,yuyangzhang@g.harvard.edu
+Riemannian Accelerated Zeroth-order Algorithm: Improved Robustness and Lower Query Complexity,Chang He,ischanghe@gmail.com
+Boundary Exploration for Bayesian Optimization With Unknown Physical Constraints,Yunsheng Tian,yunsheng@csail.mit.edu
+MAGDi: Structured Distillation of Multi-Agent Interaction Graphs Improves Reasoning in Smaller Language Models,Justin Chih-Yao Chen,cyaochen@cs.unc.edu
+EDISON: Enhanced Dictionary-Induced Tensorized Incomplete Multi-View Clustering with Gaussian Error Rank Minimization,Songhe Feng,shfeng@bjtu.edu.edu
+Language Models are Super Mario: Absorbing Abilities from Homologous Models as a Free Lunch,Bowen Yu,yubowen.ybw@alibaba-inc.com
+Differentially Private Bias-Term Fine-tuning of Foundation Models,Zhiqi Bu,zhiqibu@amazon.com
+On Universally Optimal Algorithms for A/B Testing,Po-An Wang,wang9@kth.se
+Inherent Trade-Offs between Diversity and Stability in Multi-Task Benchmarks,Guanhua Zhang,guanhua.zhang@tuebingen.mpg.de
+Momentum for the Win: Collaborative Federated Reinforcement Learning across Heterogeneous Environments,Han Wang,hw2786@columbia.edu
+Symbolic Music Generation with Non-Differentiable Rule Guided Diffusion,Yujia Huang,yjhuang@caltech.edu
+SceneCraft: An LLM Agent for Synthesizing 3D Scenes as Blender Code,Ziniu Hu,acgbull@gmail.com
+Navigating Complexity: Toward Lossless Graph Condensation via Expanding Window Matching,Wei Jin,wei.jin@emory.edu
+Representing Molecules as Random Walks Over Interpretable Grammars,Michael Sun,msun415@csail.mit.edu
+Quasi-Monte Carlo Features for Kernel Approximation,Zhen Huang,zh2395@columbia.edu
+Can AI Assistants Know What They Don't Know?,Qinyuan Cheng,chengqy2019@foxmail.com
+SelfIE: Self-Interpretation of Large Language Model Embeddings,Haozhe Chen,hc3295@columbia.edu
+StackSight: Unveiling WebAssembly through Large Language Models and Neurosymbolic Chain-of-Thought Decompilation,Weihang Wang,weihangw@usc.edu
+Generalized Preference Optimization: A Unified Approach to Offline Alignment,Yunhao Tang,robintyh@google.com
+Q-Probe: A Lightweight Approach to Reward Maximization for Language Models,Kenneth Li,keli@g.harvard.edu
+Exploration-Driven Policy Optimization in RLHF: Theoretical Insights on Efficient Data Utilization,Yihan Du,yihandu@illinois.edu
+From Biased Selective Labels to Pseudo-Labels: An Expectation-Maximization Framework for Learning from Biased Decisions,Trenton Chang,ctrenton@umich.edu
+GaLore: Memory-Efficient LLM Training by Gradient Low-Rank Projection,Jiawei Zhao,jiawei@caltech.edu
+Online Adaptive Anomaly Thresholding with Confidence Sequences,Sophia Sun,shs066@ucsd.edu
+LLM and Simulation as Bilevel Optimizers: A New Paradigm to Advance Physical Scientific Discovery,Pingchuan Ma,pcma@csail.mit.edu
+Rapid Learning without Catastrophic Forgetting in the Morris Water Maze,Raymond L Wang,rlwang@mit.edu
+Block Acceleration Without Momentum: On Optimal Stepsizes of Block Gradient Descent for Least-Squares,Liangzu Peng,lpenn@seas.upenn.edu
+Gated Linear Attention Transformers with Hardware-Efficient Training,Songlin Yang,yangsl66@mit.edu
+"Unified Generation, Reconstruction, and Representation: Generalized Diffusion with Adaptive Latent Encoding-Decoding",Guangyi Liu,guangyiliu.xx@gmail.com
+Causal Customer Churn Analysis with Low-rank Tensor Block Hazard Model,Shu Yang,syang24@ncsu.edu
+Position: What Can Large Language Models Tell Us about Time Series Analysis,Yuxuan Liang,yuxliang@outlook.com
+EvGGS: A Collaborative Learning Framework for Event-based Generalizable Gaussian Splatting,Renjing Xu,renjingxu@ust.hk
+Visual Transformer with Differentiable Channel Selection: An Information Bottleneck Inspired Approach,Yingzhen Yang,yingzhen.yang@asu.edu
+MILP-FBGen: LP/MILP Instance Generation with Feasibility/Boundedness,Wenli Ouyang,ouyangwl1@lenovo.com
+FADAS: Towards Federated Adaptive Asynchronous Optimization,Yujia Wang,yjw5427@psu.edu
+Uniform Memory Retrieval with Larger Capacity for Modern Hopfield Models,Dennis Wu,hibb@northwestern.edu
+Executable Code Actions Elicit Better LLM Agents,Xingyao Wang,xingyao6@illinois.edu
+Catapults in SGD: spikes in the training loss and their impact on generalization through feature learning,Libin Zhu,libinzhu@ucsd.edu
+BetterV: Controlled Verilog Generation with Discriminative Guidance,Bei Yu,byu@cse.cuhk.edu.hk
+MagicPose: Realistic Human Poses and Facial Expressions Retargeting with Identity-aware Diffusion,Di Chang,dichang@usc.edu
+SyCoCa: Symmetrizing Contrastive Captioners with Attentive Masking for Multimodal Alignment,Qingpei Guo,qingpei.gqp@antgroup.com
+BBox-Adapter: Lightweight Adapting for Black-Box Large Language Models,Haotian Sun,haotian.sun@gatech.edu
+Plug-in Performative Optimization,Licong Lin,liconglin@berkeley.edu
+Efficient Precision and Recall Metrics for Assessing Generative Models using Hubness-aware Sampling,Yipeng Qin,qiny16@cardiff.ac.uk
+Conformalized Survival Distributions: A Generic Post-Process to Increase Calibration,Shi-ang Qi,shiang@ualberta.ca
+FedMBridge: Bridgeable Multimodal Federated Learning,Jiayi Chen,jc4td@virginia.edu
+"Position: Measure Dataset Diversity, Don't Just Claim It",Dorothy Zhao,dorothyz@stanford.edu
+Efficient Algorithms for Sum-Of-Minimum Optimization,Ziang Chen,ziang@mit.edu
+Minimizing $f$-Divergences by Interpolating Velocity Fields,Song Liu,song.liu@bristol.ac.uk
+Data-free Distillation of Diffusion Models with Bootstrapping,Gu,jiatao@apple.com
+Position: Foundation Agents as the Paradigm Shift for Decision Making,Junge Zhang,jgzhang@nlpr.ia.ac.cn
+Exploiting Negative Samples: A Catalyst for Cohort Discovery in Healthcare Analytics,Kaiping Zheng,kaiping@comp.nus.edu.sg
+Directly Denoising Diffusion Models,Feng Luo,luofeng@clemson.edu
+Improving SAM Requires Rethinking its Optimization Formulation,Wanyun Xie,wanyun.xie@epfl.ch
+OODRobustBench: a Benchmark and Large-Scale Analysis of Adversarial Robustness under Distribution Shift,Lin Li,lin.3.li@kcl.ac.uk
+ATraDiff: Accelerating Online Reinforcement Learning with Imaginary Trajectories,Qianlan Yang,qianlan2@illinois.edu
+Outlier-Efficient Hopfield Layers for Large Transformer-Based Models,Jerry Yao-Chieh Hu,jhu@u.northwestern.edu
+Prompt-guided Precise Audio Editing with Diffusion Models,Chenxing Li,lichenxing007@gmail.com
+Fewer Truncations Improve Language Modeling,Hantian Ding,dhantian@amazon.com
+BAT: Learning to Reason about Spatial Sounds with Large Language Models,Zhisheng Zheng,zszheng@utexas.edu
+"Monotone, Bi-Lipschitz, and Polyak-Łojasiewicz Networks",Ruigang Wang,ruigang.wang@sydney.edu.au
+Bayesian Knowledge Distillation: A Bayesian Perspective of Distillation with Uncertainty Quantification,Wenxuan Zhong,wenxuan@uga.edu
+When and How Does In-Distribution Label Help Out-of-Distribution Detection?,Yixuan Li,sharonli@cs.wisc.edu
+Efficient Policy Evaluation with Offline Data Informed Behavior Policy Design,Shuze Liu,shuzeliu@virginia.edu
+Provably Neural Active Learning Succeeds via Prioritizing Perplexing Samples,Wei Huang,wei.huang.vr@riken.jp
+Multi-group Learning for Hierarchical Groups,Samuel Deng,samdeng@cs.columbia.edu
+Understanding Stochastic Natural Gradient Variational Inference,Kaiwen Wu,kaiwenwu@seas.upenn.edu
+Which Frequencies do CNNs Need? Emergent Bottleneck Structure in Feature Learning,Yuxiao Wen,yuxiaowen@nyu.edu
+E$^2$GAN: Efficient Training of Efficient GANs for Image-to-Image Translation,Jian Ren,jren@snapchat.com
+DistiLLM: Towards Streamlined Distillation for Large Language Models,Se-Young Yun,yunseyoung@kaist.ac.kr
+MVMoE: Multi-Task Vehicle Routing Solver with Mixture-of-Experts,Yaoxin Wu,y.wu2@tue.nl
+On Hypothesis Transfer Learning of Functional Linear Models,Haotian Lin,hzl435@psu.edu
+What Improves the Generalization of Graph Transformers? A Theoretical Dive into the Self-attention and Positional Encoding,Hongkang Li,lih35@rpi.edu
+Rethinking Data Shapley for Data Selection Tasks: Misleads and Merits,Jiachen T. Wang,tianhaowang@princeton.edu
+Overcoming Data and Model heterogeneities in Decentralized Federated Learning via Synthetic Anchors,Xiaoxiao Li,xiaoxiao.li@ece.ubc.ca
+Adaptive Accompaniment with ReaLchords,Yusong Wu,wu.yusong@mila.quebec
+Distributionally Robust Data Valuation,Zhaoxuan Wu,wu.zhaoxuan@u.nus.edu
+LoRAP: Transformer Sub-Layers Deserve Differentiated Structured Compression for Large Language Models,Yongqiang Tang,yongqiang.tang@ia.ac.cn
+Bounded and Uniform Energy-based Out-of-distribution Detection for Graphs,Bin Liang,bin.liang@cuhk.edu.hk
+GliDe with a CaPE: A Low-Hassle Method to Accelerate Speculative Decoding,Jing Jiang,jingjiang@smu.edu.sg
+Rejuvenating image-GPT as Strong Visual Representation Learners,Cihang Xie,cixie@ucsc.edu
+Learning the Uncertainty Sets of Linear Control Systems via Set Membership: A Non-asymptotic Analysis,Yingying Li,yl101@illinois.edu
+Decoding-time Realignment of Language Models,Tianlin Liu,t.liu@unibas.ch
+Combining Experimental and Historical Data for Policy Evaluation,Hongtu Zhu,htzhu@email.unc.edu
+Completing Visual Objects via Bridging Generation and Segmentation,Xiang Li,xl6@andrew.cmu.edu
+Thermometer: Towards Universal Calibration for Large Language Models,Maohao Shen,maohao@mit.edu
+"Language Agent Tree Search Unifies Reasoning, Acting, and Planning in Language Models",Andy Zhou,andyz3@illinois.edu
+LLM Maybe LongLM: SelfExtend LLM Context Window Without Tuning,Hongye Jin,jhy0410@tamu.edu
+Robustness of Deep Learning for Accelerated MRI: Benefits of Diverse Training Data,Kang Lin,ka.lin@tum.de
+Using Left and Right Brains Together: Towards Vision and Language Planning,Qifeng Chen,cqf@ust.hk
+Interpreting and Improving Diffusion Models from an Optimization Perspective,Chenyang Yuan,chenyang.yuan@tri.global
+ReLU Network with Width $d+\mathcal{O}(1)$ Can Achieve Optimal Approximation Rate,Minghua Chen,minghua.chen@cityu.edu.hk
+Learning Latent Space Hierarchical EBM Diffusion Models,Tian Han,than6@stevens.edu
+VideoPrism: A Foundational Visual Encoder for Video Understanding,Long Zhao,longzh@google.com
+Learning to Explore in POMDPs with Informational Rewards,Annie Xie,anniexie@stanford.edu
+Foundations of Testing for Finite-Sample Causal Discovery,Tom Yan,tyyan@cmu.edu
+A Linear Time and Space Local Point Cloud Geometry Encoder via Vectorized Kernel Mixture (VecKM),Dehao Yuan,dhyuan@umd.edu
+Uniformly Stable Algorithms for Adversarial Training and Beyond,Jiancong Xiao,jcxiao@upenn.edu
+Generating In-Distribution Proxy Graphs for Explaining Graph Neural Networks,Zhuomin Chen,zchen051@fiu.edu
+Mitigating Catastrophic Forgetting in Online Continual Learning by Modeling Previous Task Interrelations via Pareto Optimization,Ying Wei,ying.wei@ntu.edu.sg
+A Theory of Fault-Tolerant Learning,Changlong Wu,wuchangl@hawaii.edu
+InterpreTabNet: Distilling Predictive Signals from Tabular Data by Salient Feature Interpretation,Jacob Si,jacobyhsi@cs.toronto.edu
+On the Origins of Linear Representations in Large Language Models,Yibo Jiang,yiboj@uchicago.edu
+Bridging Model Heterogeneity in Federated Learning via Uncertainty-based Asymmetrical Reciprocity Learning,Fenglong Ma,fenglong@psu.edu
+SF-DQN: Provable Knowledge Transfer using Successor Feature for Deep Reinforcement Learning,Meng Wang,wangm7@rpi.edu
+Subgoal-based Demonstration Learning for Formal Theorem Proving,Xueliang Zhao,xlzhao22@connect.hku.hk
+Towards Optimal Adversarial Robust Q-learning with Bellman Infinity-error,Congying Han,hancy@ucas.ac.cn
+"GPT-4V(ision) is a Generalist Web Agent, if Grounded",Boyuan Zheng,zheng.2372@osu.edu
+An Intrinsic Vector Heat Network,Alexander Gao,awgao@umd.edu
+DisCo-Diff: Enhancing Continuous Diffusion Models with Discrete Latents,Yilun Xu,yilunx@nvidia.com
+Probabilistic Routing for Graph-Based Approximate Nearest Neighbor Search,Kejing Lu,lu@db.is.i.nagoya-u.ac.jp
+Sparse-to-dense Multimodal Image Registration via Multi-Task Learning,Jiayi Ma,jyma2010@gmail.com
+Disguised Copyright Infringement of Latent Diffusion Models,Yiwei Lu,yiwei.lu@uwaterloo.ca
+Sample-Efficient Robust Multi-Agent Reinforcement Learning in the Face of Environmental Uncertainty,Laixi Shi,laixis@caltech.edu
+The Effect of Weight Precision on the Neuron Count in Deep ReLU Networks,Songhua He,songhua0110@gmail.com
+GiLOT: Interpreting Generative Language Models via Optimal Transport,Haoyi Xiong,haoyi.xiong.fr@ieee.org
+Learning from Streaming Data when Users Choose,Jinyan Su,js3673@cornell.edu
+Cluster-Aware Similarity Diffusion for Instance Retrieval,Hantao Yao,hantao.yao@nlpr.ia.ac.cn
+BiLLM: Pushing the Limit of Post-Training Quantization for LLMs,Haotong Qin,haotong.qin@pbl.ee.ethz.ch
+Defining Neural Network Architecture through Polytope Structures of Datasets,Jong Chul Ye,jong.ye@kaist.ac.kr
+Pre-Training Protein Bi-level Representation Through Span Mask Strategy On 3D Protein Chains,Shuqi Lu,lusq@dp.tech
+Provably Efficient Reinforcement Learning for Adversarial Restless Multi-Armed Bandits with Unknown Transitions and Bandit Feedback,Guojun Xiong,guojun.xiong@stonybrook.edu
+On the Emergence of Cross-Task Linearity in Pretraining-Finetuning Paradigm,Bo Zhang,bo.zhangzx@gmail.com
+Transformers Provably Learn Sparse Token Selection While Fully-Connected Nets Cannot,Zixuan Wang,wangzx@princeton.edu
+Multi-Source Conformal Inference Under Distribution Shift,Larry Han,lar.han@northeastern.edu
+An Empirical Study Into What Matters for Calibrating Vision-Language Models,Weijie Tu,weijie.tu@anu.edu.au
+Learning High-Frequency Functions Made Easy with Sinusoidal Positional Encoding,Chuanhao Sun,chuanhao.sun@ed.ac.uk
+Multi-Agent Reinforcement Learning Meets Leaf Sequencing in Radiotherapy,Riqiang Gao,riqiang.gao@siemens-healthineers.com
+Test-Time Model Adaptation with Only Forward Passes,Shuaicheng Niu,shuaicheng.niu@ntu.edu.sg
+BiSHop: Bi-Directional Cellular Learning for Tabular Data with Generalized Sparse Modern Hopfield Model,Chenwei Xu,cxu@northwestern.edu
+InstructZero: Efficient Instruction Optimization for Black-Box Large Language Models,Lichang Chen,bobchen@cs.umd.edu
+"GNNs Also Deserve Editing, and They Need It More Than Once",Shaochen (Henry) Zhong,shaochen.zhong@rice.edu
+Highway Value Iteration Networks,Yuhui Wang,yuhui.wang@kaust.edu.sa
+Contrastive Representation for Data Filtering in Cross-Domain Offline Reinforcement Learning,Chenjia Bai,baichenjia@pjlab.org.cn
+Effective Federated Graph Matching,Yang Zhou,yangzhou@auburn.edu
+A New Theoretical Perspective on Data Heterogeneity in Federated Optimization,Jiayi Wang,jiayi.wang@utah.edu
+Revealing the Dark Secrets of Extremely Large Kernel ConvNets on Robustness,Kaiqi Huang,kaiqi.huang@nlpr.ia.ac.cn
+In-Context Sharpness as Alerts: An Inner Representation Perspective for Hallucination Mitigation,Junxian He,junxianh@cse.ust.hk
+"Balanced Data, Imbalanced Spectra: Unveiling Class Disparities with Spectral Imbalance",Ran Liu,rliu361@gatech.edu
+High-Performance Temporal Reversible Spiking Neural Networks with $\mathcal{O}(L)$ Training Memory and $\mathcal{O}(1)$ Inference Cost,Guoqi Li,guoqi.li@ia.ac.cn
+Fundamental Benefit of Alternating Updates in Minimax Optimization,Chulhee Yun,chulhee.yun@kaist.ac.kr
+Private Heterogeneous Federated Learning Without a Trusted Server Revisited: Error-Optimal and Communication-Efficient Algorithms for Convex Losses,Changyu Gao,changyu.gao@wisc.edu
+Language Models as Semantic Indexers,Bowen Jin,bowenj4@illinois.edu
+APT: Adaptive Pruning and Tuning Pretrained Language Models for Efficient Training and Inference,Bowen Zhao,bowen98@uw.edu
+Projecting Molecules into Synthesizable Chemical Spaces,Shitong Luo,luost26@gmail.com
+Accelerated Speculative Sampling Based on Tree Monte Carlo,Zhengmian Hu,huzhengmian@gmail.com
+Advancing Dynamic Sparse Training by Exploring Optimization Opportunities,Jie Ji,jji@g.clemson.edu
+Coprocessor Actor Critic: A Model-Based Reinforcement Learning Approach For Adaptive Brain Stimulation,Michelle Pan,michellepan@berkeley.edu
+SPHINX-X: Scaling Data and Parameters for a Family of Multi-modal Large Language Models,Peng Gao,gaopeng@pjlab.org.cn
+"A Touch, Vision, and Language Dataset for Multimodal Alignment",Letian Fu,max.fu.letian@berkeley.edu
+"PARDEN, Can You Repeat That? Defending against Jailbreaks via Repetition",Ziyang Zhang,ziyang.zhang@sjc.ox.ac.uk
+ContPhy: Continuum Physical Concept Learning and Reasoning from Videos,Zhenfang Chen,chenzhenfang2013@gmail.com
+MD tree: a model-diagnostic tree grown on loss landscape,Yefan Zhou,yefan.zhou.gr@dartmouth.edu
+Pairwise Alignment Improves Graph Domain Adaptation,Shikun Liu,shikun.liu@gatech.edu
+Asymmetry in Low-Rank Adapters of Foundation Models,Jiacheng Zhu,zjc@mit.edu
+Masked Face Recognition with Generative-to-Discriminative Representations,Yong Li,liyong@iie.ac.cn
+Multi-Factor Adaptive Vision Selection for Egocentric Video Question Answering,Meng Liu,mengliu.sdu@gmail.com
+Empowering Graph Invariance Learning with Deep Spurious Infomax,Tianjun Yao,tianjun.yao@mbzuai.ac.ae
+A Global Geometric Analysis of Maximal Coding Rate Reduction,Peng Wang,peng8wang@gmail.com
+LayerMerge: Neural Network Depth Compression through Layer Pruning and Merging,Hyun Oh Song,hyunoh@snu.ac.kr
+BadPart: Unified Black-box Adversarial Patch Attacks against Pixel-wise Regression Tasks,Zhiyuan Cheng,cheng443@purdue.edu
+Scaling Beyond the GPU Memory Limit for Large Mixture-of-Experts Model Training,Dongsu Han,dhan.ee@kaist.ac.kr
+Conformal prediction for multi-dimensional time series by ellipsoidal sets,Yao Xie,yao.xie@isye.gatech.edu
+Bidirectional Reciprocative Information Communication for Few-Shot Semantic Segmentation,Nian Liu,liunian228@gmail.com
+Fast White-Box Adversarial Streaming Without a Random Oracle,Ying Feng,yingfeng@andrew.cmu.edu
+Integrated Hardware Architecture and Device Placement Search,Irene Wang,irene.wang@gatech.edu
+On Prompt-Driven Safeguarding for Large Language Models,Chujie Zheng,chujiezhengchn@gmail.com
+Get More with LESS: Synthesizing Recurrence with KV Cache Compression for Efficient LLM Inference,Harry Dong,harryd@andrew.cmu.edu
+Fast and Sample Efficient Multi-Task Representation Learning in Stochastic Contextual Bandits,Jiabin Lin,jiabin@iastate.edu
+Amortized Equation Discovery in Hybrid Dynamical Systems,Yongtuo Liu,y.liu6@uva.nl
+Multi-Region Markovian Gaussian Process: An Efficient Method to Discover Directional Communications Across Multiple Brain Regions,Anqi Wu,anqiwu@gatech.edu
+Language Agents with Reinforcement Learning for Strategic Play in the Werewolf Game,Zelai Xu,zelai.eecs@gmail.com
+Flora: Low-Rank Adapters Are Secretly Gradient Compressors,Yongchang Hao,yongcha1@ualberta.ca
+Model Assessment and Selection under Temporal Distribution Shift,Kaizheng Wang,kaizheng.wang@columbia.edu
+UGrid: An Efficient-And-Rigorous Neural Multigrid Solver for Linear PDEs,Xi Han,xihan1@cs.stonybrook.edu
+Gradient Compressed Sensing: A Query-Efficient Gradient Estimator for High-Dimensional Zeroth-Order Optimization,Ruizhong Qiu,rq5@illinois.edu
+Simulation-Based Inference with Quantile Regression,He Jia,hejia@princeton.edu
+Chain of Code: Reasoning with a Language Model-Augmented Code Emulator,Chengshu Li,chengshu@stanford.edu
+Achieving Lossless Gradient Sparsification via Mapping to Alternative Space in Federated Learning,DongJun Han,han762@purdue.edu
+DiffDA: a Diffusion model for weather-scale Data Assimilation,Langwen Huang,langwen.huang@inf.ethz.ch
+Efficient Contrastive Learning for Fast and Accurate Inference on Graphs,Teng Xiao,tengxiao@psu.edu
+Sample-Efficient Multiagent Reinforcement Learning with Reset Replay,Guangyong Chen,gychen@zhejianglab.com
+CompeteAI: Understanding the Competition Dynamics of Large Language Model-based Agents,Jindong Wang,jindong.wang@microsoft.com
+Minimax Optimality of Score-based Diffusion Models: Beyond the Density Lower Bound Assumptions,Kaihong Zhang,kaihong5@illinois.edu
+An Interpretable Evaluation of Entropy-based Novelty of Generative Models,Jingwei Zhang,jwzhang22@cse.cuhk.edu.hk
+Feature Reuse and Scaling: Understanding Transfer Learning with Protein Language Models,Francesca-Zhoufan Li,fzl@caltech.edu
+InterLUDE: Interactions between Labeled and Unlabeled Data to Enhance Semi-Supervised Learning,Zhe Huang,zhe.huang@tufts.edu
+"The Good, The Bad, and Why: Unveiling Emotions in Generative AI",Wang,jindong.wang@microsoft.com
+Improved Communication-Privacy Trade-offs in $L_2$ Mean Estimation under Streaming Differential Privacy,Ning Chen,wnchen@stanford.edu
+Online Algorithms with Uncertainty-Quantified Predictions,Bo Sun,bo.sun@uwaterloo.ca
+Mastering Robot Manipulation with Multimodal Prompts through Pretraining and Multi-task Fine-tuning,Jiachen Li,jiachen li@ucsb.edu
+A Dense Reward View on Aligning Text-to-Image Diffusion with Preference,Shentao Yang,shentao.yang@mccombs.utexas.edu
+Model-based Reinforcement Learning for Parameterized Action Spaces,Renhao Zhang,rzhan160@cs.brown.edu
+Envisioning Outlier Exposure by Large Language Models for Out-of-Distribution Detection,Bo Han,bhanml@comp.hkbu.edu.hk
+Positive and Unlabeled Learning with Controlled Probability Boundary Fence,Ximing Li,liximing86@gmail.com
+S3O: A Dual-Phase Approach for Reconstructing Dynamic Shape and Skeleton of Articulated Objects from Single Monocular Video,Hao Zhang,haoz19@illinois.edu
+Evaluating and Analyzing Relationship Hallucinations in Large Vision-Language Models,Jiayi Ji,jjyxmu@gmail.com
+Membership Inference Attacks on Diffusion Models via Quantile Regression,Shuai Tang,shuat@amazon.com
+Position: Reinforcement Learning in Dynamic Treatment Regimes Needs Critical Reexamination,Zhiyao Luo,zhiyao.luo@eng.ox.ac.uk
+Memory Efficient Neural Processes via Constant Memory Attention Block,Leo Feng,leo.feng@mila.quebec
+Exploring Intrinsic Dimension for Vision-Language Model Pruning,Hanzhang Wang,hanzhang.mon.wang@gmail.com
+Neural Collapse in Multi-label Learning with Pick-all-label Loss,Qing Qu,qingqu@umich.edu
+Towards Efficient Spiking Transformer: a Token Sparsification Framework for Training and Inference Acceleration,Peisong Wang,peisong.wang@nlpr.ia.ac.cn
+${\rm E}(3)$-Equivariant Actor-Critic Methods for Cooperative Multi-Agent Reinforcement Learning,Dingyang Chen,dingyang@email.sc.edu
+Adapting Static Fairness to Sequential Decision-Making: Bias Mitigation Strategies towards Equal Long-term Benefit Rate,Yuancheng Xu,ycxu@umd.edu
+COLD-Attack: Jailbreaking LLMs with Stealthiness and Controllability,Bin Hu,binhu7@illinois.edu
+Towards Generalization beyond Pointwise Learning: A Unified Information-theoretic Perspective,Tieliang Gong,adidasgtl@gmail.com
+Better Safe than Sorry: Pre-training CLIP against Targeted Data Poisoning and Backdoor Attacks,Wenhan Yang,hangeryang18@g.ucla.edu
+Rethinking Guidance Information to Utilize Unlabeled Samples: A Label Encoding Perspective,Yu Zhang,yu.zhang.ust@gmail.com
+Stabilizing Policy Gradients for Stochastic Differential Equations via Consistency with Perturbation Process,Yichi Zhou,zhouyichi.123@bytedance.com
+What is Dataset Distillation Learning?,William Yang,williamyang@cs.princeton.edu
+Individual Contributions as Intrinsic Exploration Scaffolds for Multi-agent Reinforcement Learning,Shibo Chen,eeshibochen@ust.hk
+"Guarantees for Nonlinear Representation Learning: Non-identical Covariates, Dependent Data, Fewer Samples",Thomas Zhang,ttz2@seas.upenn.edu
+Agent Instructs Large Language Models to be General Zero-Shot Reasoners,Chenguang Wang,chenguangwang@wustl.edu
+Homomorphism Counts for Graph Neural Networks: All About That Basis,Emily Jin,emily.jin@cs.ox.ac.uk
+Contrastive Predict-and-Search for Mixed Integer Linear Programs,Taoan Huang,taoanhua@usc.edu
+Understanding Server-Assisted Federated Learning in the Presence of Incomplete Client Participation,Haibo Yang,hbycis@rit.edu
